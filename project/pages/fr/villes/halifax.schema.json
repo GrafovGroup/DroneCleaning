@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Halifax",
+      "description": "La silhouette du centre-ville de Halifax s'est densifiée de nouvelles tours le long du port, mais les embruns salins et le brouillard de l'Atlantique laissent un film tenace. Les drones nettoient façades et condos du port sans le gréement que le vent côtier rend dangereux.",
+      "url": "https://dronecleaning.ca/fr/villes/halifax",
+      "serviceType": "Nettoyage par drone — Halifax",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Villes",
+          "item": "https://dronecleaning.ca/fr/villes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Halifax",
+          "item": "https://dronecleaning.ca/fr/villes/halifax"
+        }
+      ]
+    }
+  ]
+]

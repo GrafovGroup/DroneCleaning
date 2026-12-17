@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Drone Cleaning in Victoria",
+      "description": "Victoria blends heritage Inner Harbour landmarks with a wave of new downtown condos. The marine climate coats glass and stone in salt and algae, and drones clean both delicate heritage facades and modern towers without scaffolding in the tight harbour core.",
+      "url": "https://dronecleaning.ca/cities/victoria",
+      "serviceType": "Drone Cleaning in Victoria",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "en-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dronecleaning.ca"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cities",
+          "item": "https://dronecleaning.ca/cities"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Victoria",
+          "item": "https://dronecleaning.ca/cities/victoria"
+        }
+      ]
+    }
+  ]
+]

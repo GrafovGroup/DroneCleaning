@@ -1,0 +1,25 @@
+[
+ {
+  "url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+  "headers": {
+   "content-type": "text/css; charset=utf-8",
+   "cache-control": "private, max-age=86400, stale-while-revalidate=604800",
+   "access-control-allow-origin": "*",
+   "cross-origin-resource-policy": "cross-origin"
+  },
+  "sha256": "64723a3c2ac0a5bcdfb94a84bb26b8ce49a172273380dfc00025b80c0868f81a",
+  "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "path": "archive/original/fonts.googleapis.com/browser.css",
+  "kind": "asset",
+  "mime": "text/css",
+  "status": 200,
+  "final_url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+  "final_status": 200,
+  "redirect": null,
+  "retrieved": "2026-12-17T07:05:51.466Z",
+  "sources": [
+   "Browser stylesheet variant"
+  ],
+  "size": 27633
+ }
+]

@@ -1,0 +1,38 @@
+/* The network strip used client-injected styles in production. */
+div.jsx-aac9c3a7be018097::-webkit-scrollbar { display: none; }
+
+/* Keep the dropdown reachable while traversing the original 8px hover gap. */
+header nav .absolute.top-full::before {
+  content: "";
+  position: absolute;
+  inset: -0.5rem 0 auto;
+  height: 0.5rem;
+}
+
+/* Let long slash-separated radio labels stay inside their own glass tile. */
+form label.glass-light { overflow-wrap: anywhere; }
+
+/* The published earnings rows pushed the rightmost monthly amounts off screen. */
+@media (max-width: 639px) {
+  main .space-y-6 > div:has(> .font-mono.gap-6) {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  main .space-y-6 .font-mono.gap-6 {
+    flex-wrap: wrap;
+    gap: 0.5rem 0.75rem;
+    justify-content: space-between;
+    width: 100%;
+  }
+}
+
+/* Keep the longest service price in the card and the safety stat in its column. */
+@media (max-width: 424px) {
+  main .glass > .text-4xl.font-mono.mb-2 {
+    margin-inline: -1.5rem;
+    font-size: min(2.25rem, calc((100vw - 3.25rem) / 9.1));
+  }
+}
+@media (min-width: 640px) and (max-width: 700px) {
+  main .grid .text-3xl.text-eco.font-mono { font-size: 1.6875rem; }
+}

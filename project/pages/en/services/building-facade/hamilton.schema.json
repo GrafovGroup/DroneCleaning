@@ -1,0 +1,50 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Drone Building Facade Cleaning in Hamilton",
+      "description": "Commercial drone building facade cleaning in Hamilton, Ontario, Canada.",
+      "url": "https://dronecleaning.ca/services/building-facade/hamilton",
+      "serviceType": "Drone Building Facade Cleaning in Hamilton",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "en-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dronecleaning.ca"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://dronecleaning.ca/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Building Facade Cleaning",
+          "item": "https://dronecleaning.ca/services/building-facade"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Hamilton",
+          "item": "https://dronecleaning.ca/services/building-facade/hamilton"
+        }
+      ]
+    }
+  ]
+]

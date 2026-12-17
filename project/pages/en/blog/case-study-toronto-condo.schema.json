@@ -1,0 +1,19 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Case Study: 45-Storey Toronto Condo Saves $120K with Drone Cleaning",
+    "description": "A Harbourfront condo board switched from traditional rope access to drone cleaning and cut costs by 58% while completing the job 4x faster.",
+    "datePublished": "2025-12-20",
+    "author": {
+      "@type": "Organization",
+      "name": "DroneCleaning.ca Editorial"
+    },
+    "publisher": {
+      "@id": "https://dronecleaning.ca/#organization"
+    },
+    "mainEntityOfPage": "https://dronecleaning.ca/blog/case-study-toronto-condo",
+    "image": "https://dronecleaning.ca/images/2665834.webp",
+    "inLanguage": "en-CA"
+  }
+]

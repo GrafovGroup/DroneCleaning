@@ -1,0 +1,19 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Drone vs Traditional Cleaning: Real Cost Comparison",
+    "description": "We break down the numbers — scaffolding rental, rope access teams, and swing stages versus a single drone operator. The savings are staggering.",
+    "datePublished": "2026-01-10",
+    "author": {
+      "@type": "Organization",
+      "name": "DroneCleaning.ca Editorial"
+    },
+    "publisher": {
+      "@id": "https://dronecleaning.ca/#organization"
+    },
+    "mainEntityOfPage": "https://dronecleaning.ca/blog/drone-vs-traditional-cleaning-costs",
+    "image": "https://dronecleaning.ca/images/4386431.webp",
+    "inLanguage": "en-CA"
+  }
+]

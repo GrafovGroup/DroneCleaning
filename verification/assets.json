@@ -1,0 +1,28 @@
+{
+ "assets": {
+  "javascript": 32,
+  "css": 3,
+  "svg": 2,
+  "webp": 33,
+  "woff2": 26
+ },
+ "distinctBodies": 95,
+ "svgInstances": 18546,
+ "distinctInlineSVG": 107,
+ "html": {
+  "srcset": 0,
+  "video": 0,
+  "source": 0,
+  "audio": 0,
+  "download": 0,
+  "pdf": 0
+ },
+ "extraFontBodies": [
+  [
+   "2fd64066c6a63dfe8a59828b452d8d0658b2de80eef3eaa84458b3b92d298ca1",
+   "Inter Light",
+   733
+  ]
+ ],
+ "unresolvedAssetReferences": []
+}

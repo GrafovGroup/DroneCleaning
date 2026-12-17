@@ -1,0 +1,144 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://dronecleaning.ca/#organization",
+    "name": "DroneCleaning.ca",
+    "url": "https://dronecleaning.ca",
+    "description": "Canada's drone-powered exterior cleaning network — autonomous and pilot-operated drones clean windows, facades, solar panels, roofs and gutters for commercial, high-rise and industrial properties.",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    "knowsLanguage": [
+      "en-CA",
+      "fr-CA"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Un drone peut-il vraiment nettoyer des vitres ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Des drones de nettoyage conçus à cet effet transportent des systèmes de pulvérisation à basse pression qui donnent un fini sans traces sur le verre en hauteur, les murs-rideaux et les façades commerciales. Plutôt que d'utiliser un échafaudage ou l'accès par corde, un opérateur certifié pilote le drone le long d'une trajectoire planifiée par IA pendant que les buses appliquent de l'eau purifiée. Le nettoyage de vitres par drone est déjà utilisé partout au Canada pour les tours de bureaux, les condos et les immeubles industriels. Les résultats sont vérifiés à la caméra : chaque vitre est filmée pendant la passe, et les zones manquées sont reprises automatiquement avant que l'équipe quitte le site. L'eau purifiée n'exige aucun détergent, donc aucun film résiduel n'attire la prochaine couche de saleté."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le nettoyage de vitres par drone fonctionne-t-il vraiment ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Il fonctionne très bien pour le verre extérieur des immeubles de moyenne et grande hauteur. Les drones excellent sur les grandes façades répétitives — le type de nettoyage de vitres commercial qui exigerait autrement une plateforme suspendue ou une équipe sur cordes. Ils enlèvent la pollution, les marques d'eau dure et les résidus de sel grâce à une pression contrôlée et à de l'eau purifiée qui sèche sans tache. Pour le verre très sale au rez-de-chaussée, les méthodes traditionnelles demeurent utiles. Sur les critères mesurables — fini sans taches, couverture et répétabilité — les résultats par drone égalent ou dépassent maintenant le travail sur cordes sur les surfaces qu'ils desservent, à une fraction de la mobilisation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Combien coûte le nettoyage de vitres commercial par drone ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le prix dépend de la hauteur de l'immeuble, du type de façade et de la surface vitrée, mais le nettoyage par drone coûte généralement de 40 à 60 % de moins que l'échafaudage ou l'accès par corde pour le même travail en hauteur. Une façade de tour commerciale va de quelques milliers de dollars par nettoyage jusqu'aux contrats d'entretien facturés par visite. Comme le travail se fait au sol et beaucoup plus vite, vous économisez aussi sur les permis et les fermetures de voie. Demandez une soumission avec les détails de votre immeuble. Le coût de mise en place étant presque nul, le prix suit la surface vitrée plutôt que la mobilisation — c'est pourquoi un programme trimestriel coûte souvent moins qu'un seul nettoyage traditionnel annuel."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le nettoyage par drone en vaut-il la peine ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pour les propriétés commerciales et en hauteur, oui. Les principaux gains sont la sécurité et la rapidité : personne ne travaille en hauteur, ce qui élimine le risque de l'accès par corde, et une façade qui prenait deux semaines à une équipe se fait en quelques jours. Vous utilisez aussi jusqu'à 80 % moins d'eau. Pour une devanture d'un étage, une équipe traditionnelle reste avantageuse, mais pour les tours, les condos, les parcs solaires et les immeubles industriels, le nettoyage extérieur par drone est habituellement l'option la moins chère et la plus sûre. Le point de bascule est la hauteur et l'accès : plus l'immeuble est haut ou difficile à gréer, plus l'économie du drone gagne vite, et la plupart des clients réinvestissent la différence dans une fréquence accrue."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quelle est la différence entre un drone de nettoyage et un robot laveur de vitres ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Un robot laveur de vitres est un petit appareil qui adhère à une seule vitre et la parcourt — utile une fenêtre à la fois. Un drone de nettoyage vole, ce qui lui permet de couvrir des façades entières, des murs-rideaux et des toitures sans toucher la surface ni exiger une personne en hauteur. Pour le nettoyage de vitres commercial et le travail en hauteur, les drones couvrent beaucoup plus de surface à l'heure. Pour un propriétaire, la distinction est simple : les robots sont des gadgets grand public pour une vitre à la fois; les drones de nettoyage sont des plateformes commerciales qui desservent des enveloppes entières sous réglementation aérienne."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le nettoyage de vitres par drone est-il sécuritaire ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "C'est l'une des méthodes de nettoyage extérieur les plus sécuritaires, car toute l'opération se fait au sol. Le nettoyage de vitres traditionnel en hauteur affiche l'un des taux de blessures les plus élevés de tous les métiers ; retirer les travailleurs des hauteurs élimine ce risque. Nos opérateurs sont certifiés selon la réglementation de Transports Canada et pilotent des appareils stabilisés par IA. Aucun échafaudage à monter, aucune plateforme suspendue, aucune corde. Chaque opération porte aussi une assurance responsabilité spécifique à l'aviation et produit un journal de vol — le dossier de sécurité est documenté, pas seulement affirmé, et les piétons sont gérés par zones contrôlées."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Que peuvent nettoyer les drones à part les vitres ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les drones nettoient toute une gamme d'extérieurs d'immeubles : façades de verre et murs-rideaux, revêtements de béton et de brique, panneaux solaires, toitures (lavage doux), gouttières et surfaces de stationnement. La même approche au sol qui rend le nettoyage de vitres par drone attrayant s'applique au lavage à pression commercial et au nettoyage de façade. Les parcs solaires en profitent particulièrement, car des panneaux sales peuvent perdre jusqu'à 25 % de leur rendement. Une seule plateforme desservant toutes les surfaces, les propriétaires de portefeuilles consolident ce qui était quatre contrats de fournisseurs en un seul programme d'entretien par drone avec documentation unifiée."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Offrez-vous le nettoyage de panneaux solaires par drone ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Les panneaux solaires encrassés perdent vite en efficacité — poussière, pollen, fientes et neige peuvent réduire le rendement de 15 à 25 %. Nos drones utilisent une technologie de lavage doux et un minimum d'eau pour nettoyer les installations sur toit et au sol sans micro-rayures. Pour les grands parcs solaires commerciaux, le nettoyage par drone rétablit le rendement en une fraction du temps du lavage manuel. Les déclencheurs de nettoyage se règlent depuis vos données d'onduleur ou SCADA, pour laver quand la production récupérée paie la visite — pas selon un calendrier arbitraire. Les toits se nettoient sans aucun accès au toit."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "En quoi le lavage à pression par drone diffère-t-il du lavage traditionnel ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Des drones de levage transportent des systèmes de lavage à pression commerciaux vers des surfaces normalement atteintes par nacelle ou échafaudage — façades hautes, structures de stationnement, réservoirs et équipements industriels. La puissance de nettoyage est comparable, mais l'accès est transformé : aucune plateforme élévatrice, aucune fermeture de voie, personne en hauteur. Pour le lavage à pression commercial des immeubles à étages, l'approche par drone est plus rapide à déployer. Les capteurs modulent la pression en temps réel contre la surface : joints fragiles, enseignes et revêtements sont protégés même aux cotes commerciales. Stationnements étagés, réservoirs et quais de chargement sont les applications typiques."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Les services de nettoyage par drone sont-ils offerts partout au Canada ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Nous coordonnons le nettoyage extérieur par drone à l'échelle nationale, avec une couverture active dans les grandes villes dont Toronto, Vancouver, Calgary, Ottawa et Montréal, et la capacité de nous déployer pour des projets commerciaux ailleurs. Le parc dense de condos et de tours de bureaux en verre du Canada, combiné aux hivers rigoureux qui laissent sel et saleté sur les façades, rend le nettoyage par drone particulièrement adapté au marché canadien. La couverture s'étend actuellement à Toronto, Vancouver, Montréal, Calgary, Ottawa, Edmonton, Winnipeg, Hamilton, Québec, Halifax et Mississauga, avec mobilisation possible au-delà pour les projets commerciaux. C'est cette combinaison — vitesse, coût et preuve — qui explique l'adoption rapide du service partout au Canada."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dois-je fermer mon immeuble ou déplacer les locataires pendant le nettoyage ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Non. Le nettoyage par drone est bien moins perturbateur que l'échafaudage ou les plateformes suspendues. Aucun équipement boulonné à l'immeuble, aucune entrée bloquée, aucune installation de plusieurs semaines. La plupart des travaux commerciaux sont planifiés hors des heures ou la fin de semaine, et comme le travail est rapide, les locataires poursuivent leurs activités avec un minimum d'interruption. Un avis d'une page aux résidents la veille est généralement la seule communication requise, et la plupart des mandats commerciaux se déroulent entièrement hors des heures d'affaires. Pour la plupart des gestionnaires, la question n'est plus si la méthode fonctionne, mais pourquoi payer encore l'ancienne."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Combien de temps prend le nettoyage de façade par drone ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Une façade qui prendrait une à trois semaines à une équipe sur cordes se termine souvent en un à trois jours par drone, selon la taille de l'immeuble et l'état des surfaces. La rapidité vient de l'élimination de l'installation — aucun échafaudage à monter. La planification de vol par IA cartographie l'immeuble à l'avance, et un seul opérateur nettoie beaucoup plus de surface par quart de travail qu'une équipe en hauteur. Un immeuble de hauteur moyenne typique se termine en un à deux jours; même les grandes tours dépassent rarement une seule semaine de travail, les délais météo se comptant en heures."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le nettoyage par drone est-il écologique ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Les systèmes par drone utilisent jusqu'à 80 % moins d'eau que les méthodes traditionnelles, et plusieurs emploient de l'eau purifiée qui exige peu ou pas de détergent pour un fini sans tache. Aucune nacelle au diesel qui tourne au ralenti sur place et aucun ruissellement chimique. Pour les propriétaires ayant des objectifs de durabilité, le nettoyage extérieur par drone est un choix nettement plus vert. La consommation d'eau par mètre carré est documentée par mandat — les équipes de développement durable peuvent la citer directement dans leurs rapports ESG, et aucune nacelle au diesel ne tourne au ralenti sur place."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels types d'immeubles profitent le plus du nettoyage par drone ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les tours de bureaux commerciales, les immeubles résidentiels en hauteur et les condos, les parcs solaires, les entrepôts et les bâtiments patrimoniaux en profitent le plus. Partout où il y a une grande surface extérieure, une hauteur importante ou un accès difficile — exactement les immeubles où le nettoyage de vitres commercial et le nettoyage de façade coûtent le plus cher par les méthodes traditionnelles — les drones offrent les plus grandes économies. Le fil conducteur est le coût d'accès : partout où l'échafaudage, les nacelles ou le travail sur cordes dominaient l'ancienne soumission, le drone retire cette ligne entièrement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Vos opérateurs de drones sont-ils certifiés et assurés ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Chaque opération est menée par des pilotes certifiés selon la réglementation sur les systèmes d'aéronefs télépilotés (SATP) de Transports Canada, et nos travaux sont couverts par une assurance responsabilité commerciale. Nous gérons les autorisations d'espace aérien, la planification de la sécurité du site et les avis requis. Vous recevez la documentation et un enregistrement vidéo HD de l'inspection des travaux terminés. Certificats, autorisations et documents d'assurance accompagnent chaque proposition — et pour les immeubles en zone de contrôle aéroportuaire, nous détenons les autorisations NAV CANADA que la plupart des services ne peuvent obtenir. Chaque soumission détaille le prix par élévation, sans frais cachés de gréement ni de permis."
+        }
+      }
+    ]
+  }
+]

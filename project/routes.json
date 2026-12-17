@@ -1,0 +1,1194 @@
+{
+  "/": {
+    "source": "en/home",
+    "layout": "page"
+  },
+  "/blog": {
+    "source": "en/blog",
+    "layout": "page"
+  },
+  "/blog/case-study-toronto-condo": {
+    "source": "en/blog/case-study-toronto-condo",
+    "layout": "article"
+  },
+  "/blog/drone-vs-traditional-cleaning-costs": {
+    "source": "en/blog/drone-vs-traditional-cleaning-costs",
+    "layout": "article"
+  },
+  "/blog/future-of-building-maintenance": {
+    "source": "en/blog/future-of-building-maintenance",
+    "layout": "article"
+  },
+  "/blog/how-drone-cleaning-works": {
+    "source": "en/blog/how-drone-cleaning-works",
+    "layout": "article"
+  },
+  "/blog/solar-panel-cleaning-efficiency": {
+    "source": "en/blog/solar-panel-cleaning-efficiency",
+    "layout": "article"
+  },
+  "/blog/transport-canada-drone-regulations-2026": {
+    "source": "en/blog/transport-canada-drone-regulations-2026",
+    "layout": "article"
+  },
+  "/cities": {
+    "source": "en/cities",
+    "layout": "page"
+  },
+  "/cities/calgary": {
+    "source": "en/cities/calgary",
+    "layout": "city"
+  },
+  "/cities/charlottetown": {
+    "source": "en/cities/charlottetown",
+    "layout": "city"
+  },
+  "/cities/edmonton": {
+    "source": "en/cities/edmonton",
+    "layout": "city"
+  },
+  "/cities/halifax": {
+    "source": "en/cities/halifax",
+    "layout": "city"
+  },
+  "/cities/hamilton": {
+    "source": "en/cities/hamilton",
+    "layout": "city"
+  },
+  "/cities/mississauga": {
+    "source": "en/cities/mississauga",
+    "layout": "city"
+  },
+  "/cities/moncton": {
+    "source": "en/cities/moncton",
+    "layout": "city"
+  },
+  "/cities/montreal": {
+    "source": "en/cities/montreal",
+    "layout": "city"
+  },
+  "/cities/ottawa": {
+    "source": "en/cities/ottawa",
+    "layout": "city"
+  },
+  "/cities/quebec-city": {
+    "source": "en/cities/quebec-city",
+    "layout": "city"
+  },
+  "/cities/regina": {
+    "source": "en/cities/regina",
+    "layout": "city"
+  },
+  "/cities/saskatoon": {
+    "source": "en/cities/saskatoon",
+    "layout": "city"
+  },
+  "/cities/st-johns": {
+    "source": "en/cities/st-johns",
+    "layout": "city"
+  },
+  "/cities/toronto": {
+    "source": "en/cities/toronto",
+    "layout": "city"
+  },
+  "/cities/vancouver": {
+    "source": "en/cities/vancouver",
+    "layout": "city"
+  },
+  "/cities/victoria": {
+    "source": "en/cities/victoria",
+    "layout": "city"
+  },
+  "/cities/winnipeg": {
+    "source": "en/cities/winnipeg",
+    "layout": "city"
+  },
+  "/compliance": {
+    "source": "en/compliance",
+    "layout": "page"
+  },
+  "/cost-comparison": {
+    "source": "en/cost-comparison",
+    "layout": "page"
+  },
+  "/for-operators": {
+    "source": "en/for-operators",
+    "layout": "page"
+  },
+  "/fr": {
+    "source": "fr/home",
+    "layout": "page"
+  },
+  "/fr/blogue": {
+    "source": "fr/blogue",
+    "layout": "page"
+  },
+  "/fr/blogue/avenir-entretien-immeubles": {
+    "source": "fr/blogue/avenir-entretien-immeubles",
+    "layout": "article"
+  },
+  "/fr/blogue/comment-fonctionne-le-nettoyage-par-drone": {
+    "source": "fr/blogue/comment-fonctionne-le-nettoyage-par-drone",
+    "layout": "article"
+  },
+  "/fr/blogue/drone-vs-nettoyage-traditionnel-couts": {
+    "source": "fr/blogue/drone-vs-nettoyage-traditionnel-couts",
+    "layout": "article"
+  },
+  "/fr/blogue/etude-de-cas-condo-toronto": {
+    "source": "fr/blogue/etude-de-cas-condo-toronto",
+    "layout": "article"
+  },
+  "/fr/blogue/nettoyage-panneaux-solaires-efficacite": {
+    "source": "fr/blogue/nettoyage-panneaux-solaires-efficacite",
+    "layout": "article"
+  },
+  "/fr/blogue/reglements-drones-transports-canada-2026": {
+    "source": "fr/blogue/reglements-drones-transports-canada-2026",
+    "layout": "article"
+  },
+  "/fr/comparaison-couts": {
+    "source": "fr/comparaison-couts",
+    "layout": "page"
+  },
+  "/fr/conditions": {
+    "source": "fr/conditions",
+    "layout": "page"
+  },
+  "/fr/confidentialite": {
+    "source": "fr/confidentialite",
+    "layout": "page"
+  },
+  "/fr/conformite": {
+    "source": "fr/conformite",
+    "layout": "page"
+  },
+  "/fr/industries": {
+    "source": "fr/industries",
+    "layout": "page"
+  },
+  "/fr/industries/batiments-patrimoniaux": {
+    "source": "fr/industries/batiments-patrimoniaux",
+    "layout": "page"
+  },
+  "/fr/industries/entrepots": {
+    "source": "fr/industries/entrepots",
+    "layout": "page"
+  },
+  "/fr/industries/fermes-solaires": {
+    "source": "fr/industries/fermes-solaires",
+    "layout": "page"
+  },
+  "/fr/industries/immeubles-commerciaux": {
+    "source": "fr/industries/immeubles-commerciaux",
+    "layout": "page"
+  },
+  "/fr/industries/tours-residentielles": {
+    "source": "fr/industries/tours-residentielles",
+    "layout": "page"
+  },
+  "/fr/operateurs": {
+    "source": "fr/operateurs",
+    "layout": "page"
+  },
+  "/fr/pour-operateurs": {
+    "source": "fr/pour-operateurs",
+    "layout": "page"
+  },
+  "/fr/services": {
+    "source": "fr/services",
+    "layout": "page"
+  },
+  "/fr/services/facade-immeuble": {
+    "source": "fr/services/facade-immeuble",
+    "layout": "page"
+  },
+  "/fr/services/facade-immeuble/calgary": {
+    "source": "fr/services/facade-immeuble/calgary",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/charlottetown": {
+    "source": "fr/services/facade-immeuble/charlottetown",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/edmonton": {
+    "source": "fr/services/facade-immeuble/edmonton",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/halifax": {
+    "source": "fr/services/facade-immeuble/halifax",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/hamilton": {
+    "source": "fr/services/facade-immeuble/hamilton",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/mississauga": {
+    "source": "fr/services/facade-immeuble/mississauga",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/moncton": {
+    "source": "fr/services/facade-immeuble/moncton",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/montreal": {
+    "source": "fr/services/facade-immeuble/montreal",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/ottawa": {
+    "source": "fr/services/facade-immeuble/ottawa",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/quebec-city": {
+    "source": "fr/services/facade-immeuble/quebec-city",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/regina": {
+    "source": "fr/services/facade-immeuble/regina",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/saskatoon": {
+    "source": "fr/services/facade-immeuble/saskatoon",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/st-johns": {
+    "source": "fr/services/facade-immeuble/st-johns",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/toronto": {
+    "source": "fr/services/facade-immeuble/toronto",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/vancouver": {
+    "source": "fr/services/facade-immeuble/vancouver",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/victoria": {
+    "source": "fr/services/facade-immeuble/victoria",
+    "layout": "service-city"
+  },
+  "/fr/services/facade-immeuble/winnipeg": {
+    "source": "fr/services/facade-immeuble/winnipeg",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression": {
+    "source": "fr/services/lavage-pression",
+    "layout": "page"
+  },
+  "/fr/services/lavage-pression/calgary": {
+    "source": "fr/services/lavage-pression/calgary",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/charlottetown": {
+    "source": "fr/services/lavage-pression/charlottetown",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/edmonton": {
+    "source": "fr/services/lavage-pression/edmonton",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/halifax": {
+    "source": "fr/services/lavage-pression/halifax",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/hamilton": {
+    "source": "fr/services/lavage-pression/hamilton",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/mississauga": {
+    "source": "fr/services/lavage-pression/mississauga",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/moncton": {
+    "source": "fr/services/lavage-pression/moncton",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/montreal": {
+    "source": "fr/services/lavage-pression/montreal",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/ottawa": {
+    "source": "fr/services/lavage-pression/ottawa",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/quebec-city": {
+    "source": "fr/services/lavage-pression/quebec-city",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/regina": {
+    "source": "fr/services/lavage-pression/regina",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/saskatoon": {
+    "source": "fr/services/lavage-pression/saskatoon",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/st-johns": {
+    "source": "fr/services/lavage-pression/st-johns",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/toronto": {
+    "source": "fr/services/lavage-pression/toronto",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/vancouver": {
+    "source": "fr/services/lavage-pression/vancouver",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/victoria": {
+    "source": "fr/services/lavage-pression/victoria",
+    "layout": "service-city"
+  },
+  "/fr/services/lavage-pression/winnipeg": {
+    "source": "fr/services/lavage-pression/winnipeg",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres": {
+    "source": "fr/services/nettoyage-gouttieres",
+    "layout": "page"
+  },
+  "/fr/services/nettoyage-gouttieres/calgary": {
+    "source": "fr/services/nettoyage-gouttieres/calgary",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/charlottetown": {
+    "source": "fr/services/nettoyage-gouttieres/charlottetown",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/edmonton": {
+    "source": "fr/services/nettoyage-gouttieres/edmonton",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/halifax": {
+    "source": "fr/services/nettoyage-gouttieres/halifax",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/hamilton": {
+    "source": "fr/services/nettoyage-gouttieres/hamilton",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/mississauga": {
+    "source": "fr/services/nettoyage-gouttieres/mississauga",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/moncton": {
+    "source": "fr/services/nettoyage-gouttieres/moncton",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/montreal": {
+    "source": "fr/services/nettoyage-gouttieres/montreal",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/ottawa": {
+    "source": "fr/services/nettoyage-gouttieres/ottawa",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/quebec-city": {
+    "source": "fr/services/nettoyage-gouttieres/quebec-city",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/regina": {
+    "source": "fr/services/nettoyage-gouttieres/regina",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/saskatoon": {
+    "source": "fr/services/nettoyage-gouttieres/saskatoon",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/st-johns": {
+    "source": "fr/services/nettoyage-gouttieres/st-johns",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/toronto": {
+    "source": "fr/services/nettoyage-gouttieres/toronto",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/vancouver": {
+    "source": "fr/services/nettoyage-gouttieres/vancouver",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/victoria": {
+    "source": "fr/services/nettoyage-gouttieres/victoria",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-gouttieres/winnipeg": {
+    "source": "fr/services/nettoyage-gouttieres/winnipeg",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires": {
+    "source": "fr/services/nettoyage-panneaux-solaires",
+    "layout": "page"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/calgary": {
+    "source": "fr/services/nettoyage-panneaux-solaires/calgary",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/charlottetown": {
+    "source": "fr/services/nettoyage-panneaux-solaires/charlottetown",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/edmonton": {
+    "source": "fr/services/nettoyage-panneaux-solaires/edmonton",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/halifax": {
+    "source": "fr/services/nettoyage-panneaux-solaires/halifax",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/hamilton": {
+    "source": "fr/services/nettoyage-panneaux-solaires/hamilton",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/mississauga": {
+    "source": "fr/services/nettoyage-panneaux-solaires/mississauga",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/moncton": {
+    "source": "fr/services/nettoyage-panneaux-solaires/moncton",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/montreal": {
+    "source": "fr/services/nettoyage-panneaux-solaires/montreal",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/ottawa": {
+    "source": "fr/services/nettoyage-panneaux-solaires/ottawa",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/quebec-city": {
+    "source": "fr/services/nettoyage-panneaux-solaires/quebec-city",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/regina": {
+    "source": "fr/services/nettoyage-panneaux-solaires/regina",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/saskatoon": {
+    "source": "fr/services/nettoyage-panneaux-solaires/saskatoon",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/st-johns": {
+    "source": "fr/services/nettoyage-panneaux-solaires/st-johns",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/toronto": {
+    "source": "fr/services/nettoyage-panneaux-solaires/toronto",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/vancouver": {
+    "source": "fr/services/nettoyage-panneaux-solaires/vancouver",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/victoria": {
+    "source": "fr/services/nettoyage-panneaux-solaires/victoria",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-panneaux-solaires/winnipeg": {
+    "source": "fr/services/nettoyage-panneaux-solaires/winnipeg",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture": {
+    "source": "fr/services/nettoyage-toiture",
+    "layout": "page"
+  },
+  "/fr/services/nettoyage-toiture/calgary": {
+    "source": "fr/services/nettoyage-toiture/calgary",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/charlottetown": {
+    "source": "fr/services/nettoyage-toiture/charlottetown",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/edmonton": {
+    "source": "fr/services/nettoyage-toiture/edmonton",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/halifax": {
+    "source": "fr/services/nettoyage-toiture/halifax",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/hamilton": {
+    "source": "fr/services/nettoyage-toiture/hamilton",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/mississauga": {
+    "source": "fr/services/nettoyage-toiture/mississauga",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/moncton": {
+    "source": "fr/services/nettoyage-toiture/moncton",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/montreal": {
+    "source": "fr/services/nettoyage-toiture/montreal",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/ottawa": {
+    "source": "fr/services/nettoyage-toiture/ottawa",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/quebec-city": {
+    "source": "fr/services/nettoyage-toiture/quebec-city",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/regina": {
+    "source": "fr/services/nettoyage-toiture/regina",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/saskatoon": {
+    "source": "fr/services/nettoyage-toiture/saskatoon",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/st-johns": {
+    "source": "fr/services/nettoyage-toiture/st-johns",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/toronto": {
+    "source": "fr/services/nettoyage-toiture/toronto",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/vancouver": {
+    "source": "fr/services/nettoyage-toiture/vancouver",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/victoria": {
+    "source": "fr/services/nettoyage-toiture/victoria",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-toiture/winnipeg": {
+    "source": "fr/services/nettoyage-toiture/winnipeg",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres": {
+    "source": "fr/services/nettoyage-vitres",
+    "layout": "page"
+  },
+  "/fr/services/nettoyage-vitres/calgary": {
+    "source": "fr/services/nettoyage-vitres/calgary",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/charlottetown": {
+    "source": "fr/services/nettoyage-vitres/charlottetown",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/edmonton": {
+    "source": "fr/services/nettoyage-vitres/edmonton",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/halifax": {
+    "source": "fr/services/nettoyage-vitres/halifax",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/hamilton": {
+    "source": "fr/services/nettoyage-vitres/hamilton",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/mississauga": {
+    "source": "fr/services/nettoyage-vitres/mississauga",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/moncton": {
+    "source": "fr/services/nettoyage-vitres/moncton",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/montreal": {
+    "source": "fr/services/nettoyage-vitres/montreal",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/ottawa": {
+    "source": "fr/services/nettoyage-vitres/ottawa",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/quebec-city": {
+    "source": "fr/services/nettoyage-vitres/quebec-city",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/regina": {
+    "source": "fr/services/nettoyage-vitres/regina",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/saskatoon": {
+    "source": "fr/services/nettoyage-vitres/saskatoon",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/st-johns": {
+    "source": "fr/services/nettoyage-vitres/st-johns",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/toronto": {
+    "source": "fr/services/nettoyage-vitres/toronto",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/vancouver": {
+    "source": "fr/services/nettoyage-vitres/vancouver",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/victoria": {
+    "source": "fr/services/nettoyage-vitres/victoria",
+    "layout": "service-city"
+  },
+  "/fr/services/nettoyage-vitres/winnipeg": {
+    "source": "fr/services/nettoyage-vitres/winnipeg",
+    "layout": "service-city"
+  },
+  "/fr/soumission": {
+    "source": "fr/soumission",
+    "layout": "page"
+  },
+  "/fr/technologie": {
+    "source": "fr/technologie",
+    "layout": "page"
+  },
+  "/fr/villes": {
+    "source": "fr/villes",
+    "layout": "page"
+  },
+  "/fr/villes/calgary": {
+    "source": "fr/villes/calgary",
+    "layout": "city"
+  },
+  "/fr/villes/charlottetown": {
+    "source": "fr/villes/charlottetown",
+    "layout": "city"
+  },
+  "/fr/villes/edmonton": {
+    "source": "fr/villes/edmonton",
+    "layout": "city"
+  },
+  "/fr/villes/halifax": {
+    "source": "fr/villes/halifax",
+    "layout": "city"
+  },
+  "/fr/villes/hamilton": {
+    "source": "fr/villes/hamilton",
+    "layout": "city"
+  },
+  "/fr/villes/mississauga": {
+    "source": "fr/villes/mississauga",
+    "layout": "city"
+  },
+  "/fr/villes/moncton": {
+    "source": "fr/villes/moncton",
+    "layout": "city"
+  },
+  "/fr/villes/montreal": {
+    "source": "fr/villes/montreal",
+    "layout": "city"
+  },
+  "/fr/villes/ottawa": {
+    "source": "fr/villes/ottawa",
+    "layout": "city"
+  },
+  "/fr/villes/quebec-city": {
+    "source": "fr/villes/quebec-city",
+    "layout": "city"
+  },
+  "/fr/villes/regina": {
+    "source": "fr/villes/regina",
+    "layout": "city"
+  },
+  "/fr/villes/saskatoon": {
+    "source": "fr/villes/saskatoon",
+    "layout": "city"
+  },
+  "/fr/villes/st-johns": {
+    "source": "fr/villes/st-johns",
+    "layout": "city"
+  },
+  "/fr/villes/toronto": {
+    "source": "fr/villes/toronto",
+    "layout": "city"
+  },
+  "/fr/villes/vancouver": {
+    "source": "fr/villes/vancouver",
+    "layout": "city"
+  },
+  "/fr/villes/victoria": {
+    "source": "fr/villes/victoria",
+    "layout": "city"
+  },
+  "/fr/villes/winnipeg": {
+    "source": "fr/villes/winnipeg",
+    "layout": "city"
+  },
+  "/get-a-quote": {
+    "source": "en/get-a-quote",
+    "layout": "page"
+  },
+  "/industries": {
+    "source": "en/industries",
+    "layout": "page"
+  },
+  "/industries/commercial-buildings": {
+    "source": "en/industries/commercial-buildings",
+    "layout": "page"
+  },
+  "/industries/heritage-buildings": {
+    "source": "en/industries/heritage-buildings",
+    "layout": "page"
+  },
+  "/industries/residential-high-rise": {
+    "source": "en/industries/residential-high-rise",
+    "layout": "page"
+  },
+  "/industries/solar-farms": {
+    "source": "en/industries/solar-farms",
+    "layout": "page"
+  },
+  "/industries/warehouses": {
+    "source": "en/industries/warehouses",
+    "layout": "page"
+  },
+  "/operators": {
+    "source": "en/operators",
+    "layout": "page"
+  },
+  "/privacy": {
+    "source": "en/privacy",
+    "layout": "page"
+  },
+  "/services": {
+    "source": "en/services",
+    "layout": "page"
+  },
+  "/services/building-facade": {
+    "source": "en/services/building-facade",
+    "layout": "page"
+  },
+  "/services/building-facade/calgary": {
+    "source": "en/services/building-facade/calgary",
+    "layout": "service-city"
+  },
+  "/services/building-facade/charlottetown": {
+    "source": "en/services/building-facade/charlottetown",
+    "layout": "service-city"
+  },
+  "/services/building-facade/edmonton": {
+    "source": "en/services/building-facade/edmonton",
+    "layout": "service-city"
+  },
+  "/services/building-facade/halifax": {
+    "source": "en/services/building-facade/halifax",
+    "layout": "service-city"
+  },
+  "/services/building-facade/hamilton": {
+    "source": "en/services/building-facade/hamilton",
+    "layout": "service-city"
+  },
+  "/services/building-facade/mississauga": {
+    "source": "en/services/building-facade/mississauga",
+    "layout": "service-city"
+  },
+  "/services/building-facade/moncton": {
+    "source": "en/services/building-facade/moncton",
+    "layout": "service-city"
+  },
+  "/services/building-facade/montreal": {
+    "source": "en/services/building-facade/montreal",
+    "layout": "service-city"
+  },
+  "/services/building-facade/ottawa": {
+    "source": "en/services/building-facade/ottawa",
+    "layout": "service-city"
+  },
+  "/services/building-facade/quebec-city": {
+    "source": "en/services/building-facade/quebec-city",
+    "layout": "service-city"
+  },
+  "/services/building-facade/regina": {
+    "source": "en/services/building-facade/regina",
+    "layout": "service-city"
+  },
+  "/services/building-facade/saskatoon": {
+    "source": "en/services/building-facade/saskatoon",
+    "layout": "service-city"
+  },
+  "/services/building-facade/st-johns": {
+    "source": "en/services/building-facade/st-johns",
+    "layout": "service-city"
+  },
+  "/services/building-facade/toronto": {
+    "source": "en/services/building-facade/toronto",
+    "layout": "service-city"
+  },
+  "/services/building-facade/vancouver": {
+    "source": "en/services/building-facade/vancouver",
+    "layout": "service-city"
+  },
+  "/services/building-facade/victoria": {
+    "source": "en/services/building-facade/victoria",
+    "layout": "service-city"
+  },
+  "/services/building-facade/winnipeg": {
+    "source": "en/services/building-facade/winnipeg",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning": {
+    "source": "en/services/gutter-cleaning",
+    "layout": "page"
+  },
+  "/services/gutter-cleaning/calgary": {
+    "source": "en/services/gutter-cleaning/calgary",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/charlottetown": {
+    "source": "en/services/gutter-cleaning/charlottetown",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/edmonton": {
+    "source": "en/services/gutter-cleaning/edmonton",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/halifax": {
+    "source": "en/services/gutter-cleaning/halifax",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/hamilton": {
+    "source": "en/services/gutter-cleaning/hamilton",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/mississauga": {
+    "source": "en/services/gutter-cleaning/mississauga",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/moncton": {
+    "source": "en/services/gutter-cleaning/moncton",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/montreal": {
+    "source": "en/services/gutter-cleaning/montreal",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/ottawa": {
+    "source": "en/services/gutter-cleaning/ottawa",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/quebec-city": {
+    "source": "en/services/gutter-cleaning/quebec-city",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/regina": {
+    "source": "en/services/gutter-cleaning/regina",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/saskatoon": {
+    "source": "en/services/gutter-cleaning/saskatoon",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/st-johns": {
+    "source": "en/services/gutter-cleaning/st-johns",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/toronto": {
+    "source": "en/services/gutter-cleaning/toronto",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/vancouver": {
+    "source": "en/services/gutter-cleaning/vancouver",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/victoria": {
+    "source": "en/services/gutter-cleaning/victoria",
+    "layout": "service-city"
+  },
+  "/services/gutter-cleaning/winnipeg": {
+    "source": "en/services/gutter-cleaning/winnipeg",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing": {
+    "source": "en/services/pressure-washing",
+    "layout": "page"
+  },
+  "/services/pressure-washing/calgary": {
+    "source": "en/services/pressure-washing/calgary",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/charlottetown": {
+    "source": "en/services/pressure-washing/charlottetown",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/edmonton": {
+    "source": "en/services/pressure-washing/edmonton",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/halifax": {
+    "source": "en/services/pressure-washing/halifax",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/hamilton": {
+    "source": "en/services/pressure-washing/hamilton",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/mississauga": {
+    "source": "en/services/pressure-washing/mississauga",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/moncton": {
+    "source": "en/services/pressure-washing/moncton",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/montreal": {
+    "source": "en/services/pressure-washing/montreal",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/ottawa": {
+    "source": "en/services/pressure-washing/ottawa",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/quebec-city": {
+    "source": "en/services/pressure-washing/quebec-city",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/regina": {
+    "source": "en/services/pressure-washing/regina",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/saskatoon": {
+    "source": "en/services/pressure-washing/saskatoon",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/st-johns": {
+    "source": "en/services/pressure-washing/st-johns",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/toronto": {
+    "source": "en/services/pressure-washing/toronto",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/vancouver": {
+    "source": "en/services/pressure-washing/vancouver",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/victoria": {
+    "source": "en/services/pressure-washing/victoria",
+    "layout": "service-city"
+  },
+  "/services/pressure-washing/winnipeg": {
+    "source": "en/services/pressure-washing/winnipeg",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning": {
+    "source": "en/services/roof-cleaning",
+    "layout": "page"
+  },
+  "/services/roof-cleaning/calgary": {
+    "source": "en/services/roof-cleaning/calgary",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/charlottetown": {
+    "source": "en/services/roof-cleaning/charlottetown",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/edmonton": {
+    "source": "en/services/roof-cleaning/edmonton",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/halifax": {
+    "source": "en/services/roof-cleaning/halifax",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/hamilton": {
+    "source": "en/services/roof-cleaning/hamilton",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/mississauga": {
+    "source": "en/services/roof-cleaning/mississauga",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/moncton": {
+    "source": "en/services/roof-cleaning/moncton",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/montreal": {
+    "source": "en/services/roof-cleaning/montreal",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/ottawa": {
+    "source": "en/services/roof-cleaning/ottawa",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/quebec-city": {
+    "source": "en/services/roof-cleaning/quebec-city",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/regina": {
+    "source": "en/services/roof-cleaning/regina",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/saskatoon": {
+    "source": "en/services/roof-cleaning/saskatoon",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/st-johns": {
+    "source": "en/services/roof-cleaning/st-johns",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/toronto": {
+    "source": "en/services/roof-cleaning/toronto",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/vancouver": {
+    "source": "en/services/roof-cleaning/vancouver",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/victoria": {
+    "source": "en/services/roof-cleaning/victoria",
+    "layout": "service-city"
+  },
+  "/services/roof-cleaning/winnipeg": {
+    "source": "en/services/roof-cleaning/winnipeg",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning": {
+    "source": "en/services/solar-panel-cleaning",
+    "layout": "page"
+  },
+  "/services/solar-panel-cleaning/calgary": {
+    "source": "en/services/solar-panel-cleaning/calgary",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/charlottetown": {
+    "source": "en/services/solar-panel-cleaning/charlottetown",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/edmonton": {
+    "source": "en/services/solar-panel-cleaning/edmonton",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/halifax": {
+    "source": "en/services/solar-panel-cleaning/halifax",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/hamilton": {
+    "source": "en/services/solar-panel-cleaning/hamilton",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/mississauga": {
+    "source": "en/services/solar-panel-cleaning/mississauga",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/moncton": {
+    "source": "en/services/solar-panel-cleaning/moncton",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/montreal": {
+    "source": "en/services/solar-panel-cleaning/montreal",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/ottawa": {
+    "source": "en/services/solar-panel-cleaning/ottawa",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/quebec-city": {
+    "source": "en/services/solar-panel-cleaning/quebec-city",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/regina": {
+    "source": "en/services/solar-panel-cleaning/regina",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/saskatoon": {
+    "source": "en/services/solar-panel-cleaning/saskatoon",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/st-johns": {
+    "source": "en/services/solar-panel-cleaning/st-johns",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/toronto": {
+    "source": "en/services/solar-panel-cleaning/toronto",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/vancouver": {
+    "source": "en/services/solar-panel-cleaning/vancouver",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/victoria": {
+    "source": "en/services/solar-panel-cleaning/victoria",
+    "layout": "service-city"
+  },
+  "/services/solar-panel-cleaning/winnipeg": {
+    "source": "en/services/solar-panel-cleaning/winnipeg",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning": {
+    "source": "en/services/window-cleaning",
+    "layout": "page"
+  },
+  "/services/window-cleaning/calgary": {
+    "source": "en/services/window-cleaning/calgary",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/charlottetown": {
+    "source": "en/services/window-cleaning/charlottetown",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/edmonton": {
+    "source": "en/services/window-cleaning/edmonton",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/halifax": {
+    "source": "en/services/window-cleaning/halifax",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/hamilton": {
+    "source": "en/services/window-cleaning/hamilton",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/mississauga": {
+    "source": "en/services/window-cleaning/mississauga",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/moncton": {
+    "source": "en/services/window-cleaning/moncton",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/montreal": {
+    "source": "en/services/window-cleaning/montreal",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/ottawa": {
+    "source": "en/services/window-cleaning/ottawa",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/quebec-city": {
+    "source": "en/services/window-cleaning/quebec-city",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/regina": {
+    "source": "en/services/window-cleaning/regina",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/saskatoon": {
+    "source": "en/services/window-cleaning/saskatoon",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/st-johns": {
+    "source": "en/services/window-cleaning/st-johns",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/toronto": {
+    "source": "en/services/window-cleaning/toronto",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/vancouver": {
+    "source": "en/services/window-cleaning/vancouver",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/victoria": {
+    "source": "en/services/window-cleaning/victoria",
+    "layout": "service-city"
+  },
+  "/services/window-cleaning/winnipeg": {
+    "source": "en/services/window-cleaning/winnipeg",
+    "layout": "service-city"
+  },
+  "/technology": {
+    "source": "en/technology",
+    "layout": "page"
+  },
+  "/terms": {
+    "source": "en/terms",
+    "layout": "page"
+  }
+}

@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Ottawa",
+      "description": "Bâtiments gouvernementaux, ambassades et architecture patrimoniale — Ottawa exige un nettoyage de précision qui respecte les structures modernes et historiques.",
+      "url": "https://dronecleaning.ca/fr/villes/ottawa",
+      "serviceType": "Nettoyage par drone — Ottawa",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Villes",
+          "item": "https://dronecleaning.ca/fr/villes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ottawa",
+          "item": "https://dronecleaning.ca/fr/villes/ottawa"
+        }
+      ]
+    }
+  ]
+]

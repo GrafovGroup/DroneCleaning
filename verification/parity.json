@@ -1,0 +1,7173 @@
+{
+  "pages": 298,
+  "matched": 298,
+  "errors": {},
+  "languages": {
+    "en-CA": 149,
+    "fr-CA": 149
+  },
+  "occurrences": {
+    "meta": 6258,
+    "headings": 2995,
+    "links": 26844,
+    "images": 408,
+    "svg": 18546,
+    "controls": 974,
+    "forms": 2,
+    "details": 30,
+    "languageLinkChanges": 296,
+    "schemaBlocks": 300
+  },
+  "comparison": "Original byte hashes, title, metadata, discovery and social tags, JSON-LD values, complete body tree and text.",
+  "exceptions": [
+    "Ignore whitespace-only lines used for formatting and non-rendering comments.",
+    "Omit runtime scripts and the empty framework container. Require offline CSP and local controls.",
+    "Apply the published language-switch rule from hreflang before comparing every anchor.",
+    "Allow only the dialog method and optional slash breaks on the two quote forms.",
+    "Compare JSON-LD separately as parsed JSON. Runtime head scripts and remote style hints are not replayed."
+  ],
+  "results": [
+    {
+      "path": "/",
+      "lang": "en-CA",
+      "bodyTextSHA256": "190e942b1f6796a201f46e05b4c32ef977cc9d34bb86c286fa6d55620c543c47",
+      "counts": {
+        "meta": 22,
+        "headings": 53,
+        "links": 124,
+        "images": 30,
+        "svg": 129,
+        "controls": 9,
+        "forms": 0,
+        "details": 15,
+        "languageLinkChanges": 0,
+        "schemaBlocks": 2
+      },
+      "languageLinkChanges": [],
+      "issues": []
+    },
+    {
+      "path": "/blog",
+      "lang": "en-CA",
+      "bodyTextSHA256": "7f060d718c98ad76903ef33c0e4a8ed7390bd92583eefbd45883368f85efe80b",
+      "counts": {
+        "meta": 22,
+        "headings": 12,
+        "links": 92,
+        "images": 6,
+        "svg": 51,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/blogue"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/case-study-toronto-condo",
+      "lang": "en-CA",
+      "bodyTextSHA256": "11c04527175f3ead810046952b6856b5d0c0b6c28dd16bbb6cbf68b5f35296b1",
+      "counts": {
+        "meta": 22,
+        "headings": 17,
+        "links": 89,
+        "images": 1,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/blogue/etude-de-cas-condo-toronto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/drone-vs-traditional-cleaning-costs",
+      "lang": "en-CA",
+      "bodyTextSHA256": "c2bf1d259c3bf5688159e47f4d9e9d169af3f8f0e7a92c7fc9619a3bed134854",
+      "counts": {
+        "meta": 22,
+        "headings": 17,
+        "links": 89,
+        "images": 1,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/blogue/drone-vs-nettoyage-traditionnel-couts"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/future-of-building-maintenance",
+      "lang": "en-CA",
+      "bodyTextSHA256": "7509d9ec7b5c7d60cad6ae0dab1d4c5f552453f06c794e839a8af6a0e87c2251",
+      "counts": {
+        "meta": 22,
+        "headings": 17,
+        "links": 89,
+        "images": 1,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/blogue/avenir-entretien-immeubles"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/how-drone-cleaning-works",
+      "lang": "en-CA",
+      "bodyTextSHA256": "f41eed020f6050aadeccb1eedeb75f1fcb90e8a99fa1ab765288121ec055d8db",
+      "counts": {
+        "meta": 22,
+        "headings": 17,
+        "links": 89,
+        "images": 1,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/blogue/comment-fonctionne-le-nettoyage-par-drone"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/solar-panel-cleaning-efficiency",
+      "lang": "en-CA",
+      "bodyTextSHA256": "9d8e182447df157406d46da8b4de299bfa957a92895942ab7815509c752f5671",
+      "counts": {
+        "meta": 22,
+        "headings": 17,
+        "links": 89,
+        "images": 1,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/blogue/nettoyage-panneaux-solaires-efficacite"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/transport-canada-drone-regulations-2026",
+      "lang": "en-CA",
+      "bodyTextSHA256": "57c22f03cb8f697e434bafcf4ef498e1a02c9c4ba0bfbc19a46dd7b6a762ffad",
+      "counts": {
+        "meta": 22,
+        "headings": 17,
+        "links": 89,
+        "images": 1,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/blogue/reglements-drones-transports-canada-2026"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities",
+      "lang": "en-CA",
+      "bodyTextSHA256": "591fe6468db39647717fcca65d9044969a9ac39f5dfa4f08e8d510e7dd235bb3",
+      "counts": {
+        "meta": 22,
+        "headings": 32,
+        "links": 102,
+        "images": 17,
+        "svg": 68,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/calgary",
+      "lang": "en-CA",
+      "bodyTextSHA256": "38d120862be9ad997bb88e5121ac7c36e6e8ed1a5b3b074c39b816442e96dc00",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/calgary"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/charlottetown",
+      "lang": "en-CA",
+      "bodyTextSHA256": "6f3e05ece77b280b488e6d7fff8f8c398c40f0f90b0e0b97d0836172be30a3ff",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/charlottetown"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/edmonton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "6f8aeac1b1621aa18ae995178f0fd601ba44b820e1eae86fc1ec417c1670ffab",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/edmonton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/halifax",
+      "lang": "en-CA",
+      "bodyTextSHA256": "88fdd36268c87aedcdce9f67fac75c924984696d65116b890049a8d2de6445ca",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/halifax"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/hamilton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "3df84e87aa999c404ea9761cf543ef81579bc3d146c87872f7e612e288082c87",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/hamilton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/mississauga",
+      "lang": "en-CA",
+      "bodyTextSHA256": "d7e305f3e94f1e587c44f7724e38a8b02e3e89aa052706776e4ab8e14ca36ab0",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/mississauga"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/moncton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "451dedf76c0f9262d3e5160568f7fc88d756deab7064e04a969518a93364828c",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/moncton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/montreal",
+      "lang": "en-CA",
+      "bodyTextSHA256": "cfd9f98eae76832a8e99b45abbcede90afb3dfa2f09c546fa442bfe542e584dd",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/montreal"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/ottawa",
+      "lang": "en-CA",
+      "bodyTextSHA256": "da702df5164af8d31c8329b83a7ed4d862387c5a197cc0301595e5b06737dfe5",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/ottawa"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/quebec-city",
+      "lang": "en-CA",
+      "bodyTextSHA256": "1b065c2d666e03367a688470e3f5f4f96e553ef2ffd41a692b73879360995e56",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/quebec-city"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/regina",
+      "lang": "en-CA",
+      "bodyTextSHA256": "1d10a081b26559f7f181a8e7e4719d925f598cf283b5cf1f11537e23ce695707",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/regina"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/saskatoon",
+      "lang": "en-CA",
+      "bodyTextSHA256": "6c7c8da648105e834f70bebcbb35c48036ff3a3e4de3cb3c5fca8200020a9f13",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/saskatoon"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/st-johns",
+      "lang": "en-CA",
+      "bodyTextSHA256": "46954868992e7215068b3463c302a56b4d994f48ac5fda53c4f82c5ad098b9d1",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/st-johns"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/toronto",
+      "lang": "en-CA",
+      "bodyTextSHA256": "113eddb5689be5932ff2d10d0c44222d71d0813024251a0a99cd99a2c360b551",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/toronto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/vancouver",
+      "lang": "en-CA",
+      "bodyTextSHA256": "df8da46b179af084496af7415a1a2352a9ff33e86966dd7f0951233f158c6374",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/vancouver"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/victoria",
+      "lang": "en-CA",
+      "bodyTextSHA256": "09a6e8b007a8ec2238cacbcb67d6e9ca81272c474a89b2b45db21bf70d4cd5ca",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/victoria"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cities/winnipeg",
+      "lang": "en-CA",
+      "bodyTextSHA256": "d4fac05970d1054186bb4a7171a476361af327d6f2c5dd991db25ba6619e3dee",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/villes/winnipeg"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/compliance",
+      "lang": "en-CA",
+      "bodyTextSHA256": "fdba21a00db7a7bec701ae559632a5006ccb0386fc9cfb0307a6f3386e0f443c",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 86,
+        "images": 1,
+        "svg": 67,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/conformite"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cost-comparison",
+      "lang": "en-CA",
+      "bodyTextSHA256": "a78463772f520c041704d83be760c031d96290001312d5208c0b386e10f1bcd7",
+      "counts": {
+        "meta": 22,
+        "headings": 11,
+        "links": 86,
+        "images": 0,
+        "svg": 51,
+        "controls": 5,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/comparaison-couts"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/for-operators",
+      "lang": "en-CA",
+      "bodyTextSHA256": "261c5769db205f9b9241f2331ececb51561be5d9d7eea601cdca3bd7f63210b7",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 86,
+        "images": 1,
+        "svg": 57,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/pour-operateurs"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "4c4ee6169869ccd126cf0f2908949c547010e12119a69294e68318f6632f133e",
+      "counts": {
+        "meta": 20,
+        "headings": 53,
+        "links": 124,
+        "images": 30,
+        "svg": 129,
+        "controls": 9,
+        "forms": 0,
+        "details": 15,
+        "languageLinkChanges": 0,
+        "schemaBlocks": 2
+      },
+      "languageLinkChanges": [],
+      "issues": []
+    },
+    {
+      "path": "/fr/blogue",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "3067753b3b7e54e918be9c993ac746c590c481e5eeac78b55d3d4895d8dcfa5b",
+      "counts": {
+        "meta": 20,
+        "headings": 12,
+        "links": 92,
+        "images": 6,
+        "svg": 51,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/blog"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/blogue/avenir-entretien-immeubles",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "f56ce2e678da089cc4f47829d9616530d4ff2dcdf923c7d0edc6d1be4cab0d5c",
+      "counts": {
+        "meta": 20,
+        "headings": 16,
+        "links": 89,
+        "images": 1,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/blog/future-of-building-maintenance"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/blogue/comment-fonctionne-le-nettoyage-par-drone",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "0fef140f1aaeaccb60c1cb3aa9254bb3de8bee073eb6223afc4c45dfb6373820",
+      "counts": {
+        "meta": 20,
+        "headings": 16,
+        "links": 89,
+        "images": 1,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/blog/how-drone-cleaning-works"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/blogue/drone-vs-nettoyage-traditionnel-couts",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "df02d63cca14278e0f43dbb4ab75432d496f9f5d26f585806e7fe6e15c414dd7",
+      "counts": {
+        "meta": 20,
+        "headings": 16,
+        "links": 89,
+        "images": 1,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/blog/drone-vs-traditional-cleaning-costs"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/blogue/etude-de-cas-condo-toronto",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "b903df523674ec725291376a6928aa79c7a2943c37fef65babb24d2c0b19aa16",
+      "counts": {
+        "meta": 20,
+        "headings": 16,
+        "links": 89,
+        "images": 1,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/blog/case-study-toronto-condo"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/blogue/nettoyage-panneaux-solaires-efficacite",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "470a4933c3cff53f5205d4885e2b381b67775151ec25b26b37be00c5b24d77b7",
+      "counts": {
+        "meta": 20,
+        "headings": 16,
+        "links": 89,
+        "images": 1,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/blog/solar-panel-cleaning-efficiency"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/blogue/reglements-drones-transports-canada-2026",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "07671b17b22a420554a2688ed768465d63919ddea0559338057b970a6df12f5d",
+      "counts": {
+        "meta": 20,
+        "headings": 16,
+        "links": 89,
+        "images": 1,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/blog/transport-canada-drone-regulations-2026"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/comparaison-couts",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "e0cd99b19f71e27761ded957d13eedb9c1ee67076f4a273e226533e5efcdf31c",
+      "counts": {
+        "meta": 20,
+        "headings": 11,
+        "links": 86,
+        "images": 0,
+        "svg": 51,
+        "controls": 5,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cost-comparison"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/conditions",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "c62ea6e18238632fbc3936cdb0fd3c443d3055772108cccb24df81aaaf3eb12a",
+      "counts": {
+        "meta": 20,
+        "headings": 10,
+        "links": 85,
+        "images": 0,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/terms"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/confidentialite",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "2068b9c2e680f91a2054757e44939ff4e4aa7d93021cf15918e4ee8be33008d9",
+      "counts": {
+        "meta": 20,
+        "headings": 10,
+        "links": 85,
+        "images": 0,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/privacy"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/conformite",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "29ec5cfe9bd346d1175c7fac0c2cf5c670a1b4e94df21f99d2f32261a2cc163a",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 86,
+        "images": 1,
+        "svg": 67,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/compliance"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/industries",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "5eeb5a566d3b08e51a5b929772b755cbfdc1d6ba639becb7abd80994b2d807fd",
+      "counts": {
+        "meta": 20,
+        "headings": 10,
+        "links": 90,
+        "images": 5,
+        "svg": 55,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/industries"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/industries/batiments-patrimoniaux",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "b912c1ddc5584f64254919f9100b10fe1157845592176585951ea5b202397811",
+      "counts": {
+        "meta": 20,
+        "headings": 10,
+        "links": 87,
+        "images": 1,
+        "svg": 57,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/industries/heritage-buildings"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/industries/entrepots",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "98a68aa4299d2163134646b3fe1757341ae30e3ddb835ba59d59611c3fa78356",
+      "counts": {
+        "meta": 20,
+        "headings": 10,
+        "links": 87,
+        "images": 1,
+        "svg": 57,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/industries/warehouses"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/industries/fermes-solaires",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "2d8fa1483e3ecae0728a186a93c8b62aca1d8cc024e80e5e8d8b10b19954a1a9",
+      "counts": {
+        "meta": 20,
+        "headings": 10,
+        "links": 87,
+        "images": 1,
+        "svg": 57,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/industries/solar-farms"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/industries/immeubles-commerciaux",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "c791e897a7558109cf6ed4094d7fceb11ee06a9a6d50dcba28711527ae6c144f",
+      "counts": {
+        "meta": 20,
+        "headings": 10,
+        "links": 87,
+        "images": 1,
+        "svg": 57,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/industries/commercial-buildings"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/industries/tours-residentielles",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "6109f4c5246d3833dc6b9fcf40eec75ab246ebc32c35c8da138e00c12dd2dbe5",
+      "counts": {
+        "meta": 20,
+        "headings": 10,
+        "links": 87,
+        "images": 1,
+        "svg": 57,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/industries/residential-high-rise"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/operateurs",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "42834cf148247507f43e9a826730b5e7470cd08a662ecf2f1924d68b6427bb77",
+      "counts": {
+        "meta": 20,
+        "headings": 11,
+        "links": 109,
+        "images": 1,
+        "svg": 68,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/operators"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/pour-operateurs",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "e1e336fe5ae4fd7e0dd38e2452e76323eb0cc0a706b204e5b1828be32c809d66",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 86,
+        "images": 1,
+        "svg": 57,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/for-operators"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "1899b2db800cdd2c1bab0092f4633b1b71d6e62b56e44e4d0979f6a5e2fe1b28",
+      "counts": {
+        "meta": 20,
+        "headings": 11,
+        "links": 91,
+        "images": 6,
+        "svg": 56,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "95f4b75f3d0ab1d441ff33b92ff7a871256c450c9fb7abc62369cb5ca9763b8b",
+      "counts": {
+        "meta": 20,
+        "headings": 11,
+        "links": 98,
+        "images": 1,
+        "svg": 61,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/calgary",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "ff93e87154a767ee7f3ddc4f53c03f4fb7fe4b37ab98c95bb51b1c7c80f7c268",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/calgary"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/charlottetown",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "4c8e5be42352ffd840180221cfed1f551f8d7c80ec802afb5b3b7229d82d9d92",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/charlottetown"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/edmonton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "783c4a9a1fc0c3709054c88d5d0b7bab91d2e828f40cbcd9f802519ec46c2253",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/edmonton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/halifax",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "19d42f8bce697549187ff40d5a0f50f49833cfc01c684dec7637b22dd17d97d2",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/halifax"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/hamilton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "9abf23eab06cb3459f1dbcd981fb6eefa40f73b7f6431c16ff8b2f05bbdc6866",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/hamilton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/mississauga",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "abe94fe0fb93a2710bbe8f1a07636580c4d6f24a37037c7b2b0af336f945f6e3",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/mississauga"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/moncton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "cb3380891e1d096af04601a6645f70ef1754cb84d8ff872ca35262569e42c22d",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/moncton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/montreal",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "0938a745e6927984eea5e1fac341f07a9550a581ddb5d3169ddfb53aeece05fd",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/montreal"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/ottawa",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "30db926412a6f6c79ead9e641ea86c310c696d2fccd75a228b43db3aeea3e223",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/ottawa"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/quebec-city",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "1e80917e401bd6655545d89beac8990b5e600b38f32339b14ac567806de421e4",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/quebec-city"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/regina",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "55789ae8e8c38d513040200d66cc5dd88fe1ce8f95c05f61a8c50af1462f4dbe",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/regina"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/saskatoon",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "649286660d8351578870a9a83dbd9943336256dd872b3d39e1bafb54fbd99803",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/saskatoon"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/st-johns",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "62008e69b8b2072073719d2049b673bee5fd5c9ea02b2fe3b8f289c94a5ad72c",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/st-johns"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/toronto",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "002ae42fb5eac16442b43dace31518ed5709eefd18fcaae8ba1249a6dc4f4cd3",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/toronto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/vancouver",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "f074ba74963ce6a01f5f53ce33e8beb1eef26815497fcd79a7f7cca3c4474dc0",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/vancouver"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/victoria",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "fb9d2cca43d46e6b32adb1db033c08844f0af55152ce24ba1fae0e94b6f2065a",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/victoria"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/facade-immeuble/winnipeg",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "fd2edc203de1dd43e18e0bad8abf1d7e1d6f0ce8b95d0432600d5084cf36d9e5",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/building-facade/winnipeg"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "525bff7edbc54c0c6c2e12dc3b9ece9615fcae3bce3601404f9ac447fad1a929",
+      "counts": {
+        "meta": 20,
+        "headings": 11,
+        "links": 98,
+        "images": 1,
+        "svg": 61,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/calgary",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "3b4b2de3fa63f9f9501491c64f550621bee51f9d5505a592e96b95741fa930d5",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/calgary"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/charlottetown",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "d7dce5ad63f47c49c14d02b888974df0636aa456c599cf5a7093670a134b2310",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/charlottetown"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/edmonton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "4c07c73047a677561480b60f30d6ec088e073457830a381b0ed5a67802a9df26",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/edmonton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/halifax",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "859d6aebbd311ac8a9ad3ff6e57242c128808397f40a26b5e0a43fb4806ba765",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/halifax"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/hamilton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "2ec7c4bc9cebb1c2882ecd8eaf143b30ba202db90ead501d970125f65b585406",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/hamilton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/mississauga",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "0ae3e4650802d36fa7fb6aedd7070c7b5d80b8f429d9992a5634dd29886c5e50",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/mississauga"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/moncton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "8382f760020e629c4bd194610ce3551516fb5e7d540bbf603d9d77d7309d5d9d",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/moncton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/montreal",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "90aef7df3232d06a28f4a8cfce8d3a1671f36627eda73a03c6903f10498ac2f5",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/montreal"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/ottawa",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "800c6870da9fa56ae1f2376fbd569cd8951c9fa58675b98657ea0343dda68f50",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/ottawa"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/quebec-city",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "0705bdaa68a69d94cf7c006a8b8a9a9623b58502cca60e23b2c719b20c278fa0",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/quebec-city"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/regina",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "2038934ad922c85bbdf42a7dc1abef269b35e3055efaeaf56457905197afc07a",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/regina"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/saskatoon",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "3eca61e2a1af827900924a9166e56654f7269a3c55cd1ffc00ea28dac2ed9772",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/saskatoon"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/st-johns",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "86b29b9b6357d5cd4293565bcd9051b69c3be66f125efd9002219343c5e19a0a",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/st-johns"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/toronto",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "09816a7f609b094f0fd2188b520842bf5d82d469f027e6f2543724b2e8330e9b",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/toronto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/vancouver",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "fda85376e537540b64edabd6325f2993282f4c2c5e6eb361632819441437e607",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/vancouver"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/victoria",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "c2590a38e02c230f33a470264b2ee6cfde13f234638b01bf025351f235da36d4",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/victoria"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/lavage-pression/winnipeg",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "4949dc0bb97938e7f04e3ff317f35f1062d210ab4f1a6acb942f17fe57bdacf5",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/pressure-washing/winnipeg"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "a964055fa27b0206d3efa622145813d8ef0510d848fe894167113180b757818f",
+      "counts": {
+        "meta": 20,
+        "headings": 11,
+        "links": 98,
+        "images": 1,
+        "svg": 61,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/calgary",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "1f1cfc4dbddc5396d3df5f42a1475cf7eb9f7e2a8f5efe3b9a8ab201ebc8e053",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/calgary"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/charlottetown",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "bf58c6eac85d3ac2e489a4fc5ce903dcf31780cd431f3f416f231c823c93c28a",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/charlottetown"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/edmonton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "706c1dc29baab97e77aa6da31265ec667eb8b4e3286c61970be8658d61bd7940",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/edmonton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/halifax",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "d6d6a8bd255ff563736733c330ee199158aecb2f05119ce271d0abfd176184ed",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/halifax"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/hamilton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "0404682fa4ea43bf3a258707a4bca098b660e3b9f50df5c4c1f2a73358230ef6",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/hamilton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/mississauga",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "8482f4f7b101cbe7a8cc4b0fed9a431131d78aa2f56a646c10ff6626411b858e",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/mississauga"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/moncton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "81bc254274a8e511400dc24fb9aa7ca39b9bcc81eb0413de43fe348720116037",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/moncton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/montreal",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "989a8b4df1c9d7e8f409bbd83ffa901fb7dc371ae7211104e71ec1792f99a4d8",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/montreal"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/ottawa",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "460d566e47e2ca3129a12b5c41a68344e3ba0e3f9cdc154cb963c4f26d885c36",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/ottawa"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/quebec-city",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "e7a86478f7a4bab1e91da8c3924d8dc128aa528263c93b4902bddb74035e623f",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/quebec-city"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/regina",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "2d8dba169b22f10c67d48cb2a73ae65103762c9cc77a77d84abd0f435e7a6392",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/regina"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/saskatoon",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "fb9f96e7389a3b81df5d6dd8c9d84ee6ef692fcdb0034322604999d8f8cc8df8",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/saskatoon"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/st-johns",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "6d1beaa927eaab182c19ba86b4b4e75c7f4b0a966821423055390ea4c0c2ab90",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/st-johns"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/toronto",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "34f7a0793f703131d2c2085ad8e737e6a49d38a9202a3703367ae972d1bc9068",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/toronto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/vancouver",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "848b7850b3faf9c451bce8332e1625dd40edb5bd43b67fb20dff1e61ba7ce001",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/vancouver"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/victoria",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "2c9ad472043ece155c0ca6c2b08f3dbe50f194d0e1d3df9bd809b05197e6b907",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/victoria"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-gouttieres/winnipeg",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "8c2d45930e66695bb48954bc4eced2f4abfbe2171fc2997577f56afb14f9a523",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/gutter-cleaning/winnipeg"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "684f0da66d4ce21d2c1323e6991044cdd0ddb3e45104d3cf40c6e354e69a91d2",
+      "counts": {
+        "meta": 20,
+        "headings": 11,
+        "links": 98,
+        "images": 1,
+        "svg": 61,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/calgary",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "9238434de382d57d4f72bc92e3f37f2fbefcac550bbc2a5e882371c9744a8f7d",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/calgary"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/charlottetown",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "0d818736ddfb92eeefe14e15f9dd95a625a99380de57d422ae985a01e4120364",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/charlottetown"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/edmonton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "1b978f6bb4adb5ab51b573568cfc43b9bc307be290e48d6b678d8fd7108952e5",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/edmonton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/halifax",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "b2fd0a78abc201c59938aa4591859ffb91b866fbff6aed1b510cbcb8c3d42b31",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/halifax"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/hamilton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "e75f7ac2c62df4ccf0026d1d86f4f4fb7b24713c8ed571d2d7b970b5f2845e36",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/hamilton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/mississauga",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "e6d52e6a3c515fd51d5923f676acedefb390f1087e667ce3cc7c670a6cd372ee",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/mississauga"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/moncton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "109bfdd040ed0368eb02b6fb7b268d8fd505f652ce14e32910a0ee66e2f3d491",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/moncton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/montreal",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "503bbce15e91e5738af88338e7bc9011cdf9681ba6d3d46002ec8707ef301c9d",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/montreal"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/ottawa",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "53d73b6777e0c2f9fc48019fce89d44790ce0f48333c085388ede6a113c0d6b1",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/ottawa"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/quebec-city",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "7ae6a7e78c578dc6106ecf1f2dfea949215f8bad5066ba6b958711c613456185",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/quebec-city"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/regina",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "34f2ce835011572d132d277d4fd8d62254253643dbc9a0c0d9e4a91d16a90238",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/regina"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/saskatoon",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "6dbf4ca051d69a9651a798e85c3a0626901bc5165bf84ee639986305da157ca0",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/saskatoon"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/st-johns",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "9009d673b9b14aa009062c2870bb0741a1d219c02af2b3015d6357cb88727c45",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/st-johns"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/toronto",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "9e991d14f53f33f4ca9a121c014b6729110be80aa87d4f86dffe35e1f7684d52",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/toronto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/vancouver",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "219ca761d61cc38a393219ce2ef0f056aa9180d4961747f4e41e288990951a0e",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/vancouver"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/victoria",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "6c5b36b950df975815c6da032d5829349f8e0dd3c596096510bf653d1d7899f5",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/victoria"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-panneaux-solaires/winnipeg",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "f272ee244395a3bf0a3489b407b7b70e847b1e1d65c9bdb98217d2c3404caceb",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/solar-panel-cleaning/winnipeg"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "de22b6eea06e1f0c2ea289a9e1ebfb152e754d69b1b502ade08f450ba2ffc1fa",
+      "counts": {
+        "meta": 20,
+        "headings": 11,
+        "links": 98,
+        "images": 1,
+        "svg": 61,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/calgary",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "dbcf883ce63336a119f9ef7d8f85b5582e17ed98f32020f169ca3a8f680c25c7",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/calgary"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/charlottetown",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "2a9e4455260b2ad483bfebbc1209e3dacad7c0f38f219314c1c18854e0f66af1",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/charlottetown"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/edmonton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "481e813cef394147cabb6ef3c3cc60b65390d8d8a145b0ab947de292e301fa97",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/edmonton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/halifax",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "d7fdd337140f1e2aea4e1dd6752c625f22871dfc411202df4e67f35338a92613",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/halifax"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/hamilton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "80997113771bd9193c66201854e9b7346b9bf0d558d936fcce0276bc1c96926a",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/hamilton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/mississauga",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "a8a81a4133b1074174fd2e2f0c71f9eea44c96429e4e81a8f723b3e5e6273d8d",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/mississauga"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/moncton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "025c1fad189508c31b77fe5c1504b62ff0bd75aaccbe6130b480597ca47f9101",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/moncton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/montreal",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "b27c66ba182a6a22441f5137037c9e062a8a7a3187b23ec2f63fc38936375821",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/montreal"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/ottawa",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "21388398333fa63ec37305d7eb500d80866183919e83053f269a1385ff266478",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/ottawa"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/quebec-city",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "f536c7ae0be77d15dc27cf9f231cffbc2dbd2b91b7b4a6bcbbcaebfab175a991",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/quebec-city"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/regina",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "e57321022fb29ecae43eafe76a6f933fcf593430905f1b3b4e6a8732deeb6b18",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/regina"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/saskatoon",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "9d265dc025ab071d1abf5cc2137ec23a9dedbc54051183c0dfa6f9d82df3d98b",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/saskatoon"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/st-johns",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "d99e7a021485e47d2ef8692131515f3e25417ac05ab38ff0296734bce466fa2d",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/st-johns"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/toronto",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "c6b5f939f7fc7d11d895fc8e88ee4f93c3ed044a373af524eade098d2751a9e4",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/toronto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/vancouver",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "d78974a6b54b5588394e066df54f6193e54e8278f6434985a19002afbd434ce1",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/vancouver"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/victoria",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "40660b6a57a5f774bd47ff7777228607af862fcd2b5267e1037fa102b3b854cc",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/victoria"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-toiture/winnipeg",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "2551be738cdb2121ddc569e8ad1e6c727781977295441a294c6883c03a140011",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/roof-cleaning/winnipeg"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "fa33e7f4fe9d6aaaedded7cf7f140c2b69237715eb3113c98b12bdaf7c118835",
+      "counts": {
+        "meta": 20,
+        "headings": 11,
+        "links": 98,
+        "images": 1,
+        "svg": 61,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/calgary",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "8266a2892dced7bde1dcf54f60f74c60c382a74fb0c16724bba305a8f8bc898c",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/calgary"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/charlottetown",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "539b8818ec5293d3adeea6f3f54e12eba9a9d533b970ecffb5614eddd811e2d1",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/charlottetown"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/edmonton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "a7f2048c2340d240a86513e30fcae914ce7444e98e2a925133817aa52bbe874e",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/edmonton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/halifax",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "cdd9efc94290527ce65fa7c8c9e26f0f8558570b39d9325efa10d9ff0c2100b6",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/halifax"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/hamilton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "90a8ef2c73f077a1221c034b209e703d9cfd25843605c0112ec9091e14a75f48",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/hamilton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/mississauga",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "9d244fc6fa318424895432f77fcb7ce7787badb26194473f133f795d04c48ffe",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/mississauga"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/moncton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "de25a1eb9c8cfd7c2d562cf19c9fbcea241404eafa1c4f9deb463bfab2e83670",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/moncton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/montreal",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "3c6ff85a8242f37c3c3a1e3eb6d4a57c948f18e0b74600bd16e646ec31883ba6",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/montreal"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/ottawa",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "66885d6d282f94e6e9738982f63cf9041ec7966a3950338eabac48ba36cf8036",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/ottawa"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/quebec-city",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "0a6e3ea68d35e5c0e82ea30186755ce4b66c1ced48634eb98f3c31e78b0db2ee",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/quebec-city"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/regina",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "a916d4a5f31d3fd47db05a09ca98e04192f9276e72c35b778b44b5317abcf62e",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/regina"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/saskatoon",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "8f43b377f2ed83ec3d3c353d5b1971fcb7041b01f24e67b2fb4dd962f094f3f5",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/saskatoon"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/st-johns",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "075f069dfbc0a28a01e2ff688d049292faaed0af68a1507a907a77abcd75e4fb",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/st-johns"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/toronto",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "c75bd207ef6315eea2c03fbea8246ec689001ff02733fee3b9ff4217461c9387",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/toronto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/vancouver",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "e7260512d09c3e9e4652869ac0215c580f5a8b259454173d506e824dc58b8904",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/vancouver"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/victoria",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "b7f96fbde8ab602dda84d7ea1b45ea74ca02ba8db4eaaf4af14aecc9c14208ef",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/victoria"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/services/nettoyage-vitres/winnipeg",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "b6f5ceee081df103805c072cba2cb6d8730c9dadbcfd95722e01f239332301d2",
+      "counts": {
+        "meta": 20,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/services/window-cleaning/winnipeg"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/soumission",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "21058f06d7d07a8a87af65af471ed6b7c853f6bf20232c8a60b104b20b08df02",
+      "counts": {
+        "meta": 20,
+        "headings": 5,
+        "links": 85,
+        "images": 0,
+        "svg": 51,
+        "controls": 26,
+        "forms": 1,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/get-a-quote"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/technologie",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "0a872580171dc22e72094dcfa13df18a598b6068b711162aafbbf2a604bff11e",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 86,
+        "images": 1,
+        "svg": 72,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/technology"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "48f309ed97efaed3161ff64be64c0d751c3dfbce8968522deba38eb0ae467a6b",
+      "counts": {
+        "meta": 20,
+        "headings": 32,
+        "links": 102,
+        "images": 17,
+        "svg": 68,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/calgary",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "97961137c890086676d544ff2fb1ce2d6b15d96a02d6b69e5b281816610df075",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/calgary"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/charlottetown",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "c72b813dc893fffb4298fe09262d31450a1d7cc5f52ad05d41478d0d39a1fb63",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/charlottetown"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/edmonton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "5ca6de3a89ea0deceee8cc361ff69dca33a46ce7a48a3dd0f1a5a7a08ab3160a",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/edmonton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/halifax",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "7d0945644e7dd988713d09fc04e29e1923ab60c0ee97f19fead9041781a707af",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/halifax"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/hamilton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "686cf1ce503f7924a409710bf789612f50a51ddbc1e4cc0d3f01cd94ee41b5c0",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/hamilton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/mississauga",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "acccfdcdbe511d7ca769360a30319b8b0844c2a7069f48ebc409d54e0c894b71",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/mississauga"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/moncton",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "560745c0c9125491bbe909f95c445ce53b8b75afa493beb74be4eeb7b8b9da0a",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/moncton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/montreal",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "4e16115ee75766297fd10ca0e240ea5f8d669f4534d2a7aeff81d2ece10a7f0c",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/montreal"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/ottawa",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "21783389205050c4daaae60e912c727cf354bea5a896d3ab9870518dd3b77329",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/ottawa"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/quebec-city",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "8234144df39a4ef416c4b7eae4ed3e0c1beb5a81361b15d4bb29037d6698ed06",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/quebec-city"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/regina",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "2373ccbe833c0994647e781cae08d4536950d63e1255ef4307c133d9bbb6a15f",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/regina"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/saskatoon",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "ee13457ff0b2c6f23247f7e8fa85994a2c1656d45851877257dc50809d049ff0",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/saskatoon"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/st-johns",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "e78f5b3c32b2bde3fb2fb5514cab56395e096b77bddee3253b9ad9cd308aab9c",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/st-johns"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/toronto",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "fc9cde9239a1cb795e7843a11d97f41dd69db75f6bcafcfdb252cf1e83214fcd",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/toronto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/vancouver",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "b2323e695584e70d409ca9df8bfb44124e5c037f73947417bd0e44efd7a3f203",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/vancouver"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/victoria",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "9bd15fdeea5473b64996bfe1c5a97c41f71f2e8aff3552d0b7a459dc883c9523",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/victoria"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/fr/villes/winnipeg",
+      "lang": "fr-CA",
+      "bodyTextSHA256": "0ce916d30464de909bb07ae86120f1c3b8b11bd4ec65f09a7f8775e4415558fd",
+      "counts": {
+        "meta": 20,
+        "headings": 15,
+        "links": 93,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/",
+          "to": "/cities/winnipeg"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/get-a-quote",
+      "lang": "en-CA",
+      "bodyTextSHA256": "14efea5bfc76d2a4a9dcab5fc5c9cbe466fa747126ad8e85f1279f47fa539f9a",
+      "counts": {
+        "meta": 22,
+        "headings": 5,
+        "links": 85,
+        "images": 0,
+        "svg": 51,
+        "controls": 26,
+        "forms": 1,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/soumission"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/industries",
+      "lang": "en-CA",
+      "bodyTextSHA256": "5af14aa6185944d9489eeb53b7ccfbdba4eb67909d73da893961dd7cda48a5f6",
+      "counts": {
+        "meta": 22,
+        "headings": 10,
+        "links": 90,
+        "images": 5,
+        "svg": 55,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/industries"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/industries/commercial-buildings",
+      "lang": "en-CA",
+      "bodyTextSHA256": "3d2cf8bcc963c9517c5f79e2e6ec9c93df5248de44c499f1cd5d79ed636432f3",
+      "counts": {
+        "meta": 22,
+        "headings": 11,
+        "links": 92,
+        "images": 1,
+        "svg": 57,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/industries/immeubles-commerciaux"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/industries/heritage-buildings",
+      "lang": "en-CA",
+      "bodyTextSHA256": "338a85f3e09043f9d1055b1c1104d292c7ab55fbcf590c17a7d21146647eda9a",
+      "counts": {
+        "meta": 22,
+        "headings": 10,
+        "links": 87,
+        "images": 1,
+        "svg": 57,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/industries/batiments-patrimoniaux"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/industries/residential-high-rise",
+      "lang": "en-CA",
+      "bodyTextSHA256": "8a8fcb347d1d56dc2e234da97bbec63da6712eeba03033f1b418d5565ede4916",
+      "counts": {
+        "meta": 22,
+        "headings": 11,
+        "links": 92,
+        "images": 1,
+        "svg": 57,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/industries/tours-residentielles"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/industries/solar-farms",
+      "lang": "en-CA",
+      "bodyTextSHA256": "62622db7a4e962a98199d2c7cbf8cf71457ff8df4812d00682873c2c8f1aa695",
+      "counts": {
+        "meta": 22,
+        "headings": 10,
+        "links": 87,
+        "images": 1,
+        "svg": 57,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/industries/fermes-solaires"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/industries/warehouses",
+      "lang": "en-CA",
+      "bodyTextSHA256": "c322d4c7424c9b22b8f5a18ae2e6e422b7f31345a69c6fa047becb81a002d611",
+      "counts": {
+        "meta": 22,
+        "headings": 11,
+        "links": 92,
+        "images": 1,
+        "svg": 57,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/industries/entrepots"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/operators",
+      "lang": "en-CA",
+      "bodyTextSHA256": "efb8cdd27efba3f4527596c83a6219689006031cdf0d4a1f00640c95837544df",
+      "counts": {
+        "meta": 22,
+        "headings": 11,
+        "links": 92,
+        "images": 1,
+        "svg": 68,
+        "controls": 21,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/operateurs"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/privacy",
+      "lang": "en-CA",
+      "bodyTextSHA256": "269629efb087fcd7fd59bc3a71aef80fba184248fdc923f9e49e7eed14ac86f5",
+      "counts": {
+        "meta": 22,
+        "headings": 10,
+        "links": 85,
+        "images": 0,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/confidentialite"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services",
+      "lang": "en-CA",
+      "bodyTextSHA256": "e48a5ff81630cd02999e99f6c630a5282ac581a23142c93f32d6e3d7bcdf5dc8",
+      "counts": {
+        "meta": 22,
+        "headings": 11,
+        "links": 91,
+        "images": 6,
+        "svg": 56,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade",
+      "lang": "en-CA",
+      "bodyTextSHA256": "47dc3e4e77f982952951efa6a6a1b125634aea962603fa98e9fe72ff695cf840",
+      "counts": {
+        "meta": 22,
+        "headings": 11,
+        "links": 98,
+        "images": 1,
+        "svg": 61,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/calgary",
+      "lang": "en-CA",
+      "bodyTextSHA256": "80d4622a8b5d2839cd7f340781e97d000be018f3c0c1ffc85e83bfbc1f4f081d",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/calgary"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/charlottetown",
+      "lang": "en-CA",
+      "bodyTextSHA256": "02f9a4ee40d299c30384f38ff61ccfd8adfb54d28b25c971062c6970601bc484",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/charlottetown"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/edmonton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "bf93fbf68af2277b13a9a5c38e63175dc1c15a643ea3b2ea9e1a7d14384946ed",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/edmonton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/halifax",
+      "lang": "en-CA",
+      "bodyTextSHA256": "b8a5b3a262ad631ccb77b91d09c01322cdd57c72e330be69504a22827c8e2780",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/halifax"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/hamilton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "5b8cbb55bef30e9ffbf7f25c468b597f7e22975734085027012ad738e1e01693",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/hamilton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/mississauga",
+      "lang": "en-CA",
+      "bodyTextSHA256": "fad5c46d5f2e5e0d759aeb5bea95d78364c3233b8e9f41b282c008e333dbeb56",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/mississauga"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/moncton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "b54f21410b7e3ea3f9ce63506e6348252bb323f6306bfc5f56963f4ee82acee9",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/moncton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/montreal",
+      "lang": "en-CA",
+      "bodyTextSHA256": "aefe2292ac50951ed391e411f38527f9c5de8aae5d110513420772b2a5bfc462",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/montreal"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/ottawa",
+      "lang": "en-CA",
+      "bodyTextSHA256": "3290387f23f45446deee30d4524260e42e4aedd9ab5a49fa5ff4d235264880f5",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/ottawa"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/quebec-city",
+      "lang": "en-CA",
+      "bodyTextSHA256": "9667f26bee0195429d06cbd0dc60686813b4c881feb13e0ad99f434a860c8fe6",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/quebec-city"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/regina",
+      "lang": "en-CA",
+      "bodyTextSHA256": "47801384751a9dc20dfe5c05906463e2f006e0b4251dcd3bbd90b0bc858acd6c",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/regina"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/saskatoon",
+      "lang": "en-CA",
+      "bodyTextSHA256": "18d115ca0b48858a4822f0611cf3d5d32aec228db589322de8acd45efdcfa925",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/saskatoon"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/st-johns",
+      "lang": "en-CA",
+      "bodyTextSHA256": "d853a9e145248749df0006acd7117afbb7d4ce01d7b0fa80e1e395a3b630c478",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/st-johns"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/toronto",
+      "lang": "en-CA",
+      "bodyTextSHA256": "762bc531e4246329d1eb74a34bb1f38b75191510b8f6b4b3c7b66e47396b786a",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/toronto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/vancouver",
+      "lang": "en-CA",
+      "bodyTextSHA256": "4eaebc26df15c1da08a9e4c5912d53c36750f1dc35aecf068ffa248e1b9b8024",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/vancouver"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/victoria",
+      "lang": "en-CA",
+      "bodyTextSHA256": "514223ae4d3d40e0075b5a8e283edcf9b0677e15a6454138e4d8d8aafbccff6f",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/victoria"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/building-facade/winnipeg",
+      "lang": "en-CA",
+      "bodyTextSHA256": "59ac72d4463876de88ca47fb593aa5abfc0ae73ae2cb5794b57c228120cc2ef5",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/facade-immeuble/winnipeg"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning",
+      "lang": "en-CA",
+      "bodyTextSHA256": "35e59fa14c45a1cfab2466dd717bc7f6050342d419a5ee464b9439206bcfdd6b",
+      "counts": {
+        "meta": 22,
+        "headings": 11,
+        "links": 98,
+        "images": 1,
+        "svg": 61,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/calgary",
+      "lang": "en-CA",
+      "bodyTextSHA256": "e3984d0c64c23c34cc375749e7223c54d4ffb7946f4ff16b8ebae6bcdd824e3a",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/calgary"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/charlottetown",
+      "lang": "en-CA",
+      "bodyTextSHA256": "7582088f2adba5287b5710ddf93dedd4636204da58a58cf4eb46ca431ba954be",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/charlottetown"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/edmonton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "003ea788e6e692b3b9d2da4648c7e1f1f1ba743fc8d07340ec61dc02b7adb139",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/edmonton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/halifax",
+      "lang": "en-CA",
+      "bodyTextSHA256": "edd63b347bbc1dd3dbea2bee403fc92d2eb8ccbe14a8b0c0b42a4f679d974639",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/halifax"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/hamilton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "c80ce5f126657711ba5d8c460350d388e13481d9d9d31a8255684f03c0fe5906",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/hamilton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/mississauga",
+      "lang": "en-CA",
+      "bodyTextSHA256": "50a0b2cc320172cd8c32951ac27c7ec43b6081cc5c05081f9f70582d3955d6cd",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/mississauga"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/moncton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "8223d103d1013045bb2b75b126f728bc0b7c5d811ec0620e6b7e062d0381ec70",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/moncton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/montreal",
+      "lang": "en-CA",
+      "bodyTextSHA256": "8fc20975727ab382fc0dd9b798a261095ffde40a7a4c50e5439d2efd3f27e62e",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/montreal"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/ottawa",
+      "lang": "en-CA",
+      "bodyTextSHA256": "b1dd22efcb0faa9030b03de0b3964fa7bdf88c4d774c106f5af2bfd6104ea32a",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/ottawa"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/quebec-city",
+      "lang": "en-CA",
+      "bodyTextSHA256": "fd0fe0636af8b4db77f96650504d673b285ef76686b39042a0b92b3d1687671d",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/quebec-city"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/regina",
+      "lang": "en-CA",
+      "bodyTextSHA256": "ba6c4a0facc899827f44876b35681085dc6b22f0384965ead4c750aed625caea",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/regina"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/saskatoon",
+      "lang": "en-CA",
+      "bodyTextSHA256": "5f0bb374cf219aa94fe09538de9f1d1a48b95c4c06d1faee5993239e91e10fba",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/saskatoon"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/st-johns",
+      "lang": "en-CA",
+      "bodyTextSHA256": "e064134ba3f096c92a250239220e99b1dcaedf0b4af49835c3da28d7b6cfdd08",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/st-johns"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/toronto",
+      "lang": "en-CA",
+      "bodyTextSHA256": "7545167a24d4174c8805e172ce521fd052523de320824ca99b9d47a15619df40",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/toronto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/vancouver",
+      "lang": "en-CA",
+      "bodyTextSHA256": "c782600093f4c7ec5db4dbfb92e61dff287c7fab005882c5bf5a56ecbd76a4e2",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/vancouver"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/victoria",
+      "lang": "en-CA",
+      "bodyTextSHA256": "12c2759ff30595a2824817bcd4cd55d8d901fae1ba70cd84887c98d3f0028040",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/victoria"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/gutter-cleaning/winnipeg",
+      "lang": "en-CA",
+      "bodyTextSHA256": "cc79b05549cfec458aab00e670678cdf5fbf42eb6da478d41b4dfe42496df411",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-gouttieres/winnipeg"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing",
+      "lang": "en-CA",
+      "bodyTextSHA256": "33f41f016fe3128567c5c8fd509d34c153ab3c26b7aca9d3a430395293495af6",
+      "counts": {
+        "meta": 22,
+        "headings": 11,
+        "links": 98,
+        "images": 1,
+        "svg": 61,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/calgary",
+      "lang": "en-CA",
+      "bodyTextSHA256": "e037a73eea83a780c93c25a531c1c0560585851fac3a313260a2f97900948a7a",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/calgary"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/charlottetown",
+      "lang": "en-CA",
+      "bodyTextSHA256": "e1c5d25d463b0610b395590e2cfaf26570e9e6981c2d992cb8ead4c1c314c999",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/charlottetown"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/edmonton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "23e0d1697346364dda2c8b6d79b50dabefb6c6e4524dcb5681553ee56006990e",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/edmonton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/halifax",
+      "lang": "en-CA",
+      "bodyTextSHA256": "09c852d03cc23e3aa133686afb74f3be7f905564901d328744c7a1092c926ef5",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/halifax"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/hamilton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "80cccee8aba1574d545e909d4c42a3238fe8e76a65d7e0561fe57c695bd293a2",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/hamilton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/mississauga",
+      "lang": "en-CA",
+      "bodyTextSHA256": "53b2c45c06e649a287a0f51b2c4553c44c2b49d2e3124532d68e72137726ed52",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/mississauga"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/moncton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "9a820c5df31f4fcfe3fdc98ace2889b1686504fa44b0d7cf6f31fe13cb64f80e",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/moncton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/montreal",
+      "lang": "en-CA",
+      "bodyTextSHA256": "32fb2d4f67de2b4a272482337accb57f3a1ff6c3f4d18ab5e363709d9afb45c1",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/montreal"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/ottawa",
+      "lang": "en-CA",
+      "bodyTextSHA256": "ee83e6f45eb72b771b7215bfdd143784cf4b40dc6aa452827f92b81e07ac143c",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/ottawa"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/quebec-city",
+      "lang": "en-CA",
+      "bodyTextSHA256": "f902ee7d68465483fc688025a6bd84aadf3fa4066a4f924e8b81909fffc86627",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/quebec-city"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/regina",
+      "lang": "en-CA",
+      "bodyTextSHA256": "b1f69234632de1da69264de60ad428d9ab8122698560ae62720c90efbdfd76a5",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/regina"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/saskatoon",
+      "lang": "en-CA",
+      "bodyTextSHA256": "aff292e2cc992ac86dbf40862bab33acbdbc291ed8bd4b49e0e4f91e031c5a29",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/saskatoon"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/st-johns",
+      "lang": "en-CA",
+      "bodyTextSHA256": "dd55da210cdfa87b3a62a01861486f692bb949cf28dcd83ed55089661dc26e24",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/st-johns"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/toronto",
+      "lang": "en-CA",
+      "bodyTextSHA256": "34da3d1d9c75f663d7fc9be45c0359de4cc3edcb90c75d38f743b80fe264884f",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/toronto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/vancouver",
+      "lang": "en-CA",
+      "bodyTextSHA256": "2b483f9ec5c554e1f7dfc56808eec39a57b7bb97d5878ebf456259471be561d0",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/vancouver"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/victoria",
+      "lang": "en-CA",
+      "bodyTextSHA256": "ceec43966a8406ee5c66dac07b8a834c2ffdd45256036e8dd21a6d94d8a601b9",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/victoria"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/pressure-washing/winnipeg",
+      "lang": "en-CA",
+      "bodyTextSHA256": "8d49395b4bfd04aa6d1bd7c99cdfb98f499e8599f8e9b60c22ba06dc44b9ca84",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/lavage-pression/winnipeg"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning",
+      "lang": "en-CA",
+      "bodyTextSHA256": "d426ad7106eca8699f593657799f4a2dd3ffbb58d576cce327adda702691d442",
+      "counts": {
+        "meta": 22,
+        "headings": 11,
+        "links": 98,
+        "images": 1,
+        "svg": 61,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/calgary",
+      "lang": "en-CA",
+      "bodyTextSHA256": "70c11c95f2dc31b0418d9e603b5c437ffa0584320bbc4e9398026f34d2509189",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/calgary"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/charlottetown",
+      "lang": "en-CA",
+      "bodyTextSHA256": "bf5ab8c1139d67dc14072e49cb0002c9ab5d09e65d6662af76ec97fc5094cd93",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/charlottetown"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/edmonton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "56b5e879702e9163f6fa81f2a1dc0301f773ec344752d727377725424d10cac4",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/edmonton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/halifax",
+      "lang": "en-CA",
+      "bodyTextSHA256": "eec8156ce5f60a1e9a2864069e57f30362344c2761be6416af5300db1c86ce05",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/halifax"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/hamilton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "26d5a1596b0b298132c38f0e533a3f5369f57bdbdfb6d74659a62fab2c87c207",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/hamilton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/mississauga",
+      "lang": "en-CA",
+      "bodyTextSHA256": "b61e27dca9f731947a3f0465046b2dcb9d493d18090e6aa7a98a5d2bbb5a52cc",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/mississauga"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/moncton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "3fe07577fa1f8a89a248cc054236cc8c2152e7dd2ed47ef514e3a34978fd2fb2",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/moncton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/montreal",
+      "lang": "en-CA",
+      "bodyTextSHA256": "04b210e91a58463f46144eb3ceeffb49d82748addce707cea88b0781b43abad5",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/montreal"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/ottawa",
+      "lang": "en-CA",
+      "bodyTextSHA256": "473a15d4c92637536ef25134815676da11af3d8351db6ebc81322b1f1543b063",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/ottawa"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/quebec-city",
+      "lang": "en-CA",
+      "bodyTextSHA256": "29dae3ef3c5d6d545bdcbd989537e6910671236363ac22d4aa8dd725f4faa10c",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/quebec-city"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/regina",
+      "lang": "en-CA",
+      "bodyTextSHA256": "eb1ae346eb135c68ae012a7aff2933cdbeced0cd0aef6c58289086198060b91c",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/regina"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/saskatoon",
+      "lang": "en-CA",
+      "bodyTextSHA256": "dfc1f1d5f3bbf072c5ddc4a71f659959f85ed48f0b32578a87eca82ea241f466",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/saskatoon"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/st-johns",
+      "lang": "en-CA",
+      "bodyTextSHA256": "de7bd4f07cd3d08455aa7c5073643fecb3f63d9a59a8dffd6f6b87a60bb9685f",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/st-johns"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/toronto",
+      "lang": "en-CA",
+      "bodyTextSHA256": "22c15e5d7fbee9eb530b829d85565c36dbd80e8acdfc09e04b693c1c96c50747",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/toronto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/vancouver",
+      "lang": "en-CA",
+      "bodyTextSHA256": "9da50df01862082dd4172606c7ae847d5d8eaa15c1d9206f76ca0dcde8eca2c8",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/vancouver"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/victoria",
+      "lang": "en-CA",
+      "bodyTextSHA256": "9bd377be8a8d90fae133c727c79e30fc0dacbabb1cbb2b241fb3032fef7c1710",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/victoria"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/roof-cleaning/winnipeg",
+      "lang": "en-CA",
+      "bodyTextSHA256": "8a7d826405926b512bdc5bd27d84a6109e2f553874fde87cbadbd62248bb7321",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-toiture/winnipeg"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning",
+      "lang": "en-CA",
+      "bodyTextSHA256": "93398050d2a4bc6268fad4053c71aa74f4536ffe58a1da0aa24346eef978d3be",
+      "counts": {
+        "meta": 22,
+        "headings": 11,
+        "links": 98,
+        "images": 1,
+        "svg": 61,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/calgary",
+      "lang": "en-CA",
+      "bodyTextSHA256": "67769eac46ef535dcc30b7cced892af530c6c13f9f10f5faf1777f91437f8ad3",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/calgary"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/charlottetown",
+      "lang": "en-CA",
+      "bodyTextSHA256": "3662fef8f4ec61ca4ac37b75d699788c781178ca9f09f06aabb20d0e8c4552ed",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/charlottetown"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/edmonton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "d0aca37381ae6862c5070b48561fd54a371496b8b8dec2e679142c33acac5d04",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/edmonton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/halifax",
+      "lang": "en-CA",
+      "bodyTextSHA256": "fd8df02547435646429af137eb40f27e56bf9d25b291643e14f78eae6d088dc5",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/halifax"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/hamilton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "7eb6b1eaa9705967ecfa3c9b65ba39362ffaf1264ddf4d06b428422fec4339e3",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/hamilton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/mississauga",
+      "lang": "en-CA",
+      "bodyTextSHA256": "789cf5ec95a6fbc6194ba235e1189ae70760b51857e59ce524fd468ec62f8ef1",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/mississauga"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/moncton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "0d50de4054ac403439bb2ca8b68fa5e9b98dd29250b7ca014ca0c8e101061232",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/moncton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/montreal",
+      "lang": "en-CA",
+      "bodyTextSHA256": "3b86582c723a0bae25b77e0b64a9b4177bf6bb052e0e3067647aaf17dde271cb",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/montreal"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/ottawa",
+      "lang": "en-CA",
+      "bodyTextSHA256": "f7f1fce667e18318e0d19aeed82a6e6c7fa853979a1c31a4195bafb8577ac575",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/ottawa"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/quebec-city",
+      "lang": "en-CA",
+      "bodyTextSHA256": "f5ec99171694f471aca4c694726ee9baf7a03cdde44752b985f31f965d6bd526",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/quebec-city"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/regina",
+      "lang": "en-CA",
+      "bodyTextSHA256": "fbabb5e430a8ebd0e43ee2d32d954e573e1d1c0458054d06b3b2244ced46a2d0",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/regina"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/saskatoon",
+      "lang": "en-CA",
+      "bodyTextSHA256": "8f317b246cad02622f847bd6573ac0225756586b2bd7d2488ae0c18d2a92a35f",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/saskatoon"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/st-johns",
+      "lang": "en-CA",
+      "bodyTextSHA256": "87b444043d3ef349fd93fd90db86967d8dcf86aeac09a6346165171fd7cd0624",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/st-johns"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/toronto",
+      "lang": "en-CA",
+      "bodyTextSHA256": "169fa34281a03df2ec86cb8a01370cb2db496adafaea24cf6a597481ccd2027e",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/toronto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/vancouver",
+      "lang": "en-CA",
+      "bodyTextSHA256": "98256ffdffd28bc8e8d6f7a0576a83ad08800b811a098ac92c94eecf7f756659",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/vancouver"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/victoria",
+      "lang": "en-CA",
+      "bodyTextSHA256": "09c0f0de7ad48e3ce7c72fdd1226009fa96226faa40234d2beaf1dc2524cd8e1",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/victoria"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/solar-panel-cleaning/winnipeg",
+      "lang": "en-CA",
+      "bodyTextSHA256": "1fdf9055f233db09548b31a79d013c5acd42f52f82bc5de455fc657c61e67e14",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-panneaux-solaires/winnipeg"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning",
+      "lang": "en-CA",
+      "bodyTextSHA256": "0be63caea02c8699c35b07eca6c11c2e290c80d00034f35020fb36fee75cf650",
+      "counts": {
+        "meta": 22,
+        "headings": 11,
+        "links": 98,
+        "images": 1,
+        "svg": 61,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/calgary",
+      "lang": "en-CA",
+      "bodyTextSHA256": "31dd41f882abe1f7bccfb3c6bb207a6a22632392efcd19d5d98d271c04902ccb",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/calgary"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/charlottetown",
+      "lang": "en-CA",
+      "bodyTextSHA256": "de724fe680b7cb2c6668a4c162fbe4220daa77ff26abbc781f8250e2e90e6207",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/charlottetown"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/edmonton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "1cdc3fbc1a536db41e47826cc8bc9cee4174d22fac05b83881207a7ccb772c24",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/edmonton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/halifax",
+      "lang": "en-CA",
+      "bodyTextSHA256": "3b572349c7fdcefd6fbd9f45f4aa80b732c218d3ef48aac2e5b5393198b64722",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/halifax"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/hamilton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "0b7cb4aa1a076c5bebf3346515ca296aa8158a31395ca09a1d643e9911b41f35",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/hamilton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/mississauga",
+      "lang": "en-CA",
+      "bodyTextSHA256": "406dc3275f6bd1fcd0d212505e16596c0ce7270f81a94aec1240d8e96f7a3fa7",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/mississauga"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/moncton",
+      "lang": "en-CA",
+      "bodyTextSHA256": "d321c02139c7f9458142a409cfc614987bf7f94574f4055cf43ff86dd2ac093a",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/moncton"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/montreal",
+      "lang": "en-CA",
+      "bodyTextSHA256": "f52c0227b4333f277883077df5294604a2d1c9adef1993cfe40a9f95f55e9eb7",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/montreal"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/ottawa",
+      "lang": "en-CA",
+      "bodyTextSHA256": "50dba70c84a4c9acf6de20d8fff8ea951a28b801a267dfc1f48a8c793243201b",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/ottawa"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/quebec-city",
+      "lang": "en-CA",
+      "bodyTextSHA256": "82757a7411619848e3f422e7920d8ba8e42f2dce9c13fe830314c7d0a9c8b997",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/quebec-city"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/regina",
+      "lang": "en-CA",
+      "bodyTextSHA256": "49175bb9a8631174589b9c6dead21bd39a70e1717f52677241d15caa19f22396",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/regina"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/saskatoon",
+      "lang": "en-CA",
+      "bodyTextSHA256": "47863dc5cb01bb582da1f6d3c7e5ed340c1864d09c0a162764b6a0c1e85eb3d6",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/saskatoon"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/st-johns",
+      "lang": "en-CA",
+      "bodyTextSHA256": "5e538f2c3767abb304b7cc66df38b26d957799a2a6679b258660ff7d9381d0de",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/st-johns"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/toronto",
+      "lang": "en-CA",
+      "bodyTextSHA256": "bb2cb4863def6ca7cdf3657bf42e2e9f00e114230a4e14be65a44aa835e6e6e0",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/toronto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/vancouver",
+      "lang": "en-CA",
+      "bodyTextSHA256": "cc9059be773f34a30ce535cc798734a13454342ab842e6ca4ca04ef4de29ce8f",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/vancouver"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/victoria",
+      "lang": "en-CA",
+      "bodyTextSHA256": "d3354980eb3ec86c88e37bf3c603c005371baf946285fdc89e6649074343d8fe",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/victoria"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/services/window-cleaning/winnipeg",
+      "lang": "en-CA",
+      "bodyTextSHA256": "1c4ea117741556bede10dfb2a3fae46982f9f5587407edf371153acdda61ffb5",
+      "counts": {
+        "meta": 22,
+        "headings": 8,
+        "links": 89,
+        "images": 1,
+        "svg": 63,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/services/nettoyage-vitres/winnipeg"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/technology",
+      "lang": "en-CA",
+      "bodyTextSHA256": "09b1ef1818a5c18d33e06c683a834c2718f35c3d3e222a598184311f98ace5a7",
+      "counts": {
+        "meta": 22,
+        "headings": 15,
+        "links": 86,
+        "images": 1,
+        "svg": 72,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/technologie"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "path": "/terms",
+      "lang": "en-CA",
+      "bodyTextSHA256": "e1b806bc95a81de2f11fdafbaacd567e70007ce335e9d82cd8f6d44423b0ce7d",
+      "counts": {
+        "meta": 22,
+        "headings": 10,
+        "links": 85,
+        "images": 0,
+        "svg": 50,
+        "controls": 3,
+        "forms": 0,
+        "details": 0,
+        "languageLinkChanges": 1,
+        "schemaBlocks": 1
+      },
+      "languageLinkChanges": [
+        {
+          "from": "/fr",
+          "to": "/fr/conditions"
+        }
+      ],
+      "issues": []
+    }
+  ]
+}

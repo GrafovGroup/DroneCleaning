@@ -1,0 +1,19 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Règlements de Transports Canada sur les drones : Guide 2026 pour les opérateurs commerciaux",
+    "description": "Certification SATP avancée, exigences d'assurance et demandes de COAS — votre liste de vérification complète de conformité.",
+    "datePublished": "2026-01-05",
+    "author": {
+      "@type": "Organization",
+      "name": "Équipe éditoriale DroneCleaning.ca"
+    },
+    "publisher": {
+      "@id": "https://dronecleaning.ca/#organization"
+    },
+    "mainEntityOfPage": "https://dronecleaning.ca/fr/blogue/reglements-drones-transports-canada-2026",
+    "image": "https://dronecleaning.ca/images/442587.webp",
+    "inLanguage": "fr-CA"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "href": "/services",
+    "label": "Services",
+    "children": [
+      {
+        "href": "/services/window-cleaning",
+        "label": "Window Cleaning",
+        "icon": "window-cleaning"
+      },
+      {
+        "href": "/services/solar-panel-cleaning",
+        "label": "Solar Panel Cleaning",
+        "icon": "solar-panel-cleaning"
+      },
+      {
+        "href": "/services/building-facade",
+        "label": "Building Facade",
+        "icon": "building-facade"
+      },
+      {
+        "href": "/services/pressure-washing",
+        "label": "Pressure Washing",
+        "icon": "pressure-washing"
+      },
+      {
+        "href": "/services/roof-cleaning",
+        "label": "Roof Cleaning",
+        "icon": "roof-cleaning"
+      },
+      {
+        "href": "/services/gutter-cleaning",
+        "label": "Gutter Cleaning",
+        "icon": "gutter-cleaning"
+      }
+    ]
+  },
+  {
+    "href": "/technology",
+    "label": "Technology"
+  },
+  {
+    "href": "/cost-comparison",
+    "label": "Cost Savings"
+  },
+  {
+    "href": "/industries",
+    "label": "Industries"
+  },
+  {
+    "href": "/cities",
+    "label": "Cities"
+  },
+  {
+    "href": "/blog",
+    "label": "Blog"
+  },
+  {
+    "href": "/for-operators",
+    "label": "For Operators"
+  }
+]

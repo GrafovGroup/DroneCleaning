@@ -1,0 +1,19 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "The Future of Building Maintenance: AI, Drones & Automation",
+    "description": "How artificial intelligence and autonomous drones are creating a $30B industry that will reshape how we maintain our built environment.",
+    "datePublished": "2025-12-15",
+    "author": {
+      "@type": "Organization",
+      "name": "DroneCleaning.ca Editorial"
+    },
+    "publisher": {
+      "@id": "https://dronecleaning.ca/#organization"
+    },
+    "mainEntityOfPage": "https://dronecleaning.ca/blog/future-of-building-maintenance",
+    "image": "https://dronecleaning.ca/images/2050718.webp",
+    "inLanguage": "en-CA"
+  }
+]

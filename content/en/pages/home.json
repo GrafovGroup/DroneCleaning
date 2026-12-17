@@ -1,0 +1,3541 @@
+{
+  "url": "https://dronecleaning.ca/",
+  "lang": "en",
+  "path": "/",
+  "template": "home",
+  "original": "archive/original/dronecleaning.ca/index.html",
+  "originalSHA256": "77b9bdea25dea323dba4ebfe7820f65fc2ad11c5e20223ab7f54cdbb31c69068",
+  "seo": {
+    "title": "DroneCleaning.ca — Canada's Drone-Powered Exterior Cleaning Network",
+    "htmlLang": "en-CA",
+    "canonical": [
+      "https://dronecleaning.ca"
+    ],
+    "hreflang": {
+      "en-CA": "https://dronecleaning.ca",
+      "fr-CA": "https://dronecleaning.ca/fr",
+      "x-default": "https://dronecleaning.ca"
+    },
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "The future of exterior cleaning. Autonomous drones clean windows, facades, solar panels & more — safer, faster, and greener. Canada-wide coverage."
+      },
+      {
+        "name": "robots",
+        "content": "index, follow"
+      },
+      {
+        "name": "googlebot",
+        "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      },
+      {
+        "property": "og:title",
+        "content": "DroneCleaning.ca — The Future of Exterior Cleaning"
+      },
+      {
+        "property": "og:description",
+        "content": "Autonomous drones clean buildings, windows, solar panels & more across Canada. Safer. Faster. Greener."
+      },
+      {
+        "property": "og:url",
+        "content": "https://dronecleaning.ca"
+      },
+      {
+        "property": "og:site_name",
+        "content": "DroneCleaning.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://dronecleaning.ca/images/724921.webp"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "Drone-powered exterior cleaning in Canada"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "DroneCleaning.ca — The Future of Exterior Cleaning"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Autonomous drones clean buildings, windows, solar panels & more across Canada. Safer. Faster. Greener."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://dronecleaning.ca/images/724921.webp"
+      },
+      {
+        "name": "twitter:image:width",
+        "content": "1200"
+      },
+      {
+        "name": "twitter:image:height",
+        "content": "630"
+      },
+      {
+        "name": "twitter:image:alt",
+        "content": "Drone-powered exterior cleaning in Canada"
+      }
+    ],
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/8811394.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/9229394.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/2073623.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/247763.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/1396122.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/5667308.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/323705.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/33559338.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/724921.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/2665834.webp"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/chunks/46f3bff73c1bd474.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/266bb80f12a9b9de.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+        "as": "style"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/4120126.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/26821791.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/1045915.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/5971175.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/cities/edmonton.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/cities/winnipeg.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/cities/hamilton.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/cities/quebec-city.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/cities/halifax.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/cities/saskatoon.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/cities/mississauga.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/cities/victoria.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/cities/regina.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/cities/st-johns.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/cities/moncton.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/cities/charlottetown.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/4386431.webp"
+      },
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/442587.webp"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": "anonymous"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://dronecleaning.ca"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://dronecleaning.ca"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://dronecleaning.ca/fr"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://dronecleaning.ca"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?icon.b6272a47.svg",
+        "sizes": "any",
+        "type": "image/svg+xml"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/1627bf2f54f2038d.js",
+      "/_next/static/chunks/f2f58a7e93290fbb.js",
+      "/_next/static/chunks/e6dd030cd2ef21f5.js",
+      "/_next/static/chunks/turbopack-cb72284e65fc3881.js",
+      "/_next/static/chunks/2f236954d6a65e12.js",
+      "/_next/static/chunks/82f017d4e1169719.js",
+      "/_next/static/chunks/db7b9f26ad75390d.js",
+      "/_next/static/chunks/d909011e76a9f8a0.js",
+      "/_next/static/chunks/386e97d2f6903181.js",
+      "https://app.wtf.ca/hm.js?p=dronecleaning",
+      "https://uhnwi.ai/xp.js",
+      "/_next/static/chunks/a6dad97d9634a72d.js",
+      "/_next/static/chunks/266bb80f12a9b9de.js"
+    ],
+    "xRobotsTag": null,
+    "headings": [
+      {
+        "level": 1,
+        "text": "The Future of Exterior Cleaning Has Arrived",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Drone-Powered Cleaning Solutions",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Window Cleaning",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Solar Panel Cleaning",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Building Facade Cleaning",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Pressure Washing",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Roof Cleaning",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Gutter Cleaning",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "From Quote to Spotless in 4 Steps",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Request a Quote",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "AI Flight Planning",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Autonomous Cleaning",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Inspection & Report",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "See the Difference",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Toronto Condo Tower",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Calgary Solar Farm",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Vancouver Heritage",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Watch Our Drones in Action",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Save Up to 58% vs Traditional Methods",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Built for Every Sector",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Commercial Buildings",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Residential High-Rise",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Solar Farms",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Warehouses & Industrial",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Heritage Buildings",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Now Serving 17 Cities Coast to Coast",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Toronto",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Vancouver",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Calgary",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ottawa",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Montreal",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Edmonton",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Winnipeg",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Hamilton",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Quebec City",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Halifax",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Saskatoon",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Mississauga",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Victoria",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Regina",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "St. John's",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Moncton",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Charlottetown",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "From the Blog",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "How Drone Cleaning Works: The Complete Guide",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Drone vs Traditional Cleaning: Real Cost Comparison",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Transport Canada Drone Regulations: 2026 Guide for Commercial Operators",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Drone Cleaning Questions, Answered",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Ready to Elevate Your Cleaning Game?",
+        "zone": "main"
+      },
+      {
+        "level": 4,
+        "text": "Services",
+        "zone": "footer"
+      },
+      {
+        "level": 4,
+        "text": "Cities",
+        "zone": "footer"
+      },
+      {
+        "level": 4,
+        "text": "Company",
+        "zone": "footer"
+      },
+      {
+        "level": 4,
+        "text": "Industries",
+        "zone": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "@id": "https://dronecleaning.ca/#organization",
+          "name": "DroneCleaning.ca",
+          "url": "https://dronecleaning.ca",
+          "description": "Canada's drone-powered exterior cleaning network — autonomous and pilot-operated drones clean windows, facades, solar panels, roofs and gutters for commercial, high-rise and industrial properties.",
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada"
+          },
+          "knowsLanguage": [
+            "en-CA",
+            "fr-CA"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "@id": "https://dronecleaning.ca/#website",
+          "url": "https://dronecleaning.ca",
+          "name": "DroneCleaning.ca",
+          "inLanguage": "en-CA",
+          "publisher": {
+            "@id": "https://dronecleaning.ca/#organization"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Drone Exterior Cleaning",
+          "description": "Commercial drone window cleaning, solar panel cleaning, building facade cleaning and pressure washing across Canada — no scaffolding or rope access.",
+          "url": "https://dronecleaning.ca",
+          "serviceType": "Drone Exterior Cleaning",
+          "provider": {
+            "@id": "https://dronecleaning.ca/#organization"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada"
+          },
+          "inLanguage": "en-CA"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://dronecleaning.ca"
+            }
+          ]
+        }
+      ],
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can a drone really clean windows?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Purpose-built cleaning drones carry soft-wash and spray systems that deliver streak-free results on high-rise glass, curtain walls, and commercial facades. Instead of scaffolding or rope access, a certified operator flies the drone along an AI-mapped path while onboard nozzles apply purified water and cleaning solution. Drone window cleaning is already in commercial use across Canada for office towers, condos, and industrial buildings where traditional access is slow, dangerous, or disruptive. The results are verified on camera: every pane is filmed during the pass, and missed spots are automatically flagged and re-cleaned before the crew leaves site. Purified water needs no detergent, so there is no residue film to attract the next layer of dirt."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does drone window cleaning actually work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It works well for exterior glass on mid- and high-rise buildings. Drones excel at large, repetitive facades — the kind of commercial window cleaning that would otherwise need a swing stage or rope crew. They remove pollution film, hard-water marks, and salt residue using controlled spray pressure and purified water that dries spot-free. For heavily soiled ground-floor glass or detailed interior work, traditional methods still have a place, which is why most buildings use drones for the high, hard-to-reach areas and crews for the rest. On measurable criteria — spot-free finish, coverage, and repeatability — drone results now match or beat rope-access work on the surfaces they serve, at a fraction of the mobilization."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does commercial drone window cleaning cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pricing depends on building height, facade type, and total glass area, but drone cleaning typically runs 40–60% less than scaffolding or rope access for the same high-rise window cleaning job. A typical commercial tower facade ranges from a few thousand dollars for a single clean to ongoing maintenance contracts billed per visit. Because the work is ground-based and far faster, you also save on permits, lane closures, and tenant disruption. Request a quote with your building details for an exact figure. Because setup cost is near zero, pricing scales with glass area rather than mobilization — which is why quarterly programs often cost less than one traditional annual clean."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is drone cleaning worth it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For commercial and high-rise properties, yes. The biggest gains are safety and speed: nobody works at height, so the liability and insurance exposure of rope access disappears, and a facade that took a rope crew two weeks can be done in days. You also use up to 80% less water. For a one-storey storefront the math favours a traditional crew, but for office towers, condos, solar arrays, and industrial buildings, drone exterior cleaning is usually the lower-cost, lower-risk option. The tipping point is height and access: the taller or harder-to-rig the building, the faster drone economics win, and the more the safety argument compounds the financial one."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between a cleaning drone and a robotic window cleaner?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A robotic window cleaner is a small device that sticks to a single pane and crawls across it — useful for one window at a time. A cleaning drone flies, so it covers entire building facades, curtain walls, and rooftops without touching the surface or needing a person at height. For commercial window cleaning and high-rise work, drones cover far more area per hour and reach surfaces a crawling robot or a person on a lift cannot safely access. For a building owner the distinction is simple: robots are consumer gadgets for single panes; cleaning drones are commercial platforms that service entire building envelopes under aviation regulation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is drone window cleaning safe?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is one of the safest exterior cleaning methods available because the entire operation is ground-based. Traditional high-rise window cleaning has one of the highest workplace injury rates of any trade; removing people from heights removes that risk entirely. Our operators are certified under Transport Canada drone regulations, carry liability coverage, and fly AI-stabilized aircraft with obstacle awareness. There is no scaffolding to erect, no swing stage to fail, and no rope access certification to maintain. Every operation also carries aviation-specific liability insurance and produces a flight log, so the safety case is documented, not just asserted. Ground crews are positioned with spotters and controlled zones, so pedestrians below are managed the same way any professional worksite manages them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What can drones clean besides windows?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Drones clean a full range of building exteriors: glass facades and curtain walls, concrete and brick cladding, solar panels, roofs (soft wash), gutters, and parking-structure surfaces. The same ground-based approach that makes drone window cleaning attractive applies to commercial pressure washing and facade cleaning — anywhere height, access, or safety makes traditional methods slow or hazardous. Solar farms in particular benefit, since dirty panels can lose up to 25% of their output. Because one platform serves every surface, portfolio owners consolidate what used to be four vendor contracts into a single drone maintenance program with unified documentation. Graffiti removal on hard-to-reach surfaces and post-construction exterior dust-downs round out the service list for most commercial clients."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer drone solar panel cleaning?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Soiled solar panels lose efficiency fast — dust, pollen, bird droppings, and snow can cut output by 15–25%. Our drones use soft-wash technology and minimal water to clean rooftop and ground-mount arrays without micro-scratching the glass. For large commercial and utility-scale solar farms, drone cleaning restores output in a fraction of the time of manual washing and keeps workers off rooftops and elevated racking. Cleaning triggers can be set from your inverter or SCADA soiling data, so panels are washed when the recovered output pays for the visit — not on an arbitrary calendar. Rooftop arrays are cleaned without any roof access at all — no permits, harness plans, or membrane waivers required for most buildings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does drone pressure washing differ from traditional pressure washing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Heavy-lift drones carry commercial pressure-washing systems to surfaces that crews normally reach with lifts or scaffolding — upper facades, parking structures, tanks, and industrial equipment. The cleaning power is comparable, but the access is transformed: no aerial work platforms, no lane closures, and no one working at height. For commercial pressure washing on multi-storey buildings, the drone approach is faster to deploy and avoids the cost and risk of elevated equipment. Sensors modulate pressure in real time against the surface, so fragile seals, signage, and coatings are protected even at commercial PSI ratings. Typical applications include parking structures, industrial tanks, loading docks, and upper facades that lifts cannot reach economically."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are drone cleaning services available across Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We coordinate drone exterior cleaning nationwide, with active coverage in major metros including Toronto, Vancouver, Calgary, Ottawa, and Montreal, and the ability to mobilize for commercial projects in other regions. Canada's dense stock of glass condos and office towers, combined with harsh winters that leave salt and grime on facades, makes drone cleaning especially well suited to the Canadian market. High-rise metros get standing coverage, and multi-city portfolio contracts are scheduled as regional rounds so every property lands on a predictable cleaning calendar. Coverage currently spans Toronto, Vancouver, Montreal, Calgary, Ottawa, Edmonton, Winnipeg, Hamilton, Quebec City, Halifax, and Mississauga, with mobilization available beyond."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to close my building or move tenants during cleaning?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Drone cleaning is far less disruptive than scaffolding or swing stages. There is no equipment bolted to the building, no blocked entrances, and no weeks-long setup. Most commercial jobs are scheduled for off-hours or weekends, and because the work is fast, tenants and operations carry on with minimal interruption. This is one of the main reasons property managers choose drones for occupied office and condo towers. A one-page resident or tenant notice the day before is typically the only communication required, and balcony access requests are per-unit rather than building-wide. Most commercial jobs run outside business hours entirely, so the workday is simply never interrupted."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does a drone facade cleaning take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A facade that would take a rope-access crew one to three weeks is often completed in one to three days by drone, depending on building size and surface condition. Speed comes from eliminating setup — there is no scaffolding to build or swing stage to rig. AI flight planning maps the building in advance so the drone follows an optimal path, and a single operator can clean far more square footage per shift than a crew working at height. Weather delays are measured in hours rather than days, because a drone waits out a gust where a suspended crew loses the whole shift."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is drone cleaning environmentally friendly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Drone systems use up to 80% less water than traditional methods, and many use purified water that requires little or no detergent to leave a spot-free finish. There is no diesel-powered lift idling on site and no chemical runoff from pressurized cleaning at height. For property owners with sustainability targets, drone exterior cleaning is a measurably greener choice than scaffolding, rope access, or aerial work platforms. Water consumption per square metre is documented per job, which sustainability teams can cite directly in ESG reporting. There is also no diesel lift idling on site for a week, which removes a surprisingly large share of a traditional job's footprint."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What types of buildings benefit most from drone cleaning?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Commercial office towers, residential high-rise and condo buildings, solar farms, warehouses, and heritage buildings see the biggest benefit. Anywhere with large exterior surface area, significant height, or difficult access — exactly the buildings where commercial window cleaning, high-rise window cleaning, and facade cleaning are most expensive and hazardous by traditional means — is where drones deliver the most cost and safety savings. The common thread is access cost: wherever staging, lifts, or rope work dominate the old quote, drones remove that line entirely. If your last exterior quote included scaffolding, swing stages, or lane closures, your building is in the category that benefits most."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are your drone operators certified and insured?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every operation is run by pilots certified under Transport Canada's Remotely Piloted Aircraft System (RPAS) regulations, and our work carries commercial liability coverage. We handle the airspace authorizations, site safety planning, and any required notifications. You get the documentation and an HD video inspection record of the completed work, so building owners and property managers have a clear compliance trail. Certificates, authorizations, and insurance documents are provided with every proposal — a professional operation can produce all of them in minutes, and you should ask. For buildings inside airport control zones, we also hold the NAV CANADA authorizations that most drone services cannot obtain."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "sections": [
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Now Serving"
+        },
+        {
+          "kind": "span",
+          "text": "17"
+        },
+        {
+          "kind": "span",
+          "text": "Cities Across Canada"
+        },
+        {
+          "kind": "h1",
+          "text": "The Future of Exterior Cleaning Has Arrived"
+        },
+        {
+          "kind": "div",
+          "text": "Step 1 of 2 · Your service"
+        },
+        {
+          "kind": "div",
+          "text": "What needs cleaning?"
+        },
+        {
+          "kind": "button",
+          "text": "Windows"
+        },
+        {
+          "kind": "button",
+          "text": "Solar panels"
+        },
+        {
+          "kind": "button",
+          "text": "Facade"
+        },
+        {
+          "kind": "button",
+          "text": "Pressure wash"
+        },
+        {
+          "kind": "button",
+          "text": "Roof"
+        },
+        {
+          "kind": "button",
+          "text": "Gutters"
+        },
+        {
+          "kind": "div",
+          "text": "Typical range · $200-$500/floor"
+        },
+        {
+          "kind": "a",
+          "text": "Continue"
+        },
+        {
+          "kind": "div",
+          "text": "Free. No obligation. Response within 24 hours."
+        },
+        {
+          "kind": "p",
+          "text": "Autonomous drones clean windows, facades, solar panels & more — without scaffolding, without risk, without limits."
+        },
+        {
+          "kind": "a",
+          "text": "Get a Free Quote"
+        },
+        {
+          "kind": "a",
+          "text": "See How It Works"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "div",
+          "text": "2,500+"
+        },
+        {
+          "kind": "div",
+          "text": "Buildings Cleaned"
+        },
+        {
+          "kind": "div",
+          "text": "58%"
+        },
+        {
+          "kind": "div",
+          "text": "Average Cost Savings"
+        },
+        {
+          "kind": "div",
+          "text": "100%"
+        },
+        {
+          "kind": "div",
+          "text": "Safety Record"
+        },
+        {
+          "kind": "div",
+          "text": "80%"
+        },
+        {
+          "kind": "div",
+          "text": "Less Water Used"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Our Services"
+        },
+        {
+          "kind": "h2",
+          "text": "Drone-Powered Cleaning Solutions"
+        },
+        {
+          "kind": "p",
+          "text": "From high-rise windows to solar farms — our autonomous drones handle it all."
+        },
+        {
+          "kind": "div",
+          "text": "$200-$500/floor"
+        },
+        {
+          "kind": "h3",
+          "text": "Window Cleaning"
+        },
+        {
+          "kind": "p",
+          "text": "Crystal-clear glass at any height"
+        },
+        {
+          "kind": "span",
+          "text": "3x faster"
+        },
+        {
+          "kind": "span",
+          "text": "60%"
+        },
+        {
+          "kind": "div",
+          "text": "$3-$8/panel"
+        },
+        {
+          "kind": "h3",
+          "text": "Solar Panel Cleaning"
+        },
+        {
+          "kind": "p",
+          "text": "Maximize energy output with precision cleaning"
+        },
+        {
+          "kind": "span",
+          "text": "5x faster"
+        },
+        {
+          "kind": "span",
+          "text": "25% more energy"
+        },
+        {
+          "kind": "div",
+          "text": "$2,000-$15,000"
+        },
+        {
+          "kind": "h3",
+          "text": "Building Facade Cleaning"
+        },
+        {
+          "kind": "p",
+          "text": "Restore your building's first impression"
+        },
+        {
+          "kind": "span",
+          "text": "4x faster"
+        },
+        {
+          "kind": "span",
+          "text": "50%"
+        },
+        {
+          "kind": "div",
+          "text": "$3,000-$10,000"
+        },
+        {
+          "kind": "h3",
+          "text": "Pressure Washing"
+        },
+        {
+          "kind": "p",
+          "text": "Industrial-grade cleaning from the sky"
+        },
+        {
+          "kind": "span",
+          "text": "3x faster"
+        },
+        {
+          "kind": "span",
+          "text": "40%"
+        },
+        {
+          "kind": "div",
+          "text": "$300-$800"
+        },
+        {
+          "kind": "h3",
+          "text": "Roof Cleaning"
+        },
+        {
+          "kind": "p",
+          "text": "Protect your roof without setting foot on it"
+        },
+        {
+          "kind": "span",
+          "text": "2x faster"
+        },
+        {
+          "kind": "span",
+          "text": "45%"
+        },
+        {
+          "kind": "div",
+          "text": "$150-$400"
+        },
+        {
+          "kind": "h3",
+          "text": "Gutter Cleaning"
+        },
+        {
+          "kind": "p",
+          "text": "Clear gutters without climbing a single ladder"
+        },
+        {
+          "kind": "span",
+          "text": "2x faster"
+        },
+        {
+          "kind": "span",
+          "text": "35%"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "How It Works"
+        },
+        {
+          "kind": "h2",
+          "text": "From Quote to Spotless in 4 Steps"
+        },
+        {
+          "kind": "div",
+          "text": "01"
+        },
+        {
+          "kind": "h3",
+          "text": "Request a Quote"
+        },
+        {
+          "kind": "p",
+          "text": "Tell us about your building, surface type, and what needs cleaning."
+        },
+        {
+          "kind": "div",
+          "text": "02"
+        },
+        {
+          "kind": "h3",
+          "text": "AI Flight Planning"
+        },
+        {
+          "kind": "p",
+          "text": "Our AI maps your building and creates an optimal drone flight path."
+        },
+        {
+          "kind": "div",
+          "text": "03"
+        },
+        {
+          "kind": "h3",
+          "text": "Autonomous Cleaning"
+        },
+        {
+          "kind": "p",
+          "text": "Certified operators deploy drones that clean with precision spray systems."
+        },
+        {
+          "kind": "div",
+          "text": "04"
+        },
+        {
+          "kind": "h3",
+          "text": "Inspection & Report"
+        },
+        {
+          "kind": "p",
+          "text": "HD video inspection confirms results. You get before/after documentation."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Results"
+        },
+        {
+          "kind": "h2",
+          "text": "See the Difference"
+        },
+        {
+          "kind": "p",
+          "text": "Real results from real buildings across Canada."
+        },
+        {
+          "kind": "div",
+          "text": "Before/After"
+        },
+        {
+          "kind": "h3",
+          "text": "Toronto Condo Tower"
+        },
+        {
+          "kind": "p",
+          "text": "45-storey glass facade"
+        },
+        {
+          "kind": "div",
+          "text": "Before"
+        },
+        {
+          "kind": "p",
+          "text": "Pollution stains, hard water marks"
+        },
+        {
+          "kind": "div",
+          "text": "After"
+        },
+        {
+          "kind": "p",
+          "text": "Crystal clear, streak-free glass"
+        },
+        {
+          "kind": "div",
+          "text": "Before/After"
+        },
+        {
+          "kind": "h3",
+          "text": "Calgary Solar Farm"
+        },
+        {
+          "kind": "p",
+          "text": "2,400 panel array"
+        },
+        {
+          "kind": "div",
+          "text": "Before"
+        },
+        {
+          "kind": "p",
+          "text": "22% efficiency loss from dust/debris"
+        },
+        {
+          "kind": "div",
+          "text": "After"
+        },
+        {
+          "kind": "p",
+          "text": "Full output restored in 4 hours"
+        },
+        {
+          "kind": "div",
+          "text": "Before/After"
+        },
+        {
+          "kind": "h3",
+          "text": "Vancouver Heritage"
+        },
+        {
+          "kind": "p",
+          "text": "Stone & brick facade"
+        },
+        {
+          "kind": "div",
+          "text": "Before"
+        },
+        {
+          "kind": "p",
+          "text": "Years of moss, algae growth"
+        },
+        {
+          "kind": "div",
+          "text": "After"
+        },
+        {
+          "kind": "p",
+          "text": "Original stone colour restored"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Watch Our Drones in Action"
+        },
+        {
+          "kind": "p",
+          "text": "Drone cleaning footage coming soon"
+        },
+        {
+          "kind": "p",
+          "text": "4K aerial cinematography"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Cost Savings"
+        },
+        {
+          "kind": "h2",
+          "text": "Save Up to 58% vs Traditional Methods"
+        },
+        {
+          "kind": "p",
+          "text": "No scaffolding rental. No rope access teams. No swing stages. Just one drone operator delivering results in a fraction of the time."
+        },
+        {
+          "kind": "a",
+          "text": "Try the Savings Calculator"
+        },
+        {
+          "kind": "span",
+          "text": "Scaffolding"
+        },
+        {
+          "kind": "span",
+          "text": "$45,0003 weeks"
+        },
+        {
+          "kind": "span",
+          "text": "Rope Access"
+        },
+        {
+          "kind": "span",
+          "text": "$28,0002 weeks"
+        },
+        {
+          "kind": "span",
+          "text": "Swing Stage"
+        },
+        {
+          "kind": "span",
+          "text": "$35,0002.5 weeks"
+        },
+        {
+          "kind": "span",
+          "text": "Drone Cleaning"
+        },
+        {
+          "kind": "span",
+          "text": "$12,0003 days"
+        },
+        {
+          "kind": "span",
+          "text": "Drone cleaning wins — 73% less cost"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Industries"
+        },
+        {
+          "kind": "h2",
+          "text": "Built for Every Sector"
+        },
+        {
+          "kind": "h3",
+          "text": "Commercial Buildings"
+        },
+        {
+          "kind": "p",
+          "text": "Keep your commercial property gleaming"
+        },
+        {
+          "kind": "h3",
+          "text": "Residential High-Rise"
+        },
+        {
+          "kind": "p",
+          "text": "Condo towers deserve crystal-clear views"
+        },
+        {
+          "kind": "h3",
+          "text": "Solar Farms"
+        },
+        {
+          "kind": "p",
+          "text": "Scale your solar maintenance with autonomous drones"
+        },
+        {
+          "kind": "h3",
+          "text": "Warehouses & Industrial"
+        },
+        {
+          "kind": "p",
+          "text": "Industrial-scale cleaning without downtime"
+        },
+        {
+          "kind": "h3",
+          "text": "Heritage Buildings"
+        },
+        {
+          "kind": "p",
+          "text": "Gentle care for Canada's architectural treasures"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Coverage"
+        },
+        {
+          "kind": "h2",
+          "text": "Now Serving 17 Cities Coast to Coast"
+        },
+        {
+          "kind": "h3",
+          "text": "Toronto"
+        },
+        {
+          "kind": "p",
+          "text": "Ontario"
+        },
+        {
+          "kind": "h3",
+          "text": "Vancouver"
+        },
+        {
+          "kind": "p",
+          "text": "British Columbia"
+        },
+        {
+          "kind": "h3",
+          "text": "Calgary"
+        },
+        {
+          "kind": "p",
+          "text": "Alberta"
+        },
+        {
+          "kind": "h3",
+          "text": "Ottawa"
+        },
+        {
+          "kind": "p",
+          "text": "Ontario"
+        },
+        {
+          "kind": "h3",
+          "text": "Montreal"
+        },
+        {
+          "kind": "p",
+          "text": "Quebec"
+        },
+        {
+          "kind": "h3",
+          "text": "Edmonton"
+        },
+        {
+          "kind": "p",
+          "text": "Alberta"
+        },
+        {
+          "kind": "h3",
+          "text": "Winnipeg"
+        },
+        {
+          "kind": "p",
+          "text": "Manitoba"
+        },
+        {
+          "kind": "h3",
+          "text": "Hamilton"
+        },
+        {
+          "kind": "p",
+          "text": "Ontario"
+        },
+        {
+          "kind": "h3",
+          "text": "Quebec City"
+        },
+        {
+          "kind": "p",
+          "text": "Quebec"
+        },
+        {
+          "kind": "h3",
+          "text": "Halifax"
+        },
+        {
+          "kind": "p",
+          "text": "Nova Scotia"
+        },
+        {
+          "kind": "h3",
+          "text": "Saskatoon"
+        },
+        {
+          "kind": "p",
+          "text": "Saskatchewan"
+        },
+        {
+          "kind": "h3",
+          "text": "Mississauga"
+        },
+        {
+          "kind": "p",
+          "text": "Ontario"
+        },
+        {
+          "kind": "h3",
+          "text": "Victoria"
+        },
+        {
+          "kind": "p",
+          "text": "British Columbia"
+        },
+        {
+          "kind": "h3",
+          "text": "Regina"
+        },
+        {
+          "kind": "p",
+          "text": "Saskatchewan"
+        },
+        {
+          "kind": "h3",
+          "text": "St. John's"
+        },
+        {
+          "kind": "p",
+          "text": "Newfoundland and Labrador"
+        },
+        {
+          "kind": "h3",
+          "text": "Moncton"
+        },
+        {
+          "kind": "p",
+          "text": "New Brunswick"
+        },
+        {
+          "kind": "h3",
+          "text": "Charlottetown"
+        },
+        {
+          "kind": "p",
+          "text": "Prince Edward Island"
+        },
+        {
+          "kind": "a",
+          "text": "View all 17 cities across Canada"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Latest Insights"
+        },
+        {
+          "kind": "h2",
+          "text": "From the Blog"
+        },
+        {
+          "kind": "a",
+          "text": "View All →"
+        },
+        {
+          "kind": "div",
+          "text": "Technology"
+        },
+        {
+          "kind": "h3",
+          "text": "How Drone Cleaning Works: The Complete Guide"
+        },
+        {
+          "kind": "p",
+          "text": "From AI flight planning to precision spray systems — everything you need to know about how drones are revolutionizing exterior cleaning."
+        },
+        {
+          "kind": "span",
+          "text": "2026-01-15"
+        },
+        {
+          "kind": "span",
+          "text": "·"
+        },
+        {
+          "kind": "span",
+          "text": "8 min"
+        },
+        {
+          "kind": "div",
+          "text": "Cost Savings"
+        },
+        {
+          "kind": "h3",
+          "text": "Drone vs Traditional Cleaning: Real Cost Comparison"
+        },
+        {
+          "kind": "p",
+          "text": "We break down the numbers — scaffolding rental, rope access teams, and swing stages versus a single drone operator. The savings are staggering."
+        },
+        {
+          "kind": "span",
+          "text": "2026-01-10"
+        },
+        {
+          "kind": "span",
+          "text": "·"
+        },
+        {
+          "kind": "span",
+          "text": "6 min"
+        },
+        {
+          "kind": "div",
+          "text": "Regulations"
+        },
+        {
+          "kind": "h3",
+          "text": "Transport Canada Drone Regulations: 2026 Guide for Commercial Operators"
+        },
+        {
+          "kind": "p",
+          "text": "Advanced RPAS certification, insurance requirements, and SFOC applications — your complete compliance checklist."
+        },
+        {
+          "kind": "span",
+          "text": "2026-01-05"
+        },
+        {
+          "kind": "span",
+          "text": "·"
+        },
+        {
+          "kind": "span",
+          "text": "10 min"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Drone Cleaning Questions, Answered"
+        },
+        {
+          "kind": "p",
+          "text": "What property managers and building owners ask most about commercial drone window cleaning, pressure washing, and facade cleaning in Canada."
+        },
+        {
+          "kind": "summary",
+          "text": "Can a drone really clean windows?+"
+        },
+        {
+          "kind": "div",
+          "text": "Yes. Purpose-built cleaning drones carry soft-wash and spray systems that deliver streak-free results on high-rise glass, curtain walls, and commercial facades. Instead of scaffolding or rope access, a certified operator flies the drone along an AI-mapped path while onboard nozzles apply purified water and cleaning solution. Drone window cleaning is already in commercial use across Canada for office towers, condos, and industrial buildings where traditional access is slow, dangerous, or disruptive. The results are verified on camera: every pane is filmed during the pass, and missed spots are automatically flagged and re-cleaned before the crew leaves site. Purified water needs no detergent, so there is no residue film to attract the next layer of dirt."
+        },
+        {
+          "kind": "summary",
+          "text": "Does drone window cleaning actually work?+"
+        },
+        {
+          "kind": "div",
+          "text": "It works well for exterior glass on mid- and high-rise buildings. Drones excel at large, repetitive facades — the kind of commercial window cleaning that would otherwise need a swing stage or rope crew. They remove pollution film, hard-water marks, and salt residue using controlled spray pressure and purified water that dries spot-free. For heavily soiled ground-floor glass or detailed interior work, traditional methods still have a place, which is why most buildings use drones for the high, hard-to-reach areas and crews for the rest. On measurable criteria — spot-free finish, coverage, and repeatability — drone results now match or beat rope-access work on the surfaces they serve, at a fraction of the mobilization."
+        },
+        {
+          "kind": "summary",
+          "text": "How much does commercial drone window cleaning cost?+"
+        },
+        {
+          "kind": "div",
+          "text": "Pricing depends on building height, facade type, and total glass area, but drone cleaning typically runs 40–60% less than scaffolding or rope access for the same high-rise window cleaning job. A typical commercial tower facade ranges from a few thousand dollars for a single clean to ongoing maintenance contracts billed per visit. Because the work is ground-based and far faster, you also save on permits, lane closures, and tenant disruption. Request a quote with your building details for an exact figure. Because setup cost is near zero, pricing scales with glass area rather than mobilization — which is why quarterly programs often cost less than one traditional annual clean."
+        },
+        {
+          "kind": "summary",
+          "text": "Is drone cleaning worth it?+"
+        },
+        {
+          "kind": "div",
+          "text": "For commercial and high-rise properties, yes. The biggest gains are safety and speed: nobody works at height, so the liability and insurance exposure of rope access disappears, and a facade that took a rope crew two weeks can be done in days. You also use up to 80% less water. For a one-storey storefront the math favours a traditional crew, but for office towers, condos, solar arrays, and industrial buildings, drone exterior cleaning is usually the lower-cost, lower-risk option. The tipping point is height and access: the taller or harder-to-rig the building, the faster drone economics win, and the more the safety argument compounds the financial one."
+        },
+        {
+          "kind": "summary",
+          "text": "What is the difference between a cleaning drone and a robotic window cleaner?+"
+        },
+        {
+          "kind": "div",
+          "text": "A robotic window cleaner is a small device that sticks to a single pane and crawls across it — useful for one window at a time. A cleaning drone flies, so it covers entire building facades, curtain walls, and rooftops without touching the surface or needing a person at height. For commercial window cleaning and high-rise work, drones cover far more area per hour and reach surfaces a crawling robot or a person on a lift cannot safely access. For a building owner the distinction is simple: robots are consumer gadgets for single panes; cleaning drones are commercial platforms that service entire building envelopes under aviation regulation."
+        },
+        {
+          "kind": "summary",
+          "text": "Is drone window cleaning safe?+"
+        },
+        {
+          "kind": "div",
+          "text": "It is one of the safest exterior cleaning methods available because the entire operation is ground-based. Traditional high-rise window cleaning has one of the highest workplace injury rates of any trade; removing people from heights removes that risk entirely. Our operators are certified under Transport Canada drone regulations, carry liability coverage, and fly AI-stabilized aircraft with obstacle awareness. There is no scaffolding to erect, no swing stage to fail, and no rope access certification to maintain. Every operation also carries aviation-specific liability insurance and produces a flight log, so the safety case is documented, not just asserted. Ground crews are positioned with spotters and controlled zones, so pedestrians below are managed the same way any professional worksite manages them."
+        },
+        {
+          "kind": "summary",
+          "text": "What can drones clean besides windows?+"
+        },
+        {
+          "kind": "div",
+          "text": "Drones clean a full range of building exteriors: glass facades and curtain walls, concrete and brick cladding, solar panels, roofs (soft wash), gutters, and parking-structure surfaces. The same ground-based approach that makes drone window cleaning attractive applies to commercial pressure washing and facade cleaning — anywhere height, access, or safety makes traditional methods slow or hazardous. Solar farms in particular benefit, since dirty panels can lose up to 25% of their output. Because one platform serves every surface, portfolio owners consolidate what used to be four vendor contracts into a single drone maintenance program with unified documentation. Graffiti removal on hard-to-reach surfaces and post-construction exterior dust-downs round out the service list for most commercial clients."
+        },
+        {
+          "kind": "summary",
+          "text": "Do you offer drone solar panel cleaning?+"
+        },
+        {
+          "kind": "div",
+          "text": "Yes. Soiled solar panels lose efficiency fast — dust, pollen, bird droppings, and snow can cut output by 15–25%. Our drones use soft-wash technology and minimal water to clean rooftop and ground-mount arrays without micro-scratching the glass. For large commercial and utility-scale solar farms, drone cleaning restores output in a fraction of the time of manual washing and keeps workers off rooftops and elevated racking. Cleaning triggers can be set from your inverter or SCADA soiling data, so panels are washed when the recovered output pays for the visit — not on an arbitrary calendar. Rooftop arrays are cleaned without any roof access at all — no permits, harness plans, or membrane waivers required for most buildings."
+        },
+        {
+          "kind": "summary",
+          "text": "How does drone pressure washing differ from traditional pressure washing?+"
+        },
+        {
+          "kind": "div",
+          "text": "Heavy-lift drones carry commercial pressure-washing systems to surfaces that crews normally reach with lifts or scaffolding — upper facades, parking structures, tanks, and industrial equipment. The cleaning power is comparable, but the access is transformed: no aerial work platforms, no lane closures, and no one working at height. For commercial pressure washing on multi-storey buildings, the drone approach is faster to deploy and avoids the cost and risk of elevated equipment. Sensors modulate pressure in real time against the surface, so fragile seals, signage, and coatings are protected even at commercial PSI ratings. Typical applications include parking structures, industrial tanks, loading docks, and upper facades that lifts cannot reach economically."
+        },
+        {
+          "kind": "summary",
+          "text": "Are drone cleaning services available across Canada?+"
+        },
+        {
+          "kind": "div",
+          "text": "Yes. We coordinate drone exterior cleaning nationwide, with active coverage in major metros including Toronto, Vancouver, Calgary, Ottawa, and Montreal, and the ability to mobilize for commercial projects in other regions. Canada's dense stock of glass condos and office towers, combined with harsh winters that leave salt and grime on facades, makes drone cleaning especially well suited to the Canadian market. High-rise metros get standing coverage, and multi-city portfolio contracts are scheduled as regional rounds so every property lands on a predictable cleaning calendar. Coverage currently spans Toronto, Vancouver, Montreal, Calgary, Ottawa, Edmonton, Winnipeg, Hamilton, Quebec City, Halifax, and Mississauga, with mobilization available beyond."
+        },
+        {
+          "kind": "summary",
+          "text": "Do I need to close my building or move tenants during cleaning?+"
+        },
+        {
+          "kind": "div",
+          "text": "No. Drone cleaning is far less disruptive than scaffolding or swing stages. There is no equipment bolted to the building, no blocked entrances, and no weeks-long setup. Most commercial jobs are scheduled for off-hours or weekends, and because the work is fast, tenants and operations carry on with minimal interruption. This is one of the main reasons property managers choose drones for occupied office and condo towers. A one-page resident or tenant notice the day before is typically the only communication required, and balcony access requests are per-unit rather than building-wide. Most commercial jobs run outside business hours entirely, so the workday is simply never interrupted."
+        },
+        {
+          "kind": "summary",
+          "text": "How long does a drone facade cleaning take?+"
+        },
+        {
+          "kind": "div",
+          "text": "A facade that would take a rope-access crew one to three weeks is often completed in one to three days by drone, depending on building size and surface condition. Speed comes from eliminating setup — there is no scaffolding to build or swing stage to rig. AI flight planning maps the building in advance so the drone follows an optimal path, and a single operator can clean far more square footage per shift than a crew working at height. Weather delays are measured in hours rather than days, because a drone waits out a gust where a suspended crew loses the whole shift."
+        },
+        {
+          "kind": "summary",
+          "text": "Is drone cleaning environmentally friendly?+"
+        },
+        {
+          "kind": "div",
+          "text": "Yes. Drone systems use up to 80% less water than traditional methods, and many use purified water that requires little or no detergent to leave a spot-free finish. There is no diesel-powered lift idling on site and no chemical runoff from pressurized cleaning at height. For property owners with sustainability targets, drone exterior cleaning is a measurably greener choice than scaffolding, rope access, or aerial work platforms. Water consumption per square metre is documented per job, which sustainability teams can cite directly in ESG reporting. There is also no diesel lift idling on site for a week, which removes a surprisingly large share of a traditional job's footprint."
+        },
+        {
+          "kind": "summary",
+          "text": "What types of buildings benefit most from drone cleaning?+"
+        },
+        {
+          "kind": "div",
+          "text": "Commercial office towers, residential high-rise and condo buildings, solar farms, warehouses, and heritage buildings see the biggest benefit. Anywhere with large exterior surface area, significant height, or difficult access — exactly the buildings where commercial window cleaning, high-rise window cleaning, and facade cleaning are most expensive and hazardous by traditional means — is where drones deliver the most cost and safety savings. The common thread is access cost: wherever staging, lifts, or rope work dominate the old quote, drones remove that line entirely. If your last exterior quote included scaffolding, swing stages, or lane closures, your building is in the category that benefits most."
+        },
+        {
+          "kind": "summary",
+          "text": "Are your drone operators certified and insured?+"
+        },
+        {
+          "kind": "div",
+          "text": "Yes. Every operation is run by pilots certified under Transport Canada's Remotely Piloted Aircraft System (RPAS) regulations, and our work carries commercial liability coverage. We handle the airspace authorizations, site safety planning, and any required notifications. You get the documentation and an HD video inspection record of the completed work, so building owners and property managers have a clear compliance trail. Certificates, authorizations, and insurance documents are provided with every proposal — a professional operation can produce all of them in minutes, and you should ask. For buildings inside airport control zones, we also hold the NAV CANADA authorizations that most drone services cannot obtain."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Ready to Elevate Your Cleaning Game?"
+        },
+        {
+          "kind": "p",
+          "text": "Join 2,500+ building owners who've already switched to drone cleaning. Get a free quote in under 2 minutes."
+        },
+        {
+          "kind": "a",
+          "text": "Get a Free Quote"
+        },
+        {
+          "kind": "a",
+          "text": "Become an Operator"
+        }
+      ]
+    }
+  ],
+  "sharedCopy": [
+    {
+      "zone": "skip",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content"
+        }
+      ]
+    },
+    {
+      "zone": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "DroneCleaning.ca"
+        },
+        {
+          "kind": "a",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Technology"
+        },
+        {
+          "kind": "a",
+          "text": "Cost Savings"
+        },
+        {
+          "kind": "a",
+          "text": "Industries"
+        },
+        {
+          "kind": "a",
+          "text": "Cities"
+        },
+        {
+          "kind": "a",
+          "text": "Blog"
+        },
+        {
+          "kind": "a",
+          "text": "For Operators"
+        },
+        {
+          "kind": "a",
+          "text": "EN"
+        },
+        {
+          "kind": "span",
+          "text": "|"
+        },
+        {
+          "kind": "a",
+          "text": "FR"
+        },
+        {
+          "kind": "a",
+          "text": "Get a Quote"
+        }
+      ]
+    },
+    {
+      "zone": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Drone"
+        },
+        {
+          "kind": "span",
+          "text": "Cleaning"
+        },
+        {
+          "kind": "span",
+          "text": ".ca"
+        },
+        {
+          "kind": "p",
+          "text": "Canada's first drone-powered exterior cleaning network. Safer. Faster. Greener."
+        },
+        {
+          "kind": "span",
+          "text": "Proudly Canadian"
+        },
+        {
+          "kind": "h4",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Window Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Solar Panel Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Building Facade Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Pressure Washing"
+        },
+        {
+          "kind": "a",
+          "text": "Roof Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Gutter Cleaning"
+        },
+        {
+          "kind": "h4",
+          "text": "Cities"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver"
+        },
+        {
+          "kind": "a",
+          "text": "Calgary"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Edmonton"
+        },
+        {
+          "kind": "a",
+          "text": "Winnipeg"
+        },
+        {
+          "kind": "a",
+          "text": "Hamilton"
+        },
+        {
+          "kind": "a",
+          "text": "Quebec City"
+        },
+        {
+          "kind": "a",
+          "text": "Halifax"
+        },
+        {
+          "kind": "a",
+          "text": "Saskatoon"
+        },
+        {
+          "kind": "a",
+          "text": "Mississauga"
+        },
+        {
+          "kind": "a",
+          "text": "Victoria"
+        },
+        {
+          "kind": "a",
+          "text": "Regina"
+        },
+        {
+          "kind": "a",
+          "text": "St. John's"
+        },
+        {
+          "kind": "a",
+          "text": "Moncton"
+        },
+        {
+          "kind": "a",
+          "text": "Charlottetown"
+        },
+        {
+          "kind": "h4",
+          "text": "Company"
+        },
+        {
+          "kind": "a",
+          "text": "Technology"
+        },
+        {
+          "kind": "a",
+          "text": "Cost Savings"
+        },
+        {
+          "kind": "a",
+          "text": "Safety & Compliance"
+        },
+        {
+          "kind": "a",
+          "text": "Find an Operator"
+        },
+        {
+          "kind": "a",
+          "text": "Join the Network"
+        },
+        {
+          "kind": "a",
+          "text": "Blog"
+        },
+        {
+          "kind": "h4",
+          "text": "Industries"
+        },
+        {
+          "kind": "a",
+          "text": "Commercial"
+        },
+        {
+          "kind": "a",
+          "text": "Residential"
+        },
+        {
+          "kind": "a",
+          "text": "Solar Farms"
+        },
+        {
+          "kind": "a",
+          "text": "Industrial"
+        },
+        {
+          "kind": "a",
+          "text": "Heritage"
+        },
+        {
+          "kind": "p",
+          "text": "© 2026 DroneCleaning.ca — All rights reserved."
+        },
+        {
+          "kind": "p",
+          "text": "The Future of Clean"
+        }
+      ]
+    },
+    {
+      "zone": "network",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Our Network"
+        },
+        {
+          "kind": "a",
+          "text": "Snow.ca Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowGTA.ca GTA Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowRemovalServices.ca National Directory"
+        },
+        {
+          "kind": "a",
+          "text": "University.ca Higher Education"
+        },
+        {
+          "kind": "a",
+          "text": "Subsidy.ca Grants & Funding"
+        },
+        {
+          "kind": "a",
+          "text": "Tampons.ca Period Care"
+        },
+        {
+          "kind": "a",
+          "text": "Pigroast.ca Event Catering"
+        },
+        {
+          "kind": "a",
+          "text": "Stoneworld.ca Stone & Masonry"
+        },
+        {
+          "kind": "a",
+          "text": "Crowdcontrol.ca Event Security"
+        },
+        {
+          "kind": "a",
+          "text": "Nooks.ca Home Décor"
+        },
+        {
+          "kind": "a",
+          "text": "Bigbags.ca Industrial Packaging"
+        },
+        {
+          "kind": "a",
+          "text": "BestDecks.ca Deck Building"
+        },
+        {
+          "kind": "a",
+          "text": "GraffitiRemoval.ca Graffiti Removal"
+        },
+        {
+          "kind": "a",
+          "text": "Snow.ca Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowGTA.ca GTA Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowRemovalServices.ca National Directory"
+        },
+        {
+          "kind": "a",
+          "text": "University.ca Higher Education"
+        },
+        {
+          "kind": "a",
+          "text": "Subsidy.ca Grants & Funding"
+        },
+        {
+          "kind": "a",
+          "text": "Tampons.ca Period Care"
+        },
+        {
+          "kind": "a",
+          "text": "Pigroast.ca Event Catering"
+        },
+        {
+          "kind": "a",
+          "text": "Stoneworld.ca Stone & Masonry"
+        },
+        {
+          "kind": "a",
+          "text": "Crowdcontrol.ca Event Security"
+        },
+        {
+          "kind": "a",
+          "text": "Nooks.ca Home Décor"
+        },
+        {
+          "kind": "a",
+          "text": "Bigbags.ca Industrial Packaging"
+        },
+        {
+          "kind": "a",
+          "text": "BestDecks.ca Deck Building"
+        },
+        {
+          "kind": "a",
+          "text": "GraffitiRemoval.ca Graffiti Removal"
+        },
+        {
+          "kind": "a",
+          "text": "Snow.ca Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowGTA.ca GTA Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowRemovalServices.ca National Directory"
+        },
+        {
+          "kind": "a",
+          "text": "University.ca Higher Education"
+        },
+        {
+          "kind": "a",
+          "text": "Subsidy.ca Grants & Funding"
+        },
+        {
+          "kind": "a",
+          "text": "Tampons.ca Period Care"
+        },
+        {
+          "kind": "a",
+          "text": "Pigroast.ca Event Catering"
+        },
+        {
+          "kind": "a",
+          "text": "Stoneworld.ca Stone & Masonry"
+        },
+        {
+          "kind": "a",
+          "text": "Crowdcontrol.ca Event Security"
+        },
+        {
+          "kind": "a",
+          "text": "Nooks.ca Home Décor"
+        },
+        {
+          "kind": "a",
+          "text": "Bigbags.ca Industrial Packaging"
+        },
+        {
+          "kind": "a",
+          "text": "BestDecks.ca Deck Building"
+        },
+        {
+          "kind": "a",
+          "text": "GraffitiRemoval.ca Graffiti Removal"
+        }
+      ]
+    }
+  ],
+  "anchors": [
+    {
+      "zone": "skip",
+      "text": "Skip to content",
+      "href": "#main",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "#main"
+    },
+    {
+      "zone": "header",
+      "text": "DroneCleaning.ca",
+      "href": "/",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/"
+    },
+    {
+      "zone": "header",
+      "text": "Services",
+      "href": "/services",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services"
+    },
+    {
+      "zone": "header",
+      "text": "Technology",
+      "href": "/technology",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/technology"
+    },
+    {
+      "zone": "header",
+      "text": "Cost Savings",
+      "href": "/cost-comparison",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cost-comparison"
+    },
+    {
+      "zone": "header",
+      "text": "Industries",
+      "href": "/industries",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries"
+    },
+    {
+      "zone": "header",
+      "text": "Cities",
+      "href": "/cities",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities"
+    },
+    {
+      "zone": "header",
+      "text": "Blog",
+      "href": "/blog",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog"
+    },
+    {
+      "zone": "header",
+      "text": "For Operators",
+      "href": "/for-operators",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/for-operators"
+    },
+    {
+      "zone": "header",
+      "text": "EN",
+      "href": "/",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/"
+    },
+    {
+      "zone": "header",
+      "text": "FR",
+      "href": "/fr",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/fr"
+    },
+    {
+      "zone": "header",
+      "text": "Get a Quote",
+      "href": "/get-a-quote",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/get-a-quote"
+    },
+    {
+      "zone": "main",
+      "text": "Continue",
+      "href": "/get-a-quote?service=window-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/get-a-quote?service=window-cleaning"
+    },
+    {
+      "zone": "main",
+      "text": "Get a Free Quote",
+      "href": "/get-a-quote",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/get-a-quote"
+    },
+    {
+      "zone": "main",
+      "text": "See How It Works",
+      "href": "/technology",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/technology"
+    },
+    {
+      "zone": "main",
+      "text": "$200-$500/floor Window Cleaning Crystal-clear glass at any height 3x faster 60%",
+      "href": "/services/window-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/window-cleaning"
+    },
+    {
+      "zone": "main",
+      "text": "$3-$8/panel Solar Panel Cleaning Maximize energy output with precision cleaning 5x faster 25% more energy",
+      "href": "/services/solar-panel-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/solar-panel-cleaning"
+    },
+    {
+      "zone": "main",
+      "text": "$2,000-$15,000 Building Facade Cleaning Restore your building's first impression 4x faster 50%",
+      "href": "/services/building-facade",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/building-facade"
+    },
+    {
+      "zone": "main",
+      "text": "$3,000-$10,000 Pressure Washing Industrial-grade cleaning from the sky 3x faster 40%",
+      "href": "/services/pressure-washing",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/pressure-washing"
+    },
+    {
+      "zone": "main",
+      "text": "$300-$800 Roof Cleaning Protect your roof without setting foot on it 2x faster 45%",
+      "href": "/services/roof-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/roof-cleaning"
+    },
+    {
+      "zone": "main",
+      "text": "$150-$400 Gutter Cleaning Clear gutters without climbing a single ladder 2x faster 35%",
+      "href": "/services/gutter-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/gutter-cleaning"
+    },
+    {
+      "zone": "main",
+      "text": "Try the Savings Calculator",
+      "href": "/cost-comparison",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cost-comparison"
+    },
+    {
+      "zone": "main",
+      "text": "Commercial Buildings Keep your commercial property gleaming",
+      "href": "/industries/commercial-buildings",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/commercial-buildings"
+    },
+    {
+      "zone": "main",
+      "text": "Residential High-Rise Condo towers deserve crystal-clear views",
+      "href": "/industries/residential-high-rise",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/residential-high-rise"
+    },
+    {
+      "zone": "main",
+      "text": "Solar Farms Scale your solar maintenance with autonomous drones",
+      "href": "/industries/solar-farms",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/solar-farms"
+    },
+    {
+      "zone": "main",
+      "text": "Warehouses & Industrial Industrial-scale cleaning without downtime",
+      "href": "/industries/warehouses",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/warehouses"
+    },
+    {
+      "zone": "main",
+      "text": "Heritage Buildings Gentle care for Canada's architectural treasures",
+      "href": "/industries/heritage-buildings",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/heritage-buildings"
+    },
+    {
+      "zone": "main",
+      "text": "Toronto Ontario",
+      "href": "/cities/toronto",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/toronto"
+    },
+    {
+      "zone": "main",
+      "text": "Vancouver British Columbia",
+      "href": "/cities/vancouver",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/vancouver"
+    },
+    {
+      "zone": "main",
+      "text": "Calgary Alberta",
+      "href": "/cities/calgary",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/calgary"
+    },
+    {
+      "zone": "main",
+      "text": "Ottawa Ontario",
+      "href": "/cities/ottawa",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/ottawa"
+    },
+    {
+      "zone": "main",
+      "text": "Montreal Quebec",
+      "href": "/cities/montreal",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/montreal"
+    },
+    {
+      "zone": "main",
+      "text": "Edmonton Alberta",
+      "href": "/cities/edmonton",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/edmonton"
+    },
+    {
+      "zone": "main",
+      "text": "Winnipeg Manitoba",
+      "href": "/cities/winnipeg",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/winnipeg"
+    },
+    {
+      "zone": "main",
+      "text": "Hamilton Ontario",
+      "href": "/cities/hamilton",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/hamilton"
+    },
+    {
+      "zone": "main",
+      "text": "Quebec City Quebec",
+      "href": "/cities/quebec-city",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/quebec-city"
+    },
+    {
+      "zone": "main",
+      "text": "Halifax Nova Scotia",
+      "href": "/cities/halifax",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/halifax"
+    },
+    {
+      "zone": "main",
+      "text": "Saskatoon Saskatchewan",
+      "href": "/cities/saskatoon",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/saskatoon"
+    },
+    {
+      "zone": "main",
+      "text": "Mississauga Ontario",
+      "href": "/cities/mississauga",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/mississauga"
+    },
+    {
+      "zone": "main",
+      "text": "Victoria British Columbia",
+      "href": "/cities/victoria",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/victoria"
+    },
+    {
+      "zone": "main",
+      "text": "Regina Saskatchewan",
+      "href": "/cities/regina",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/regina"
+    },
+    {
+      "zone": "main",
+      "text": "St. John's Newfoundland and Labrador",
+      "href": "/cities/st-johns",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/st-johns"
+    },
+    {
+      "zone": "main",
+      "text": "Moncton New Brunswick",
+      "href": "/cities/moncton",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/moncton"
+    },
+    {
+      "zone": "main",
+      "text": "Charlottetown Prince Edward Island",
+      "href": "/cities/charlottetown",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/charlottetown"
+    },
+    {
+      "zone": "main",
+      "text": "View all 17 cities across Canada",
+      "href": "/cities",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities"
+    },
+    {
+      "zone": "main",
+      "text": "View All →",
+      "href": "/blog",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog"
+    },
+    {
+      "zone": "main",
+      "text": "Technology How Drone Cleaning Works: The Complete Guide From AI flight planning to precision spray systems — everything you need to know about how drones are revolutionizing exterior cleaning. 2026-01-15·8 min",
+      "href": "/blog/how-drone-cleaning-works",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog/how-drone-cleaning-works"
+    },
+    {
+      "zone": "main",
+      "text": "Cost Savings Drone vs Traditional Cleaning: Real Cost Comparison We break down the numbers — scaffolding rental, rope access teams, and swing stages versus a single drone operator. The savings are staggering. 2026-01-10·6 min",
+      "href": "/blog/drone-vs-traditional-cleaning-costs",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog/drone-vs-traditional-cleaning-costs"
+    },
+    {
+      "zone": "main",
+      "text": "Regulations Transport Canada Drone Regulations: 2026 Guide for Commercial Operators Advanced RPAS certification, insurance requirements, and SFOC applications — your complete compliance checklist. 2026-01-05·10 min",
+      "href": "/blog/transport-canada-drone-regulations-2026",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog/transport-canada-drone-regulations-2026"
+    },
+    {
+      "zone": "main",
+      "text": "Get a Free Quote",
+      "href": "/get-a-quote",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/get-a-quote"
+    },
+    {
+      "zone": "main",
+      "text": "Become an Operator",
+      "href": "/for-operators",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/for-operators"
+    },
+    {
+      "zone": "footer",
+      "text": "Window Cleaning",
+      "href": "/services/window-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/window-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Solar Panel Cleaning",
+      "href": "/services/solar-panel-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/solar-panel-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Building Facade Cleaning",
+      "href": "/services/building-facade",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/building-facade"
+    },
+    {
+      "zone": "footer",
+      "text": "Pressure Washing",
+      "href": "/services/pressure-washing",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/pressure-washing"
+    },
+    {
+      "zone": "footer",
+      "text": "Roof Cleaning",
+      "href": "/services/roof-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/roof-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Gutter Cleaning",
+      "href": "/services/gutter-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/gutter-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Toronto",
+      "href": "/cities/toronto",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/toronto"
+    },
+    {
+      "zone": "footer",
+      "text": "Vancouver",
+      "href": "/cities/vancouver",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/vancouver"
+    },
+    {
+      "zone": "footer",
+      "text": "Calgary",
+      "href": "/cities/calgary",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/calgary"
+    },
+    {
+      "zone": "footer",
+      "text": "Ottawa",
+      "href": "/cities/ottawa",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/ottawa"
+    },
+    {
+      "zone": "footer",
+      "text": "Montreal",
+      "href": "/cities/montreal",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/montreal"
+    },
+    {
+      "zone": "footer",
+      "text": "Edmonton",
+      "href": "/cities/edmonton",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/edmonton"
+    },
+    {
+      "zone": "footer",
+      "text": "Winnipeg",
+      "href": "/cities/winnipeg",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/winnipeg"
+    },
+    {
+      "zone": "footer",
+      "text": "Hamilton",
+      "href": "/cities/hamilton",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/hamilton"
+    },
+    {
+      "zone": "footer",
+      "text": "Quebec City",
+      "href": "/cities/quebec-city",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/quebec-city"
+    },
+    {
+      "zone": "footer",
+      "text": "Halifax",
+      "href": "/cities/halifax",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/halifax"
+    },
+    {
+      "zone": "footer",
+      "text": "Saskatoon",
+      "href": "/cities/saskatoon",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/saskatoon"
+    },
+    {
+      "zone": "footer",
+      "text": "Mississauga",
+      "href": "/cities/mississauga",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/mississauga"
+    },
+    {
+      "zone": "footer",
+      "text": "Victoria",
+      "href": "/cities/victoria",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/victoria"
+    },
+    {
+      "zone": "footer",
+      "text": "Regina",
+      "href": "/cities/regina",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/regina"
+    },
+    {
+      "zone": "footer",
+      "text": "St. John's",
+      "href": "/cities/st-johns",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/st-johns"
+    },
+    {
+      "zone": "footer",
+      "text": "Moncton",
+      "href": "/cities/moncton",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/moncton"
+    },
+    {
+      "zone": "footer",
+      "text": "Charlottetown",
+      "href": "/cities/charlottetown",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/charlottetown"
+    },
+    {
+      "zone": "footer",
+      "text": "Technology",
+      "href": "/technology",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/technology"
+    },
+    {
+      "zone": "footer",
+      "text": "Cost Savings",
+      "href": "/cost-comparison",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cost-comparison"
+    },
+    {
+      "zone": "footer",
+      "text": "Safety & Compliance",
+      "href": "/compliance",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/compliance"
+    },
+    {
+      "zone": "footer",
+      "text": "Find an Operator",
+      "href": "/operators",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/operators"
+    },
+    {
+      "zone": "footer",
+      "text": "Join the Network",
+      "href": "/for-operators",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/for-operators"
+    },
+    {
+      "zone": "footer",
+      "text": "Blog",
+      "href": "/blog",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog"
+    },
+    {
+      "zone": "footer",
+      "text": "Commercial",
+      "href": "/industries/commercial-buildings",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/commercial-buildings"
+    },
+    {
+      "zone": "footer",
+      "text": "Residential",
+      "href": "/industries/residential-high-rise",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/residential-high-rise"
+    },
+    {
+      "zone": "footer",
+      "text": "Solar Farms",
+      "href": "/industries/solar-farms",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/solar-farms"
+    },
+    {
+      "zone": "footer",
+      "text": "Industrial",
+      "href": "/industries/warehouses",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/warehouses"
+    },
+    {
+      "zone": "footer",
+      "text": "Heritage",
+      "href": "/industries/heritage-buildings",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/heritage-buildings"
+    },
+    {
+      "zone": "network",
+      "text": "Snow.ca Snow Removal",
+      "href": "https://snow-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snow-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowGTA.ca GTA Snow Removal",
+      "href": "https://snowgta-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowgta-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowRemovalServices.ca National Directory",
+      "href": "https://snowremovalservices-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowremovalservices-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "University.ca Higher Education",
+      "href": "https://university-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://university-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Subsidy.ca Grants & Funding",
+      "href": "https://subsidy-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://subsidy-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Tampons.ca Period Care",
+      "href": "https://tampons-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://tampons-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Pigroast.ca Event Catering",
+      "href": "https://pigroast-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://pigroast-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Stoneworld.ca Stone & Masonry",
+      "href": "https://stoneworld-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://stoneworld-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Crowdcontrol.ca Event Security",
+      "href": "https://crowdcontrol-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://crowdcontrol-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Nooks.ca Home Décor",
+      "href": "https://nooks-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://nooks-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Bigbags.ca Industrial Packaging",
+      "href": "https://bigbags-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bigbags-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "BestDecks.ca Deck Building",
+      "href": "https://bestdecks.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bestdecks.ca"
+    },
+    {
+      "zone": "network",
+      "text": "GraffitiRemoval.ca Graffiti Removal",
+      "href": "https://graffitiremoval.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://graffitiremoval.ca"
+    },
+    {
+      "zone": "network",
+      "text": "Snow.ca Snow Removal",
+      "href": "https://snow-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snow-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowGTA.ca GTA Snow Removal",
+      "href": "https://snowgta-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowgta-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowRemovalServices.ca National Directory",
+      "href": "https://snowremovalservices-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowremovalservices-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "University.ca Higher Education",
+      "href": "https://university-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://university-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Subsidy.ca Grants & Funding",
+      "href": "https://subsidy-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://subsidy-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Tampons.ca Period Care",
+      "href": "https://tampons-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://tampons-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Pigroast.ca Event Catering",
+      "href": "https://pigroast-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://pigroast-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Stoneworld.ca Stone & Masonry",
+      "href": "https://stoneworld-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://stoneworld-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Crowdcontrol.ca Event Security",
+      "href": "https://crowdcontrol-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://crowdcontrol-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Nooks.ca Home Décor",
+      "href": "https://nooks-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://nooks-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Bigbags.ca Industrial Packaging",
+      "href": "https://bigbags-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bigbags-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "BestDecks.ca Deck Building",
+      "href": "https://bestdecks.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bestdecks.ca"
+    },
+    {
+      "zone": "network",
+      "text": "GraffitiRemoval.ca Graffiti Removal",
+      "href": "https://graffitiremoval.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://graffitiremoval.ca"
+    },
+    {
+      "zone": "network",
+      "text": "Snow.ca Snow Removal",
+      "href": "https://snow-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snow-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowGTA.ca GTA Snow Removal",
+      "href": "https://snowgta-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowgta-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowRemovalServices.ca National Directory",
+      "href": "https://snowremovalservices-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowremovalservices-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "University.ca Higher Education",
+      "href": "https://university-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://university-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Subsidy.ca Grants & Funding",
+      "href": "https://subsidy-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://subsidy-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Tampons.ca Period Care",
+      "href": "https://tampons-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://tampons-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Pigroast.ca Event Catering",
+      "href": "https://pigroast-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://pigroast-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Stoneworld.ca Stone & Masonry",
+      "href": "https://stoneworld-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://stoneworld-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Crowdcontrol.ca Event Security",
+      "href": "https://crowdcontrol-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://crowdcontrol-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Nooks.ca Home Décor",
+      "href": "https://nooks-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://nooks-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Bigbags.ca Industrial Packaging",
+      "href": "https://bigbags-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bigbags-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "BestDecks.ca Deck Building",
+      "href": "https://bestdecks.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bestdecks.ca"
+    },
+    {
+      "zone": "network",
+      "text": "GraffitiRemoval.ca Graffiti Removal",
+      "href": "https://graffitiremoval.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://graffitiremoval.ca"
+    }
+  ],
+  "media": [
+    {
+      "src": "/images/8811394.webp",
+      "alt": "Drone Window Cleaning service in Canada",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/9229394.webp",
+      "alt": "Drone Solar Panel Cleaning service in Canada",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/2073623.webp",
+      "alt": "Drone Building Facade Cleaning service in Canada",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/247763.webp",
+      "alt": "Drone Pressure Washing service in Canada",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/1396122.webp",
+      "alt": "Drone Roof Cleaning service in Canada",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/5667308.webp",
+      "alt": "Drone Gutter Cleaning service in Canada",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/323705.webp",
+      "alt": "Toronto Condo Tower — drone cleaning before and after",
+      "class": "w-full h-full object-cover"
+    },
+    {
+      "src": "/images/9229394.webp",
+      "alt": "Calgary Solar Farm — drone cleaning before and after",
+      "class": "w-full h-full object-cover"
+    },
+    {
+      "src": "/images/33559338.webp",
+      "alt": "Vancouver Heritage — drone cleaning before and after",
+      "class": "w-full h-full object-cover"
+    },
+    {
+      "src": "/images/724921.webp",
+      "alt": "Drone in action",
+      "class": "absolute inset-0 w-full h-full object-cover opacity-30"
+    },
+    {
+      "src": "/images/2665834.webp",
+      "alt": "Drone cleaning in Toronto",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/4120126.webp",
+      "alt": "Drone cleaning in Vancouver",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/26821791.webp",
+      "alt": "Drone cleaning in Calgary",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/1045915.webp",
+      "alt": "Drone cleaning in Ottawa",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/5971175.webp",
+      "alt": "Drone cleaning in Montreal",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/cities/edmonton.webp",
+      "alt": "Drone cleaning in Edmonton",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/cities/winnipeg.webp",
+      "alt": "Drone cleaning in Winnipeg",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/cities/hamilton.webp",
+      "alt": "Drone cleaning in Hamilton",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/cities/quebec-city.webp",
+      "alt": "Drone cleaning in Quebec City",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/cities/halifax.webp",
+      "alt": "Drone cleaning in Halifax",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/cities/saskatoon.webp",
+      "alt": "Drone cleaning in Saskatoon",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/cities/mississauga.webp",
+      "alt": "Drone cleaning in Mississauga",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/cities/victoria.webp",
+      "alt": "Drone cleaning in Victoria",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/cities/regina.webp",
+      "alt": "Drone cleaning in Regina",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/cities/st-johns.webp",
+      "alt": "Drone cleaning in St. John's",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/cities/moncton.webp",
+      "alt": "Drone cleaning in Moncton",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/cities/charlottetown.webp",
+      "alt": "Drone cleaning in Charlottetown",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/724921.webp",
+      "alt": "How Drone Cleaning Works: The Complete Guide — drone cleaning insights",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/4386431.webp",
+      "alt": "Drone vs Traditional Cleaning: Real Cost Comparison — drone cleaning insights",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    },
+    {
+      "src": "/images/442587.webp",
+      "alt": "Transport Canada Drone Regulations: 2026 Guide for Commercial Operators — drone cleaning insights",
+      "class": "w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "attrs": {
+        "aria-label": "Menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "Windows",
+      "attrs": {
+        "type": "button",
+        "aria-pressed": "true"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "Solar panels",
+      "attrs": {
+        "type": "button",
+        "aria-pressed": "false"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "Facade",
+      "attrs": {
+        "type": "button",
+        "aria-pressed": "false"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "Pressure wash",
+      "attrs": {
+        "type": "button",
+        "aria-pressed": "false"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "Roof",
+      "attrs": {
+        "type": "button",
+        "aria-pressed": "false"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "Gutters",
+      "attrs": {
+        "type": "button",
+        "aria-pressed": "false"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "",
+      "attrs": {
+        "aria-label": "Scroll left"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "",
+      "attrs": {
+        "aria-label": "Scroll right"
+      }
+    }
+  ],
+  "tables": [],
+  "questions": [
+    {
+      "question": "Can a drone really clean windows?",
+      "answer": "Yes. Purpose-built cleaning drones carry soft-wash and spray systems that deliver streak-free results on high-rise glass, curtain walls, and commercial facades. Instead of scaffolding or rope access, a certified operator flies the drone along an AI-mapped path while onboard nozzles apply purified water and cleaning solution. Drone window cleaning is already in commercial use across Canada for office towers, condos, and industrial buildings where traditional access is slow, dangerous, or disruptive. The results are verified on camera: every pane is filmed during the pass, and missed spots are automatically flagged and re-cleaned before the crew leaves site. Purified water needs no detergent, so there is no residue film to attract the next layer of dirt."
+    },
+    {
+      "question": "Does drone window cleaning actually work?",
+      "answer": "It works well for exterior glass on mid- and high-rise buildings. Drones excel at large, repetitive facades — the kind of commercial window cleaning that would otherwise need a swing stage or rope crew. They remove pollution film, hard-water marks, and salt residue using controlled spray pressure and purified water that dries spot-free. For heavily soiled ground-floor glass or detailed interior work, traditional methods still have a place, which is why most buildings use drones for the high, hard-to-reach areas and crews for the rest. On measurable criteria — spot-free finish, coverage, and repeatability — drone results now match or beat rope-access work on the surfaces they serve, at a fraction of the mobilization."
+    },
+    {
+      "question": "How much does commercial drone window cleaning cost?",
+      "answer": "Pricing depends on building height, facade type, and total glass area, but drone cleaning typically runs 40–60% less than scaffolding or rope access for the same high-rise window cleaning job. A typical commercial tower facade ranges from a few thousand dollars for a single clean to ongoing maintenance contracts billed per visit. Because the work is ground-based and far faster, you also save on permits, lane closures, and tenant disruption. Request a quote with your building details for an exact figure. Because setup cost is near zero, pricing scales with glass area rather than mobilization — which is why quarterly programs often cost less than one traditional annual clean."
+    },
+    {
+      "question": "Is drone cleaning worth it?",
+      "answer": "For commercial and high-rise properties, yes. The biggest gains are safety and speed: nobody works at height, so the liability and insurance exposure of rope access disappears, and a facade that took a rope crew two weeks can be done in days. You also use up to 80% less water. For a one-storey storefront the math favours a traditional crew, but for office towers, condos, solar arrays, and industrial buildings, drone exterior cleaning is usually the lower-cost, lower-risk option. The tipping point is height and access: the taller or harder-to-rig the building, the faster drone economics win, and the more the safety argument compounds the financial one."
+    },
+    {
+      "question": "What is the difference between a cleaning drone and a robotic window cleaner?",
+      "answer": "A robotic window cleaner is a small device that sticks to a single pane and crawls across it — useful for one window at a time. A cleaning drone flies, so it covers entire building facades, curtain walls, and rooftops without touching the surface or needing a person at height. For commercial window cleaning and high-rise work, drones cover far more area per hour and reach surfaces a crawling robot or a person on a lift cannot safely access. For a building owner the distinction is simple: robots are consumer gadgets for single panes; cleaning drones are commercial platforms that service entire building envelopes under aviation regulation."
+    },
+    {
+      "question": "Is drone window cleaning safe?",
+      "answer": "It is one of the safest exterior cleaning methods available because the entire operation is ground-based. Traditional high-rise window cleaning has one of the highest workplace injury rates of any trade; removing people from heights removes that risk entirely. Our operators are certified under Transport Canada drone regulations, carry liability coverage, and fly AI-stabilized aircraft with obstacle awareness. There is no scaffolding to erect, no swing stage to fail, and no rope access certification to maintain. Every operation also carries aviation-specific liability insurance and produces a flight log, so the safety case is documented, not just asserted. Ground crews are positioned with spotters and controlled zones, so pedestrians below are managed the same way any professional worksite manages them."
+    },
+    {
+      "question": "What can drones clean besides windows?",
+      "answer": "Drones clean a full range of building exteriors: glass facades and curtain walls, concrete and brick cladding, solar panels, roofs (soft wash), gutters, and parking-structure surfaces. The same ground-based approach that makes drone window cleaning attractive applies to commercial pressure washing and facade cleaning — anywhere height, access, or safety makes traditional methods slow or hazardous. Solar farms in particular benefit, since dirty panels can lose up to 25% of their output. Because one platform serves every surface, portfolio owners consolidate what used to be four vendor contracts into a single drone maintenance program with unified documentation. Graffiti removal on hard-to-reach surfaces and post-construction exterior dust-downs round out the service list for most commercial clients."
+    },
+    {
+      "question": "Do you offer drone solar panel cleaning?",
+      "answer": "Yes. Soiled solar panels lose efficiency fast — dust, pollen, bird droppings, and snow can cut output by 15–25%. Our drones use soft-wash technology and minimal water to clean rooftop and ground-mount arrays without micro-scratching the glass. For large commercial and utility-scale solar farms, drone cleaning restores output in a fraction of the time of manual washing and keeps workers off rooftops and elevated racking. Cleaning triggers can be set from your inverter or SCADA soiling data, so panels are washed when the recovered output pays for the visit — not on an arbitrary calendar. Rooftop arrays are cleaned without any roof access at all — no permits, harness plans, or membrane waivers required for most buildings."
+    },
+    {
+      "question": "How does drone pressure washing differ from traditional pressure washing?",
+      "answer": "Heavy-lift drones carry commercial pressure-washing systems to surfaces that crews normally reach with lifts or scaffolding — upper facades, parking structures, tanks, and industrial equipment. The cleaning power is comparable, but the access is transformed: no aerial work platforms, no lane closures, and no one working at height. For commercial pressure washing on multi-storey buildings, the drone approach is faster to deploy and avoids the cost and risk of elevated equipment. Sensors modulate pressure in real time against the surface, so fragile seals, signage, and coatings are protected even at commercial PSI ratings. Typical applications include parking structures, industrial tanks, loading docks, and upper facades that lifts cannot reach economically."
+    },
+    {
+      "question": "Are drone cleaning services available across Canada?",
+      "answer": "Yes. We coordinate drone exterior cleaning nationwide, with active coverage in major metros including Toronto, Vancouver, Calgary, Ottawa, and Montreal, and the ability to mobilize for commercial projects in other regions. Canada's dense stock of glass condos and office towers, combined with harsh winters that leave salt and grime on facades, makes drone cleaning especially well suited to the Canadian market. High-rise metros get standing coverage, and multi-city portfolio contracts are scheduled as regional rounds so every property lands on a predictable cleaning calendar. Coverage currently spans Toronto, Vancouver, Montreal, Calgary, Ottawa, Edmonton, Winnipeg, Hamilton, Quebec City, Halifax, and Mississauga, with mobilization available beyond."
+    },
+    {
+      "question": "Do I need to close my building or move tenants during cleaning?",
+      "answer": "No. Drone cleaning is far less disruptive than scaffolding or swing stages. There is no equipment bolted to the building, no blocked entrances, and no weeks-long setup. Most commercial jobs are scheduled for off-hours or weekends, and because the work is fast, tenants and operations carry on with minimal interruption. This is one of the main reasons property managers choose drones for occupied office and condo towers. A one-page resident or tenant notice the day before is typically the only communication required, and balcony access requests are per-unit rather than building-wide. Most commercial jobs run outside business hours entirely, so the workday is simply never interrupted."
+    },
+    {
+      "question": "How long does a drone facade cleaning take?",
+      "answer": "A facade that would take a rope-access crew one to three weeks is often completed in one to three days by drone, depending on building size and surface condition. Speed comes from eliminating setup — there is no scaffolding to build or swing stage to rig. AI flight planning maps the building in advance so the drone follows an optimal path, and a single operator can clean far more square footage per shift than a crew working at height. Weather delays are measured in hours rather than days, because a drone waits out a gust where a suspended crew loses the whole shift."
+    },
+    {
+      "question": "Is drone cleaning environmentally friendly?",
+      "answer": "Yes. Drone systems use up to 80% less water than traditional methods, and many use purified water that requires little or no detergent to leave a spot-free finish. There is no diesel-powered lift idling on site and no chemical runoff from pressurized cleaning at height. For property owners with sustainability targets, drone exterior cleaning is a measurably greener choice than scaffolding, rope access, or aerial work platforms. Water consumption per square metre is documented per job, which sustainability teams can cite directly in ESG reporting. There is also no diesel lift idling on site for a week, which removes a surprisingly large share of a traditional job's footprint."
+    },
+    {
+      "question": "What types of buildings benefit most from drone cleaning?",
+      "answer": "Commercial office towers, residential high-rise and condo buildings, solar farms, warehouses, and heritage buildings see the biggest benefit. Anywhere with large exterior surface area, significant height, or difficult access — exactly the buildings where commercial window cleaning, high-rise window cleaning, and facade cleaning are most expensive and hazardous by traditional means — is where drones deliver the most cost and safety savings. The common thread is access cost: wherever staging, lifts, or rope work dominate the old quote, drones remove that line entirely. If your last exterior quote included scaffolding, swing stages, or lane closures, your building is in the category that benefits most."
+    },
+    {
+      "question": "Are your drone operators certified and insured?",
+      "answer": "Yes. Every operation is run by pilots certified under Transport Canada's Remotely Piloted Aircraft System (RPAS) regulations, and our work carries commercial liability coverage. We handle the airspace authorizations, site safety planning, and any required notifications. You get the documentation and an HD video inspection record of the completed work, so building owners and property managers have a clear compliance trail. Certificates, authorizations, and insurance documents are provided with every proposal — a professional operation can produce all of them in minutes, and you should ask. For buildings inside airport control zones, we also hold the NAV CANADA authorizations that most drone services cannot obtain."
+    }
+  ]
+}

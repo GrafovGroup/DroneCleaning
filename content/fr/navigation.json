@@ -1,0 +1,62 @@
+[
+  {
+    "href": "/fr/services",
+    "label": "Services",
+    "children": [
+      {
+        "href": "/fr/services/nettoyage-vitres",
+        "label": "Nettoyage de vitres",
+        "icon": "window-cleaning"
+      },
+      {
+        "href": "/fr/services/nettoyage-panneaux-solaires",
+        "label": "Panneaux solaires",
+        "icon": "solar-panel-cleaning"
+      },
+      {
+        "href": "/fr/services/facade-immeuble",
+        "label": "Façade d'immeuble",
+        "icon": "building-facade"
+      },
+      {
+        "href": "/fr/services/lavage-pression",
+        "label": "Lavage à pression",
+        "icon": "pressure-washing"
+      },
+      {
+        "href": "/fr/services/nettoyage-toiture",
+        "label": "Nettoyage de toiture",
+        "icon": "roof-cleaning"
+      },
+      {
+        "href": "/fr/services/nettoyage-gouttieres",
+        "label": "Gouttières",
+        "icon": "gutter-cleaning"
+      }
+    ]
+  },
+  {
+    "href": "/fr/technologie",
+    "label": "Technologie"
+  },
+  {
+    "href": "/fr/comparaison-couts",
+    "label": "Économies"
+  },
+  {
+    "href": "/fr/industries",
+    "label": "Industries"
+  },
+  {
+    "href": "/fr/villes",
+    "label": "Villes"
+  },
+  {
+    "href": "/fr/blogue",
+    "label": "Blogue"
+  },
+  {
+    "href": "/fr/pour-operateurs",
+    "label": "Pour opérateurs"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "slug": "nettoyage-vitres",
+    "slugEn": "window-cleaning",
+    "name": "Nettoyage de vitres",
+    "tagline": "Des vitres cristallines à toute hauteur",
+    "description": "Nos drones autonomes offrent un nettoyage de vitres sans traces pour les gratte-ciel, sans échafaudage ni accès par corde. La précision guidée par IA assure que chaque carreau soit impeccable.",
+    "icon": "window-cleaning",
+    "image": "/images/8811394.webp",
+    "benefits": [
+      "Aucun échafaudage requis",
+      "Jusqu'à 60 % d'économies",
+      "Zéro risque pour les nettoyeurs",
+      "Délai plus rapide — jours au lieu de semaines"
+    ],
+    "stats": {
+      "savings": "60 %",
+      "speed": "3x plus rapide",
+      "safety": "100 % au sol"
+    },
+    "priceRange": "200 $-500 $/étage",
+    "details": [
+      {
+        "h": "Le nettoyage de vitres commercial par drone, concrètement",
+        "p": "Le nettoyage de vitres extérieur est le service par drone le plus demandé au Canada — c'est là où les méthodes traditionnelles sont les plus lentes et les plus dangereuses. Nos drones transportent des systèmes de pulvérisation à l'eau purifiée sur des trajectoires cartographiées par IA, livrant un lavage de vitres sans traces sur des tours de 4 à 60 étages et plus. Un contrat de lavage de vitres commercial qui exigeait deux semaines de plateforme suspendue se termine en deux à quatre jours, sans ancrage, sans gréement de toit, et sans personne suspendue au-dessus de la rue. L'eau purifiée sèche sans résidu, un détail essentiel pour les murs-rideaux où chaque trace se voit depuis le hall."
+      },
+      {
+        "h": "Qui réserve ce service",
+        "p": "Les gestionnaires de tours de bureaux de catégorie A réservent des programmes trimestriels; les syndicats de copropriété planifient le lavage de vitres extérieur au printemps et à l'automne après le sel hivernal; et les équipes d'entretien ajoutent le nettoyage de vitres d'affaires aux contrats annuels. La mise en place se comptant en minutes plutôt qu'en jours, plusieurs clients passent d'un nettoyage par année à trois ou quatre pour le même budget."
+      },
+      {
+        "h": "Coûts et délais",
+        "p": "Les prix vont de 200 $ à 500 $ par étage selon la surface vitrée et la complexité d'accès — environ 40 à 60 % sous les soumissions d'échafaudage ou de cordes pour le même travail en hauteur. Une tour de 30 étages prend en moyenne 2 à 3 jours, avec une inspection vidéo HD à la fin de chaque mandat."
+      }
+    ]
+  },
+  {
+    "slug": "nettoyage-panneaux-solaires",
+    "slugEn": "solar-panel-cleaning",
+    "name": "Nettoyage de panneaux solaires",
+    "tagline": "Maximisez la production d'énergie avec un nettoyage de précision",
+    "description": "Les panneaux solaires sales perdent jusqu'à 25 % d'efficacité. Nos drones utilisent une technologie de lavage doux pour nettoyer les panneaux sans micro-rayures, restaurant la production d'énergie maximale.",
+    "icon": "solar-panel-cleaning",
+    "image": "/images/9229394.webp",
+    "benefits": [
+      "Restaurez jusqu'à 25 % d'efficacité perdue",
+      "Aucune micro-rayure",
+      "Écologique — utilisation minimale d'eau",
+      "Idéal pour les installations au sol et sur toit"
+    ],
+    "stats": {
+      "savings": "25 % plus d'énergie",
+      "speed": "5x plus rapide",
+      "safety": "Aucun accès au toit requis"
+    },
+    "priceRange": "3 $-8 $/panneau",
+    "details": [
+      {
+        "h": "Pourquoi le nettoyage de panneaux solaires se rentabilise",
+        "p": "Des panneaux encrassés perdent silencieusement 15 à 25 % de leur rendement — poussière, pollen, fientes et grime hivernale canadienne forment un film qui réduit la production bien avant d'être visible. Nos drones utilisent des buses de lavage doux et de l'eau déionisée, nettoyant les installations sur toit et au sol sans micro-rayer le revêtement antireflet que les boyaux à pression endommagent. Pour un parc commercial de 2 400 panneaux, le plein rendement revient généralement en une seule journée."
+      },
+      {
+        "h": "Des toits sans accès au toit",
+        "p": "Le coût caché du nettoyage solaire manuel, c'est l'accès : harnais, permis de toiture, charges sur les membranes. Le drone élimine les trois — l'appareil travaille par le haut pendant que l'équipe reste au sol. Le nettoyage de panneaux solaires commercial devient viable pour les toits d'entrepôts, les auvents de stationnement et les pentes fortes que les équipes refusent ou surfacturent."
+      },
+      {
+        "h": "Tarifs et cadence",
+        "p": "Comptez 3 $ à 8 $ par panneau avec des prix de volume pour les grands parcs. Au Canada, deux nettoyages par année — juin après le pollen et octobre après les récoltes — captent l'essentiel du rendement récupérable. La télémétrie de production avant et après chaque visite documente les gains."
+      }
+    ]
+  },
+  {
+    "slug": "facade-immeuble",
+    "slugEn": "building-facade",
+    "name": "Nettoyage de façade d'immeuble",
+    "tagline": "Restaurez la première impression de votre immeuble",
+    "description": "Du béton au revêtement, nos drones éliminent des années de crasse, de taches de pollution et de croissance biologique. Des capteurs avancés cartographient chaque surface pour une couverture complète.",
+    "icon": "building-facade",
+    "image": "/images/2073623.webp",
+    "benefits": [
+      "Tous types de façades — verre, béton, métal",
+      "Cartographie de surface par IA",
+      "80 % moins d'eau que les méthodes traditionnelles",
+      "Perturbation minimale pour les locataires"
+    ],
+    "stats": {
+      "savings": "50 %",
+      "speed": "4x plus rapide",
+      "safety": "Zéro échafaudage"
+    },
+    "priceRange": "2 000 $-15 000 $",
+    "details": [
+      {
+        "h": "Le nettoyage extérieur d'immeuble sur tous les matériaux",
+        "p": "Le nettoyage de façade est là où la précision du drone compte le plus, parce qu'un immeuble est rarement une seule surface. Nos appareils cartographient chaque élévation au LiDAR, puis appliquent des programmes adaptés : lavage doux pour les enduits et la pierre patrimoniale, rinçage à pression moyenne pour le préfabriqué et la brique, eau purifiée pour le verre et le revêtement d'aluminium. Une seule visite traite un podium de granit, un fût de mur-rideau et un penthouse mécanique d'acier peint."
+      },
+      {
+        "h": "Pollution, efflorescence et croissance biologique",
+        "p": "Les façades canadiennes accumulent un film de sel de voirie jusqu'au troisième étage, des particules diesel aux quais de chargement, des algues sur les élévations nord et de l'efflorescence partout où l'eau migre dans la maçonnerie. Chacune a sa chimie; aucune n'exige d'échafaudage. Nous retirons des années de taches avec 80 % moins d'eau, avec récupération des eaux là où les règlements municipaux l'exigent."
+      },
+      {
+        "h": "Portée et coût",
+        "p": "Les projets d'enveloppe complète vont de 2 000 $ à 15 000 $ selon la hauteur et la surface — typiquement la moitié du coût d'un programme de plateforme suspendue une fois le gréement, les permis et les fermetures de voie comptés."
+      }
+    ]
+  },
+  {
+    "slug": "lavage-pression",
+    "slugEn": "pressure-washing",
+    "name": "Lavage à pression",
+    "tagline": "Nettoyage de qualité industrielle depuis le ciel",
+    "description": "Nos drones à forte capacité transportent des systèmes de lavage à pression commerciaux pour nettoyer les structures de stationnement, les réservoirs industriels et les surfaces difficiles d'accès.",
+    "icon": "pressure-washing",
+    "image": "/images/247763.webp",
+    "benefits": [
+      "Structures de stationnement et rampes",
+      "Réservoirs et silos industriels",
+      "Quais de chargement et entrepôts",
+      "PSI ajustable pour toute surface"
+    ],
+    "stats": {
+      "savings": "40 %",
+      "speed": "3x plus rapide",
+      "safety": "Opération à distance"
+    },
+    "priceRange": "3 000 $-10 000 $",
+    "details": [
+      {
+        "h": "Le lavage à pression commercial sans nacelle ni fermeture de voie",
+        "p": "Le lavage à pression industriel a toujours été limité par l'accès : nacelles, permis de voirie, équipes en hauteur. Nos drones de levage transportent des systèmes de lavage à pression commerciaux livrant jusqu'à 3 000 PSI aux stationnements étagés, réservoirs industriels, façades hautes et surfaces de stades — sans aucun équipement au sol au-delà de la ligne d'alimentation. Ce qui exigeait une fermeture de fin de semaine se fait maintenant de nuit sans perturbation."
+      },
+      {
+        "h": "Où le lavage à pression par drone gagne",
+        "p": "Stationnements multi-étages, extérieurs d'usines alimentaires exigeant un lavage documenté, centres de distribution aux kilomètres de murs, infrastructures municipales comme ponts et murs antibruit. Le nettoyage à pression commercial par drone atteint tout cela depuis le sol, et les capteurs modulent la pression en temps réel pour épargner joints et enseignes."
+      },
+      {
+        "h": "Tarifs",
+        "p": "Les projets sont soumis à la surface et au niveau d'encrassement plutôt qu'à la journée, faute de temps de gréement à facturer. Les mandats typiques arrivent 40 à 50 % sous les soumissions par nacelle, et les rondes d'entretien récurrentes baissent encore une fois le site cartographié."
+      }
+    ]
+  },
+  {
+    "slug": "nettoyage-toiture",
+    "slugEn": "roof-cleaning",
+    "name": "Nettoyage de toiture",
+    "tagline": "Protégez votre toit sans y mettre le pied",
+    "description": "La mousse, les algues et les débris réduisent la durée de vie du toit. Nos drones appliquent des traitements de lavage doux qui nettoient et protègent — sans échelles, sans poids sur votre toit.",
+    "icon": "roof-cleaning",
+    "image": "/images/1396122.webp",
+    "benefits": [
+      "Lavage doux sécuritaire pour tous types de toits",
+      "Élimination de la mousse, des algues et du lichen",
+      "Prolongez la durée de vie du toit de plusieurs années",
+      "Aucune circulation piétonne sur le toit"
+    ],
+    "stats": {
+      "savings": "45 %",
+      "speed": "2x plus rapide",
+      "safety": "Zéro accès au toit"
+    },
+    "priceRange": "300 $-800 $",
+    "details": [
+      {
+        "h": "Le lavage doux de toiture, sans personne sur le toit",
+        "p": "Mousse, algues et lichen raccourcissent la vie d'une toiture en retenant l'humidité contre la membrane et en soulevant les bords de bardeaux. Nos drones appliquent un traitement de lavage doux à basse pression — la chimie recommandée par les fabricants — sans une seule botte sur la surface. Aucun bardeau écrasé, aucun point d'ancrage, aucun plan antichute, aucune exposition à la responsabilité pour le nettoyage de toiture commercial, à toute hauteur."
+      },
+      {
+        "h": "Membrane, métal, bardeau et tuile",
+        "p": "Chaque système de toiture a son programme : rinçage doux pour les membranes TPO et EPDM, retrait d'oxydation pour la tôle à joints debout, traitement au zinc pour la mousse sur bardeaux d'asphalte. L'imagerie post-nettoyage sert de rapport d'état — les clients découvrent régulièrement des cuvettes, des joints ouverts et des solins défaillants dans les images avant qu'ils ne deviennent des fuites."
+      },
+      {
+        "h": "Coût et cadence",
+        "p": "La plupart des toitures commerciales se nettoient en une journée. Le prix suit la surface et la sévérité de la croissance, et bat systématiquement toute soumission incluant des lignes d'échafaudage ou de protection antichute. La cadence idéale au Canada : tous les 2 à 3 ans, annuellement sous couvert d'arbres. Le même lavage doux s'applique au nettoyage extérieur de maison haut de gamme — toitures raides et revêtements fragiles que les laveuses à pression endommagent."
+      }
+    ]
+  },
+  {
+    "slug": "nettoyage-gouttieres",
+    "slugEn": "gutter-cleaning",
+    "name": "Nettoyage de gouttières",
+    "tagline": "Des gouttières propres sans grimper une seule échelle",
+    "description": "Des souffleurs et caméras montés sur drone nettoient les gouttières et descentes pluviales tout en fournissant une inspection vidéo en temps réel — sans échelles, sans risque.",
+    "icon": "gutter-cleaning",
+    "image": "/images/5667308.webp",
+    "benefits": [
+      "Inspection vidéo incluse",
+      "Nettoyage des débris et rinçage du système",
+      "Aucune échelle requise",
+      "Plans de maintenance préventive disponibles"
+    ],
+    "stats": {
+      "savings": "35 %",
+      "speed": "2x plus rapide",
+      "safety": "Opération au sol"
+    },
+    "priceRange": "150 $-400 $",
+    "details": [
+      {
+        "h": "Le nettoyage de gouttières en hauteur, sans échelle",
+        "p": "Les gouttières et drains internes bloqués causent plus de dégâts d'eau commerciaux que les défaillances de toiture — et les nettoyer traditionnellement signifie échelles, nacelles ou travail sur cordes. Nos drones dégagent et aspirent les gouttières, boîtes de trop-plein et descentes à toute hauteur, puis survolent la ligne avec des caméras HD pour prouver que le chemin d'eau est ouvert. Le nettoyage de gouttières commercial devient un service planifié plutôt qu'un appel d'urgence."
+      },
+      {
+        "h": "L'inspection est incluse, pas en sus",
+        "p": "Chaque nettoyage produit des images rapprochées des fascias, larmiers et entrées de descentes. Les équipes d'entretien y détectent tôt la rouille, les supports détachés et les dommages de barrage de glace. Pour les portefeuilles, nous livrons les images par immeuble — la planification du capital repose sur des preuves."
+      },
+      {
+        "h": "Tarification",
+        "p": "Les mandats se facturent au mètre linéaire et à la sévérité du blocage. Les rondes de portefeuille — condos, campus, places commerciales — sont le point idéal : une mobilisation, tous les immeubles dégagés, un rapport. Les fenêtres de printemps et de fin d'automne gardent les drains ouverts avant la fonte et les feuilles, et les contrats permanents garantissent une place avant le gel."
+      }
+    ]
+  }
+]

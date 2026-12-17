@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Québec",
+      "description": "Le Vieux-Québec, classé par l'UNESCO, exige un nettoyage doux et précis d'une pierre centenaire, tandis que le secteur Sainte-Foy ajoute des tours de verre modernes. Les drones gèrent les deux, et les durs hivers du Saint-Laurent rendent le nettoyage printanier quasi universel.",
+      "url": "https://dronecleaning.ca/fr/villes/quebec-city",
+      "serviceType": "Nettoyage par drone — Québec",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Villes",
+          "item": "https://dronecleaning.ca/fr/villes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Québec",
+          "item": "https://dronecleaning.ca/fr/villes/quebec-city"
+        }
+      ]
+    }
+  ]
+]

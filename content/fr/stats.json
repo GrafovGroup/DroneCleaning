@@ -1,0 +1,30 @@
+[
+  {
+    "num": "2 500+",
+    "label": "Immeubles nettoyés",
+    "Icon": {
+      "reference": "d.HiBuildingOffice2"
+    }
+  },
+  {
+    "num": "58 %",
+    "label": "Économies moyennes",
+    "Icon": {
+      "reference": "d.HiCurrencyDollar"
+    }
+  },
+  {
+    "num": "100 %",
+    "label": "Bilan de sécurité",
+    "Icon": {
+      "reference": "d.HiShieldCheck"
+    }
+  },
+  {
+    "num": "80 %",
+    "label": "Moins d'eau utilisée",
+    "Icon": {
+      "reference": "d.HiSparkles"
+    }
+  }
+]

@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Immeubles commerciaux",
+      "description": "Tours de bureaux, complexes commerciaux et développements à usage mixte exigent des extérieurs impeccables. Notre flotte de drones gère des immeubles de toute hauteur sans perturber les locataires.",
+      "url": "https://dronecleaning.ca/fr/industries/immeubles-commerciaux",
+      "serviceType": "Nettoyage par drone — Immeubles commerciaux",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Industries",
+          "item": "https://dronecleaning.ca/fr/industries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Immeubles commerciaux",
+          "item": "https://dronecleaning.ca/fr/industries/immeubles-commerciaux"
+        }
+      ]
+    }
+  ]
+]

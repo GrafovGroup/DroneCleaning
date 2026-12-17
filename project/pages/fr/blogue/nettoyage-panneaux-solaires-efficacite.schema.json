@@ -1,0 +1,19 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Les panneaux solaires sales vous coûtent 25 % — Voici la solution",
+    "description": "Le climat canadien est dur pour les panneaux solaires. Neige, pollen, poussière et fientes d'oiseaux réduisent l'efficacité. Le nettoyage par drone restaure la production maximale en quelques heures.",
+    "datePublished": "2025-12-28",
+    "author": {
+      "@type": "Organization",
+      "name": "Équipe éditoriale DroneCleaning.ca"
+    },
+    "publisher": {
+      "@id": "https://dronecleaning.ca/#organization"
+    },
+    "mainEntityOfPage": "https://dronecleaning.ca/fr/blogue/nettoyage-panneaux-solaires-efficacite",
+    "image": "https://dronecleaning.ca/images/15751131.webp",
+    "inLanguage": "fr-CA"
+  }
+]

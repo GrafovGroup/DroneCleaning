@@ -1,0 +1,100 @@
+[
+  {
+    "site": "Snow.ca",
+    "url": "https://snow-ca.vercel.app",
+    "tagline": "Snow Removal",
+    "displayed": true,
+    "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js"
+  },
+  {
+    "site": "SnowGTA.ca",
+    "url": "https://snowgta-ca.vercel.app",
+    "tagline": "GTA Snow Removal",
+    "displayed": true,
+    "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js"
+  },
+  {
+    "site": "SnowRemovalServices.ca",
+    "url": "https://snowremovalservices-ca.vercel.app",
+    "tagline": "National Directory",
+    "displayed": true,
+    "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js"
+  },
+  {
+    "site": "University.ca",
+    "url": "https://university-ca.vercel.app",
+    "tagline": "Higher Education",
+    "displayed": true,
+    "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js"
+  },
+  {
+    "site": "Subsidy.ca",
+    "url": "https://subsidy-ca.vercel.app",
+    "tagline": "Grants & Funding",
+    "displayed": true,
+    "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js"
+  },
+  {
+    "site": "Tampons.ca",
+    "url": "https://tampons-ca.vercel.app",
+    "tagline": "Period Care",
+    "displayed": true,
+    "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js"
+  },
+  {
+    "site": "Pigroast.ca",
+    "url": "https://pigroast-ca.vercel.app",
+    "tagline": "Event Catering",
+    "displayed": true,
+    "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js"
+  },
+  {
+    "site": "Stoneworld.ca",
+    "url": "https://stoneworld-ca.vercel.app",
+    "tagline": "Stone & Masonry",
+    "displayed": true,
+    "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js"
+  },
+  {
+    "site": "Crowdcontrol.ca",
+    "url": "https://crowdcontrol-ca.vercel.app",
+    "tagline": "Event Security",
+    "displayed": true,
+    "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js"
+  },
+  {
+    "site": "Nooks.ca",
+    "url": "https://nooks-ca.vercel.app",
+    "tagline": "Home Décor",
+    "displayed": true,
+    "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js"
+  },
+  {
+    "site": "Bigbags.ca",
+    "url": "https://bigbags-ca.vercel.app",
+    "tagline": "Industrial Packaging",
+    "displayed": true,
+    "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js"
+  },
+  {
+    "site": "DroneCleaning.ca",
+    "url": "https://dronecleaning-ca.vercel.app",
+    "tagline": "Drone Services",
+    "displayed": false,
+    "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js"
+  },
+  {
+    "site": "BestDecks.ca",
+    "url": "https://bestdecks.ca",
+    "tagline": "Deck Building",
+    "displayed": true,
+    "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js"
+  },
+  {
+    "site": "GraffitiRemoval.ca",
+    "url": "https://graffitiremoval.ca",
+    "tagline": "Graffiti Removal",
+    "displayed": true,
+    "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js"
+  }
+]

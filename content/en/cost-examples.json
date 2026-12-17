@@ -1,0 +1,30 @@
+[
+  {
+    "method": "Scaffolding",
+    "cost": "$45,000",
+    "time": "3 weeks",
+    "color": "bg-red-ca/60",
+    "width": "100%"
+  },
+  {
+    "method": "Rope Access",
+    "cost": "$28,000",
+    "time": "2 weeks",
+    "color": "bg-signal/60",
+    "width": "62%"
+  },
+  {
+    "method": "Swing Stage",
+    "cost": "$35,000",
+    "time": "2.5 weeks",
+    "color": "bg-gold/60",
+    "width": "78%"
+  },
+  {
+    "method": "Drone Cleaning",
+    "cost": "$12,000",
+    "time": "3 days",
+    "color": "bg-sky-electric",
+    "width": "27%"
+  }
+]

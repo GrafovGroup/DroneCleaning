@@ -1,0 +1,309 @@
+[
+  {
+    "url": "https://app.wtf.ca/hm.js?p=dronecleaning",
+    "method": "GET",
+    "type": "script",
+    "policy": "blocked",
+    "sources": [
+      "/cost-comparison",
+      "/fr/comparaison-couts"
+    ],
+    "requests": 4,
+    "gets": 0,
+    "statuses": []
+  },
+  {
+    "url": "https://dronecleaning.ca/_next/static/chunks/1627bf2f54f2038d.js",
+    "method": "GET",
+    "type": "script",
+    "policy": "allowed",
+    "sources": [
+      "/cost-comparison",
+      "/fr/comparaison-couts"
+    ],
+    "requests": 4,
+    "gets": 1,
+    "statuses": [
+      200
+    ],
+    "sha256": "c6b4ef1bc5293e866d6884599ed14f40b2271f59f754693da6822ab4704deec8",
+    "bytes": 41496
+  },
+  {
+    "url": "https://dronecleaning.ca/_next/static/chunks/266bb80f12a9b9de.js",
+    "method": "GET",
+    "type": "script",
+    "policy": "allowed",
+    "sources": [
+      "/cost-comparison",
+      "/fr/comparaison-couts"
+    ],
+    "requests": 4,
+    "gets": 1,
+    "statuses": [
+      200
+    ],
+    "sha256": "b30a384bbcec1d7c3589d408c80cb6cea0b7980f1b7a556ec1f7fb2097997801",
+    "bytes": 16869
+  },
+  {
+    "url": "https://dronecleaning.ca/_next/static/chunks/2f236954d6a65e12.js",
+    "method": "GET",
+    "type": "script",
+    "policy": "allowed",
+    "sources": [
+      "/cost-comparison",
+      "/fr/comparaison-couts"
+    ],
+    "requests": 4,
+    "gets": 1,
+    "statuses": [
+      200
+    ],
+    "sha256": "de98aefbea0cffbf2c3d5d266dfeabef219e5d805208e63bccf1fb65a875b012",
+    "bytes": 30849
+  },
+  {
+    "url": "https://dronecleaning.ca/_next/static/chunks/46f3bff73c1bd474.css",
+    "method": "GET",
+    "type": "stylesheet",
+    "policy": "allowed",
+    "sources": [
+      "/cost-comparison",
+      "/fr/comparaison-couts"
+    ],
+    "requests": 4,
+    "gets": 1,
+    "statuses": [
+      200
+    ],
+    "sha256": "5c95774367d9cdafc68c0d8d27b97df467ae9b98e8448da58d095aea8b579b20",
+    "bytes": 55411
+  },
+  {
+    "url": "https://dronecleaning.ca/_next/static/chunks/6112672c55c27df5.js",
+    "method": "GET",
+    "type": "script",
+    "policy": "allowed",
+    "sources": [
+      "/fr/comparaison-couts"
+    ],
+    "requests": 2,
+    "gets": 1,
+    "statuses": [
+      200
+    ],
+    "sha256": "c779261313c838ea735309e1dc25468e9016f180305cce8ebe12f91b7cb5d4c4",
+    "bytes": 7469
+  },
+  {
+    "url": "https://dronecleaning.ca/_next/static/chunks/82f017d4e1169719.js",
+    "method": "GET",
+    "type": "script",
+    "policy": "allowed",
+    "sources": [
+      "/cost-comparison",
+      "/fr/comparaison-couts"
+    ],
+    "requests": 4,
+    "gets": 1,
+    "statuses": [
+      200
+    ],
+    "sha256": "bc35fe1dc486a9c6ec41eb4c65304559d06d253d4cfeb1c810253b063e29aa47",
+    "bytes": 76870
+  },
+  {
+    "url": "https://dronecleaning.ca/_next/static/chunks/d909011e76a9f8a0.js",
+    "method": "GET",
+    "type": "script",
+    "policy": "allowed",
+    "sources": [
+      "/cost-comparison",
+      "/fr/comparaison-couts"
+    ],
+    "requests": 4,
+    "gets": 1,
+    "statuses": [
+      200
+    ],
+    "sha256": "8038f9a02184dff72ba981e2f435e249b1341c5ee85eb46696c100076ed0a945",
+    "bytes": 24362
+  },
+  {
+    "url": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js",
+    "method": "GET",
+    "type": "script",
+    "policy": "allowed",
+    "sources": [
+      "/cost-comparison",
+      "/fr/comparaison-couts"
+    ],
+    "requests": 4,
+    "gets": 1,
+    "statuses": [
+      200
+    ],
+    "sha256": "797e32c4319e904be7fee20b90e401406cebea1e13935fe1bb027d997fbb84f2",
+    "bytes": 39464
+  },
+  {
+    "url": "https://dronecleaning.ca/_next/static/chunks/db7f196b87a3a637.js",
+    "method": "GET",
+    "type": "script",
+    "policy": "allowed",
+    "sources": [
+      "/cost-comparison"
+    ],
+    "requests": 2,
+    "gets": 1,
+    "statuses": [
+      200
+    ],
+    "sha256": "8d07a86ceee3700c634cefe3d6a9665bcd3a0dd38b2e076639c7494a24ff2347",
+    "bytes": 7342
+  },
+  {
+    "url": "https://dronecleaning.ca/_next/static/chunks/e6dd030cd2ef21f5.js",
+    "method": "GET",
+    "type": "script",
+    "policy": "allowed",
+    "sources": [
+      "/cost-comparison",
+      "/fr/comparaison-couts"
+    ],
+    "requests": 4,
+    "gets": 1,
+    "statuses": [
+      200
+    ],
+    "sha256": "7de6e1814a55ce0013c871c02053c787e203d50cff9f3a4f8f85f66de8903e37",
+    "bytes": 116942
+  },
+  {
+    "url": "https://dronecleaning.ca/_next/static/chunks/f2f58a7e93290fbb.js",
+    "method": "GET",
+    "type": "script",
+    "policy": "allowed",
+    "sources": [
+      "/cost-comparison",
+      "/fr/comparaison-couts"
+    ],
+    "requests": 4,
+    "gets": 1,
+    "statuses": [
+      200
+    ],
+    "sha256": "3ac39d9680be8f072f8dc0e5e316d4e1c455efe5cdd7e9215b74c570915a7b62",
+    "bytes": 224636
+  },
+  {
+    "url": "https://dronecleaning.ca/_next/static/chunks/turbopack-cb72284e65fc3881.js",
+    "method": "GET",
+    "type": "script",
+    "policy": "allowed",
+    "sources": [
+      "/cost-comparison",
+      "/fr/comparaison-couts"
+    ],
+    "requests": 4,
+    "gets": 1,
+    "statuses": [
+      200
+    ],
+    "sha256": "2e0ea774bd350fad640b6ef245936850a227b75198dbf4345c69ea42130b474c",
+    "bytes": 10232
+  },
+  {
+    "url": "https://dronecleaning.ca/cost-comparison",
+    "method": "GET",
+    "type": "document",
+    "policy": "allowed",
+    "sources": [
+      "/cost-comparison"
+    ],
+    "requests": 2,
+    "gets": 2,
+    "statuses": [
+      200
+    ]
+  },
+  {
+    "url": "https://dronecleaning.ca/fr/comparaison-couts",
+    "method": "GET",
+    "type": "document",
+    "policy": "allowed",
+    "sources": [
+      "/fr/comparaison-couts"
+    ],
+    "requests": 2,
+    "gets": 2,
+    "statuses": [
+      200
+    ]
+  },
+  {
+    "url": "https://dronecleaning.ca/icon.svg?icon.b6272a47.svg",
+    "method": "GET",
+    "type": "other",
+    "policy": "allowed",
+    "sources": [
+      "/cost-comparison",
+      "/fr/comparaison-couts"
+    ],
+    "requests": 4,
+    "gets": 1,
+    "statuses": [
+      200
+    ],
+    "sha256": "0f3bdaf955da0c2dac15ac27eb529132d0a020a7bd55764f2a94b34ad880c0c7",
+    "bytes": 694
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+    "method": "GET",
+    "type": "stylesheet",
+    "policy": "allowed",
+    "sources": [
+      "/cost-comparison",
+      "/fr/comparaison-couts"
+    ],
+    "requests": 4,
+    "gets": 1,
+    "statuses": [
+      200
+    ],
+    "sha256": "64723a3c2ac0a5bcdfb94a84bb26b8ce49a172273380dfc00025b80c0868f81a",
+    "bytes": 27633
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2",
+    "method": "GET",
+    "type": "font",
+    "policy": "allowed",
+    "sources": [
+      "/cost-comparison",
+      "/fr/comparaison-couts"
+    ],
+    "requests": 4,
+    "gets": 1,
+    "statuses": [
+      200
+    ],
+    "sha256": "b7d69bafd0704aab5f420a560e89d7d1d9794670d298c0f9c643313cc15fbe38",
+    "bytes": 48260
+  },
+  {
+    "url": "https://uhnwi.ai/xp.js",
+    "method": "GET",
+    "type": "script",
+    "policy": "blocked",
+    "sources": [
+      "/cost-comparison",
+      "/fr/comparaison-couts"
+    ],
+    "requests": 4,
+    "gets": 0,
+    "statuses": []
+  }
+]

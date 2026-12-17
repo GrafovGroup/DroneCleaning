@@ -1,0 +1,542 @@
+{
+  "source": "https://dronecleaning.ca/fr/soumission",
+  "links": [],
+  "forms": [
+    {
+      "kind": "button",
+      "text": "",
+      "attrs": {
+        "aria-label": "Menu"
+      }
+    },
+    {
+      "kind": "form",
+      "text": "Type d'immeuble Bureau commercial Condo résidentiel Industriel/Entrepôt Ferme solaire Bâtiment patrimonial Commerce/Usage mixte Autre Service requis Nettoyage de vitres Panneaux solaires Façade d'immeuble Lavage à pression Nettoyage de toiture Gouttières Services multiples Hauteur de l'immeuble Sélectionnez la hauteur 1-3 étages 4-10 étages 11-20 étages 21-40 étages 40+ étages Au sol seulement Superficie approximative Sélectionnez la superficie Moins de 500 m² 500-1 500 m² 1 500-5 000 m² 5 000-10 000 m² 10 000+ m² Nom Courriel Téléphone Ville Sélectionnez une ville Toronto Vancouver Calgary Ottawa Montréal Autre Détails supplémentaires * Soumettre la demande → Gratuit. Sans obligation. Réponse dans les 24 heures.",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "text",
+        "tabindex": "-1",
+        "autocomplete": "off",
+        "aria-hidden": "true",
+        "name": "website"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Type d'immeuble",
+      "attrs": {}
+    },
+    {
+      "kind": "label",
+      "text": "Bureau commercial",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "radio",
+        "required": "",
+        "name": "buildingType",
+        "value": "Bureau commercial"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Condo résidentiel",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "radio",
+        "required": "",
+        "name": "buildingType",
+        "value": "Condo résidentiel"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Industriel/Entrepôt",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "radio",
+        "required": "",
+        "name": "buildingType",
+        "value": "Industriel/Entrepôt"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Ferme solaire",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "radio",
+        "required": "",
+        "name": "buildingType",
+        "value": "Ferme solaire"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Bâtiment patrimonial",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "radio",
+        "required": "",
+        "name": "buildingType",
+        "value": "Bâtiment patrimonial"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Commerce/Usage mixte",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "radio",
+        "required": "",
+        "name": "buildingType",
+        "value": "Commerce/Usage mixte"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Autre",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "radio",
+        "required": "",
+        "name": "buildingType",
+        "value": "Autre"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Service requis",
+      "attrs": {}
+    },
+    {
+      "kind": "label",
+      "text": "Nettoyage de vitres",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "checkbox",
+        "name": "service",
+        "value": "Nettoyage de vitres"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Panneaux solaires",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "checkbox",
+        "name": "service",
+        "value": "Panneaux solaires"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Façade d'immeuble",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "checkbox",
+        "name": "service",
+        "value": "Façade d'immeuble"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Lavage à pression",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "checkbox",
+        "name": "service",
+        "value": "Lavage à pression"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Nettoyage de toiture",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "checkbox",
+        "name": "service",
+        "value": "Nettoyage de toiture"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Gouttières",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "checkbox",
+        "name": "service",
+        "value": "Gouttières"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Services multiples",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "checkbox",
+        "name": "service",
+        "value": "Services multiples"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Hauteur de l'immeuble",
+      "attrs": {}
+    },
+    {
+      "kind": "select",
+      "text": "Sélectionnez la hauteur 1-3 étages 4-10 étages 11-20 étages 21-40 étages 40+ étages Au sol seulement",
+      "attrs": {
+        "name": "height",
+        "required": ""
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Sélectionnez la hauteur",
+      "attrs": {
+        "value": ""
+      }
+    },
+    {
+      "kind": "option",
+      "text": "1-3 étages",
+      "attrs": {
+        "value": "1-3 étages"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "4-10 étages",
+      "attrs": {
+        "value": "4-10 étages"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "11-20 étages",
+      "attrs": {
+        "value": "11-20 étages"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "21-40 étages",
+      "attrs": {
+        "value": "21-40 étages"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "40+ étages",
+      "attrs": {
+        "value": "40+ étages"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Au sol seulement",
+      "attrs": {
+        "value": "Au sol seulement"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Superficie approximative",
+      "attrs": {}
+    },
+    {
+      "kind": "select",
+      "text": "Sélectionnez la superficie Moins de 500 m² 500-1 500 m² 1 500-5 000 m² 5 000-10 000 m² 10 000+ m²",
+      "attrs": {
+        "name": "area",
+        "required": ""
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Sélectionnez la superficie",
+      "attrs": {
+        "value": ""
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Moins de 500 m²",
+      "attrs": {
+        "value": "Moins de 500 m²"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "500-1 500 m²",
+      "attrs": {
+        "value": "500-1 500 m²"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "1 500-5 000 m²",
+      "attrs": {
+        "value": "1 500-5 000 m²"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "5 000-10 000 m²",
+      "attrs": {
+        "value": "5 000-10 000 m²"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "10 000+ m²",
+      "attrs": {
+        "value": "10 000+ m²"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Nom",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "text",
+        "required": "",
+        "placeholder": "Votre nom",
+        "name": "name"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Courriel",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "email",
+        "required": "",
+        "placeholder": "votre@courriel.com",
+        "name": "email"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Téléphone",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "attrs": {
+        "type": "tel",
+        "inputmode": "tel",
+        "autocomplete": "tel",
+        "placeholder": "(xxx) xxx-xxxx",
+        "name": "phone"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Ville",
+      "attrs": {}
+    },
+    {
+      "kind": "select",
+      "text": "Sélectionnez une ville Toronto Vancouver Calgary Ottawa Montréal Autre",
+      "attrs": {
+        "name": "city",
+        "required": ""
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Sélectionnez une ville",
+      "attrs": {
+        "value": ""
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Toronto",
+      "attrs": {}
+    },
+    {
+      "kind": "option",
+      "text": "Vancouver",
+      "attrs": {}
+    },
+    {
+      "kind": "option",
+      "text": "Calgary",
+      "attrs": {}
+    },
+    {
+      "kind": "option",
+      "text": "Ottawa",
+      "attrs": {}
+    },
+    {
+      "kind": "option",
+      "text": "Montréal",
+      "attrs": {}
+    },
+    {
+      "kind": "option",
+      "text": "Autre",
+      "attrs": {}
+    },
+    {
+      "kind": "label",
+      "text": "Détails supplémentaires *",
+      "attrs": {}
+    },
+    {
+      "kind": "textarea",
+      "text": "",
+      "attrs": {
+        "name": "notes",
+        "required": "",
+        "minlength": "10",
+        "rows": "4",
+        "placeholder": "Parlez-nous de vos besoins de nettoyage..."
+      }
+    },
+    {
+      "kind": "button",
+      "text": "Soumettre la demande →",
+      "attrs": {
+        "type": "submit"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "",
+      "attrs": {
+        "aria-label": "Scroll left"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "",
+      "attrs": {
+        "aria-label": "Scroll right"
+      }
+    }
+  ],
+  "copy": [
+    "Soumission gratuite en moins de 2 minutes",
+    "Obtenir une soumission gratuite",
+    "Parlez-nous de votre immeuble et nous vous fournirons une soumission personnalisée pour le nettoyage par drone.",
+    "Type d'immeuble",
+    "Bureau commercial",
+    "Condo résidentiel",
+    "Industriel/Entrepôt",
+    "Ferme solaire",
+    "Bâtiment patrimonial",
+    "Commerce/Usage mixte",
+    "Autre",
+    "Service requis",
+    "Nettoyage de vitres",
+    "Panneaux solaires",
+    "Façade d'immeuble",
+    "Lavage à pression",
+    "Nettoyage de toiture",
+    "Gouttières",
+    "Services multiples",
+    "Hauteur de l'immeuble",
+    "Sélectionnez la hauteur",
+    "1-3 étages",
+    "4-10 étages",
+    "11-20 étages",
+    "21-40 étages",
+    "40+ étages",
+    "Au sol seulement",
+    "Superficie approximative",
+    "Sélectionnez la superficie",
+    "Moins de 500 m²",
+    "500-1 500 m²",
+    "1 500-5 000 m²",
+    "5 000-10 000 m²",
+    "10 000+ m²",
+    "Nom",
+    "Courriel",
+    "Téléphone",
+    "Ville",
+    "Sélectionnez une ville",
+    "Toronto",
+    "Vancouver",
+    "Calgary",
+    "Ottawa",
+    "Montréal",
+    "Autre",
+    "Détails supplémentaires *",
+    "Soumettre la demande →",
+    "Gratuit. Sans obligation. Réponse dans les 24 heures."
+  ]
+}

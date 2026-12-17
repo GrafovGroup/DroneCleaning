@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Winnipeg",
+      "description": "Centre économique du Manitoba, Winnipeg marie un Exchange District historique à des tours modernes au centre-ville. Les écarts de température extrêmes des Prairies encrassent les façades de saleté et de sel, et les drones les nettoient plus vite qu'une plateforme suspendue.",
+      "url": "https://dronecleaning.ca/fr/villes/winnipeg",
+      "serviceType": "Nettoyage par drone — Winnipeg",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Villes",
+          "item": "https://dronecleaning.ca/fr/villes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Winnipeg",
+          "item": "https://dronecleaning.ca/fr/villes/winnipeg"
+        }
+      ]
+    }
+  ]
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "label": "Flight Time",
+    "value": "35-45 min",
+    "Icon": {
+      "reference": "a.HiClock"
+    }
+  },
+  {
+    "label": "Payload Capacity",
+    "value": "Up to 25 kg",
+    "Icon": {
+      "reference": "a.HiCube"
+    }
+  },
+  {
+    "label": "Max Altitude",
+    "value": "120m AGL",
+    "Icon": {
+      "reference": "a.HiArrowsPointingOut"
+    }
+  },
+  {
+    "label": "Spray Range",
+    "value": "0-3,000 PSI",
+    "Icon": {
+      "reference": "a.HiBeaker"
+    }
+  },
+  {
+    "label": "Water Tank",
+    "value": "15L onboard",
+    "Icon": {
+      "reference": "a.HiCloud"
+    }
+  },
+  {
+    "label": "Wind Tolerance",
+    "value": "Up to 40 km/h",
+    "Icon": {
+      "reference": "a.HiSun"
+    }
+  },
+  {
+    "label": "Operating Temp",
+    "value": "-10°C to 45°C",
+    "Icon": {
+      "reference": "a.HiSun"
+    }
+  },
+  {
+    "label": "Obstacle Detection",
+    "value": "360° LiDAR",
+    "Icon": {
+      "reference": "a.HiWifi"
+    }
+  }
+]

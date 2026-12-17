@@ -1,0 +1,1688 @@
+{
+  "url": "https://dronecleaning.ca/blog/case-study-toronto-condo",
+  "lang": "en",
+  "path": "/blog/case-study-toronto-condo",
+  "template": "article",
+  "original": "archive/original/dronecleaning.ca/blog/case-study-toronto-condo/index.html",
+  "originalSHA256": "9e9d5eaeca4c16715f1ef9b2037a1dbe5168c9e6a1423d60630d54cf8ba6502a",
+  "seo": {
+    "title": "Case Study: 45-Storey Toronto Condo Saves $120K with Drone Cleaning",
+    "htmlLang": "en-CA",
+    "canonical": [
+      "https://dronecleaning.ca/blog/case-study-toronto-condo"
+    ],
+    "hreflang": {
+      "en-CA": "https://dronecleaning.ca/blog/case-study-toronto-condo",
+      "fr-CA": "https://dronecleaning.ca/fr/blogue/etude-de-cas-condo-toronto",
+      "x-default": "https://dronecleaning.ca/blog/case-study-toronto-condo"
+    },
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "A Harbourfront condo board switched from traditional rope access to drone cleaning and cut costs by 58% while completing the job 4x faster."
+      },
+      {
+        "name": "robots",
+        "content": "index, follow"
+      },
+      {
+        "name": "googlebot",
+        "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      },
+      {
+        "property": "og:title",
+        "content": "Case Study: 45-Storey Toronto Condo Saves $120K with Drone Cleaning"
+      },
+      {
+        "property": "og:description",
+        "content": "A Harbourfront condo board switched from traditional rope access to drone cleaning and cut costs by 58% while completing the job 4x faster."
+      },
+      {
+        "property": "og:url",
+        "content": "https://dronecleaning.ca/blog/case-study-toronto-condo"
+      },
+      {
+        "property": "og:site_name",
+        "content": "DroneCleaning.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://dronecleaning.ca/images/2665834.webp"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "Case Study: 45-Storey Toronto Condo Saves $120K with Drone Cleaning"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Case Study: 45-Storey Toronto Condo Saves $120K with Drone Cleaning"
+      },
+      {
+        "name": "twitter:description",
+        "content": "A Harbourfront condo board switched from traditional rope access to drone cleaning and cut costs by 58% while completing the job 4x faster."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://dronecleaning.ca/images/2665834.webp"
+      },
+      {
+        "name": "twitter:image:width",
+        "content": "1200"
+      },
+      {
+        "name": "twitter:image:height",
+        "content": "630"
+      },
+      {
+        "name": "twitter:image:alt",
+        "content": "Case Study: 45-Storey Toronto Condo Saves $120K with Drone Cleaning"
+      }
+    ],
+    "linkTags": [
+      {
+        "rel": "preload",
+        "href": "/images/2665834.webp",
+        "as": "image"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/chunks/46f3bff73c1bd474.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/266bb80f12a9b9de.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+        "as": "style"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": "anonymous"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://dronecleaning.ca/blog/case-study-toronto-condo"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://dronecleaning.ca/blog/case-study-toronto-condo"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://dronecleaning.ca/fr/blogue/etude-de-cas-condo-toronto"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://dronecleaning.ca/blog/case-study-toronto-condo"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?icon.b6272a47.svg",
+        "sizes": "any",
+        "type": "image/svg+xml"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/1627bf2f54f2038d.js",
+      "/_next/static/chunks/f2f58a7e93290fbb.js",
+      "/_next/static/chunks/e6dd030cd2ef21f5.js",
+      "/_next/static/chunks/turbopack-cb72284e65fc3881.js",
+      "/_next/static/chunks/2f236954d6a65e12.js",
+      "/_next/static/chunks/82f017d4e1169719.js",
+      "/_next/static/chunks/db7b9f26ad75390d.js",
+      "/_next/static/chunks/d909011e76a9f8a0.js",
+      "https://app.wtf.ca/hm.js?p=dronecleaning",
+      "https://uhnwi.ai/xp.js",
+      "/_next/static/chunks/a6dad97d9634a72d.js",
+      "/_next/static/chunks/266bb80f12a9b9de.js"
+    ],
+    "xRobotsTag": null,
+    "headings": [
+      {
+        "level": 1,
+        "text": "Case Study: 45-Storey Toronto Condo Saves $120K with Drone Cleaning",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "The building and the problem",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "The proposal",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Execution week",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Results, measured",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "What the board did next",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "The transferable lesson",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Key takeaways",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ready to experience drone cleaning?",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "More Articles",
+        "zone": "main"
+      },
+      {
+        "level": 4,
+        "text": "How Drone Cleaning Works: The Complete Guide",
+        "zone": "main"
+      },
+      {
+        "level": 4,
+        "text": "Drone vs Traditional Cleaning: Real Cost Comparison",
+        "zone": "main"
+      },
+      {
+        "level": 4,
+        "text": "Transport Canada Drone Regulations: 2026 Guide for Commercial Operators",
+        "zone": "main"
+      },
+      {
+        "level": 4,
+        "text": "Services",
+        "zone": "footer"
+      },
+      {
+        "level": 4,
+        "text": "Cities",
+        "zone": "footer"
+      },
+      {
+        "level": 4,
+        "text": "Company",
+        "zone": "footer"
+      },
+      {
+        "level": 4,
+        "text": "Industries",
+        "zone": "footer"
+      }
+    ],
+    "jsonLD": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Case Study: 45-Storey Toronto Condo Saves $120K with Drone Cleaning",
+        "description": "A Harbourfront condo board switched from traditional rope access to drone cleaning and cut costs by 58% while completing the job 4x faster.",
+        "datePublished": "2025-12-20",
+        "author": {
+          "@type": "Organization",
+          "name": "DroneCleaning.ca Editorial"
+        },
+        "publisher": {
+          "@id": "https://dronecleaning.ca/#organization"
+        },
+        "mainEntityOfPage": "https://dronecleaning.ca/blog/case-study-toronto-condo",
+        "image": "https://dronecleaning.ca/images/2665834.webp",
+        "inLanguage": "en-CA"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Case Study"
+        },
+        {
+          "kind": "span",
+          "text": "2025-12-20"
+        },
+        {
+          "kind": "span",
+          "text": "7 min"
+        },
+        {
+          "kind": "h1",
+          "text": "Case Study: 45-Storey Toronto Condo Saves $120K with Drone Cleaning"
+        },
+        {
+          "kind": "p",
+          "text": "A Harbourfront condo board switched from traditional rope access to drone cleaning and cut costs by 58% while completing the job 4x faster."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "A Harbourfront condo board switched from traditional rope access to drone cleaning and cut costs by 58% while completing the job 4x faster."
+        },
+        {
+          "kind": "h2",
+          "text": "The building and the problem"
+        },
+        {
+          "kind": "p",
+          "text": "A 45-storey residential tower in Toronto's CityPlace: 2,100 exterior panes, full-height balcony glass on three elevations, and a board that had deferred exterior cleaning for two years because the last swing-stage quote came in at $58,000 with a four-week schedule and a long list of balcony-access conditions. Salt film from two winters had built to the point where units facing the Gardiner reported visibly grey daylight. The property manager approached us for a comparison quote."
+        },
+        {
+          "kind": "h2",
+          "text": "The proposal"
+        },
+        {
+          "kind": "p",
+          "text": "Full-envelope purified-water clean — all glass, spandrels, and balcony exteriors — by drone: $21,500, six working days, no roof rigging, no balcony access required, no sidewalk hoarding. The board's engineering consultant reviewed our RPAS certificates, insurance, NAV CANADA authorization for the Billy Bishop control zone, and the flight plan; approval took one meeting instead of the previous project's three."
+        },
+        {
+          "kind": "h2",
+          "text": "Execution week"
+        },
+        {
+          "kind": "p",
+          "text": "Mapping flight on day one built the envelope model and flagged forty-one balconies with furniture or planters overhanging the glass line — each got a door-notice for the following day rather than a blanket building-wide restriction. Cleaning ran days two through six, top-down, two battery cycles per elevation section, with the operator repositioning the ground station three times around the podium. Wind grounded exactly four hours across the week — hours, not the days a stage crew loses. Residents' most common report to the front desk was that they had not realized the work was happening."
+        },
+        {
+          "kind": "h2",
+          "text": "Results, measured"
+        },
+        {
+          "kind": "p",
+          "text": "Post-clean inspection footage confirmed 100 percent pane coverage with eleven re-cleaned spots flagged automatically by the vision system. The footage also documented three failed insulated glass units and a corroded spandrel clip — repairs the board scheduled proactively at quotes far below emergency pricing. Total cost came in at 37 percent of the swing-stage quote, and the schedule at roughly a quarter of the time."
+        },
+        {
+          "kind": "h2",
+          "text": "What the board did next"
+        },
+        {
+          "kind": "p",
+          "text": "With the price of cleaning cut by nearly two-thirds, the board moved from reactive to programmatic: twice-yearly cleans on a standing contract, spring and fall, with the envelope model on file making each subsequent visit faster. The reserve-fund line item for exterior cleaning dropped even as frequency doubled. The building's realtor association noted it too — listings now photograph the glass, not the grime."
+        },
+        {
+          "kind": "h2",
+          "text": "The transferable lesson"
+        },
+        {
+          "kind": "p",
+          "text": "Nothing in this project was unique to one tower. Every Canadian high-rise board deferring exterior cleaning over cost is running the same math with the old numbers. The technology swap changes the inputs: same clean, same insurance-grade documentation, a third of the price, a quarter of the schedule. That is the whole case study."
+        },
+        {
+          "kind": "h2",
+          "text": "Key takeaways"
+        },
+        {
+          "kind": "p",
+          "text": "One tower, one comparison: $21,500 and six days by drone against $58,000 and four weeks by swing stage, with balcony access eliminated as an issue and three latent envelope defects discovered in the inspection footage. The board's real win was structural — cutting the per-clean price let them double frequency while shrinking the reserve line, and the persistent envelope model makes every future clean cheaper still. Nothing about the outcome depended on the building being special. Any Canadian high-rise board holding a five-figure swing-stage quote can run the same comparison, and most will find the same arithmetic: a third of the price, a quarter of the schedule, and documentation the old method never produced."
+        },
+        {
+          "kind": "h3",
+          "text": "Ready to experience drone cleaning?"
+        },
+        {
+          "kind": "a",
+          "text": "Get a Free Quote →"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "More Articles"
+        },
+        {
+          "kind": "span",
+          "text": "Technology"
+        },
+        {
+          "kind": "h4",
+          "text": "How Drone Cleaning Works: The Complete Guide"
+        },
+        {
+          "kind": "p",
+          "text": "From AI flight planning to precision spray systems — everything you need to know about how drones are revolutionizing exterior cleaning."
+        },
+        {
+          "kind": "span",
+          "text": "Cost Savings"
+        },
+        {
+          "kind": "h4",
+          "text": "Drone vs Traditional Cleaning: Real Cost Comparison"
+        },
+        {
+          "kind": "p",
+          "text": "We break down the numbers — scaffolding rental, rope access teams, and swing stages versus a single drone operator. The savings are staggering."
+        },
+        {
+          "kind": "span",
+          "text": "Regulations"
+        },
+        {
+          "kind": "h4",
+          "text": "Transport Canada Drone Regulations: 2026 Guide for Commercial Operators"
+        },
+        {
+          "kind": "p",
+          "text": "Advanced RPAS certification, insurance requirements, and SFOC applications — your complete compliance checklist."
+        }
+      ]
+    }
+  ],
+  "sharedCopy": [
+    {
+      "zone": "skip",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content"
+        }
+      ]
+    },
+    {
+      "zone": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "DroneCleaning.ca"
+        },
+        {
+          "kind": "a",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Technology"
+        },
+        {
+          "kind": "a",
+          "text": "Cost Savings"
+        },
+        {
+          "kind": "a",
+          "text": "Industries"
+        },
+        {
+          "kind": "a",
+          "text": "Cities"
+        },
+        {
+          "kind": "a",
+          "text": "Blog"
+        },
+        {
+          "kind": "a",
+          "text": "For Operators"
+        },
+        {
+          "kind": "a",
+          "text": "EN"
+        },
+        {
+          "kind": "span",
+          "text": "|"
+        },
+        {
+          "kind": "a",
+          "text": "FR"
+        },
+        {
+          "kind": "a",
+          "text": "Get a Quote"
+        }
+      ]
+    },
+    {
+      "zone": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Drone"
+        },
+        {
+          "kind": "span",
+          "text": "Cleaning"
+        },
+        {
+          "kind": "span",
+          "text": ".ca"
+        },
+        {
+          "kind": "p",
+          "text": "Canada's first drone-powered exterior cleaning network. Safer. Faster. Greener."
+        },
+        {
+          "kind": "span",
+          "text": "Proudly Canadian"
+        },
+        {
+          "kind": "h4",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Window Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Solar Panel Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Building Facade Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Pressure Washing"
+        },
+        {
+          "kind": "a",
+          "text": "Roof Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Gutter Cleaning"
+        },
+        {
+          "kind": "h4",
+          "text": "Cities"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver"
+        },
+        {
+          "kind": "a",
+          "text": "Calgary"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Edmonton"
+        },
+        {
+          "kind": "a",
+          "text": "Winnipeg"
+        },
+        {
+          "kind": "a",
+          "text": "Hamilton"
+        },
+        {
+          "kind": "a",
+          "text": "Quebec City"
+        },
+        {
+          "kind": "a",
+          "text": "Halifax"
+        },
+        {
+          "kind": "a",
+          "text": "Saskatoon"
+        },
+        {
+          "kind": "a",
+          "text": "Mississauga"
+        },
+        {
+          "kind": "a",
+          "text": "Victoria"
+        },
+        {
+          "kind": "a",
+          "text": "Regina"
+        },
+        {
+          "kind": "a",
+          "text": "St. John's"
+        },
+        {
+          "kind": "a",
+          "text": "Moncton"
+        },
+        {
+          "kind": "a",
+          "text": "Charlottetown"
+        },
+        {
+          "kind": "h4",
+          "text": "Company"
+        },
+        {
+          "kind": "a",
+          "text": "Technology"
+        },
+        {
+          "kind": "a",
+          "text": "Cost Savings"
+        },
+        {
+          "kind": "a",
+          "text": "Safety & Compliance"
+        },
+        {
+          "kind": "a",
+          "text": "Find an Operator"
+        },
+        {
+          "kind": "a",
+          "text": "Join the Network"
+        },
+        {
+          "kind": "a",
+          "text": "Blog"
+        },
+        {
+          "kind": "h4",
+          "text": "Industries"
+        },
+        {
+          "kind": "a",
+          "text": "Commercial"
+        },
+        {
+          "kind": "a",
+          "text": "Residential"
+        },
+        {
+          "kind": "a",
+          "text": "Solar Farms"
+        },
+        {
+          "kind": "a",
+          "text": "Industrial"
+        },
+        {
+          "kind": "a",
+          "text": "Heritage"
+        },
+        {
+          "kind": "p",
+          "text": "© 2026 DroneCleaning.ca — All rights reserved."
+        },
+        {
+          "kind": "p",
+          "text": "The Future of Clean"
+        }
+      ]
+    },
+    {
+      "zone": "network",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Our Network"
+        },
+        {
+          "kind": "a",
+          "text": "Snow.ca Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowGTA.ca GTA Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowRemovalServices.ca National Directory"
+        },
+        {
+          "kind": "a",
+          "text": "University.ca Higher Education"
+        },
+        {
+          "kind": "a",
+          "text": "Subsidy.ca Grants & Funding"
+        },
+        {
+          "kind": "a",
+          "text": "Tampons.ca Period Care"
+        },
+        {
+          "kind": "a",
+          "text": "Pigroast.ca Event Catering"
+        },
+        {
+          "kind": "a",
+          "text": "Stoneworld.ca Stone & Masonry"
+        },
+        {
+          "kind": "a",
+          "text": "Crowdcontrol.ca Event Security"
+        },
+        {
+          "kind": "a",
+          "text": "Nooks.ca Home Décor"
+        },
+        {
+          "kind": "a",
+          "text": "Bigbags.ca Industrial Packaging"
+        },
+        {
+          "kind": "a",
+          "text": "BestDecks.ca Deck Building"
+        },
+        {
+          "kind": "a",
+          "text": "GraffitiRemoval.ca Graffiti Removal"
+        },
+        {
+          "kind": "a",
+          "text": "Snow.ca Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowGTA.ca GTA Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowRemovalServices.ca National Directory"
+        },
+        {
+          "kind": "a",
+          "text": "University.ca Higher Education"
+        },
+        {
+          "kind": "a",
+          "text": "Subsidy.ca Grants & Funding"
+        },
+        {
+          "kind": "a",
+          "text": "Tampons.ca Period Care"
+        },
+        {
+          "kind": "a",
+          "text": "Pigroast.ca Event Catering"
+        },
+        {
+          "kind": "a",
+          "text": "Stoneworld.ca Stone & Masonry"
+        },
+        {
+          "kind": "a",
+          "text": "Crowdcontrol.ca Event Security"
+        },
+        {
+          "kind": "a",
+          "text": "Nooks.ca Home Décor"
+        },
+        {
+          "kind": "a",
+          "text": "Bigbags.ca Industrial Packaging"
+        },
+        {
+          "kind": "a",
+          "text": "BestDecks.ca Deck Building"
+        },
+        {
+          "kind": "a",
+          "text": "GraffitiRemoval.ca Graffiti Removal"
+        },
+        {
+          "kind": "a",
+          "text": "Snow.ca Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowGTA.ca GTA Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowRemovalServices.ca National Directory"
+        },
+        {
+          "kind": "a",
+          "text": "University.ca Higher Education"
+        },
+        {
+          "kind": "a",
+          "text": "Subsidy.ca Grants & Funding"
+        },
+        {
+          "kind": "a",
+          "text": "Tampons.ca Period Care"
+        },
+        {
+          "kind": "a",
+          "text": "Pigroast.ca Event Catering"
+        },
+        {
+          "kind": "a",
+          "text": "Stoneworld.ca Stone & Masonry"
+        },
+        {
+          "kind": "a",
+          "text": "Crowdcontrol.ca Event Security"
+        },
+        {
+          "kind": "a",
+          "text": "Nooks.ca Home Décor"
+        },
+        {
+          "kind": "a",
+          "text": "Bigbags.ca Industrial Packaging"
+        },
+        {
+          "kind": "a",
+          "text": "BestDecks.ca Deck Building"
+        },
+        {
+          "kind": "a",
+          "text": "GraffitiRemoval.ca Graffiti Removal"
+        }
+      ]
+    }
+  ],
+  "anchors": [
+    {
+      "zone": "skip",
+      "text": "Skip to content",
+      "href": "#main",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "#main"
+    },
+    {
+      "zone": "header",
+      "text": "DroneCleaning.ca",
+      "href": "/",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/"
+    },
+    {
+      "zone": "header",
+      "text": "Services",
+      "href": "/services",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services"
+    },
+    {
+      "zone": "header",
+      "text": "Technology",
+      "href": "/technology",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/technology"
+    },
+    {
+      "zone": "header",
+      "text": "Cost Savings",
+      "href": "/cost-comparison",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cost-comparison"
+    },
+    {
+      "zone": "header",
+      "text": "Industries",
+      "href": "/industries",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries"
+    },
+    {
+      "zone": "header",
+      "text": "Cities",
+      "href": "/cities",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities"
+    },
+    {
+      "zone": "header",
+      "text": "Blog",
+      "href": "/blog",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog"
+    },
+    {
+      "zone": "header",
+      "text": "For Operators",
+      "href": "/for-operators",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/for-operators"
+    },
+    {
+      "zone": "header",
+      "text": "EN",
+      "href": "/blog/case-study-toronto-condo",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog/case-study-toronto-condo"
+    },
+    {
+      "zone": "header",
+      "text": "FR",
+      "href": "/fr",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/fr/blogue/etude-de-cas-condo-toronto"
+    },
+    {
+      "zone": "header",
+      "text": "Get a Quote",
+      "href": "/get-a-quote",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/get-a-quote"
+    },
+    {
+      "zone": "main",
+      "text": "Get a Free Quote →",
+      "href": "/get-a-quote",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/get-a-quote"
+    },
+    {
+      "zone": "main",
+      "text": "Technology How Drone Cleaning Works: The Complete Guide From AI flight planning to precision spray systems — everything you need to know about how drones are revolutionizing exterior cleaning.",
+      "href": "/blog/how-drone-cleaning-works",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog/how-drone-cleaning-works"
+    },
+    {
+      "zone": "main",
+      "text": "Cost Savings Drone vs Traditional Cleaning: Real Cost Comparison We break down the numbers — scaffolding rental, rope access teams, and swing stages versus a single drone operator. The savings are staggering.",
+      "href": "/blog/drone-vs-traditional-cleaning-costs",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog/drone-vs-traditional-cleaning-costs"
+    },
+    {
+      "zone": "main",
+      "text": "Regulations Transport Canada Drone Regulations: 2026 Guide for Commercial Operators Advanced RPAS certification, insurance requirements, and SFOC applications — your complete compliance checklist.",
+      "href": "/blog/transport-canada-drone-regulations-2026",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog/transport-canada-drone-regulations-2026"
+    },
+    {
+      "zone": "footer",
+      "text": "Window Cleaning",
+      "href": "/services/window-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/window-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Solar Panel Cleaning",
+      "href": "/services/solar-panel-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/solar-panel-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Building Facade Cleaning",
+      "href": "/services/building-facade",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/building-facade"
+    },
+    {
+      "zone": "footer",
+      "text": "Pressure Washing",
+      "href": "/services/pressure-washing",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/pressure-washing"
+    },
+    {
+      "zone": "footer",
+      "text": "Roof Cleaning",
+      "href": "/services/roof-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/roof-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Gutter Cleaning",
+      "href": "/services/gutter-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/gutter-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Toronto",
+      "href": "/cities/toronto",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/toronto"
+    },
+    {
+      "zone": "footer",
+      "text": "Vancouver",
+      "href": "/cities/vancouver",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/vancouver"
+    },
+    {
+      "zone": "footer",
+      "text": "Calgary",
+      "href": "/cities/calgary",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/calgary"
+    },
+    {
+      "zone": "footer",
+      "text": "Ottawa",
+      "href": "/cities/ottawa",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/ottawa"
+    },
+    {
+      "zone": "footer",
+      "text": "Montreal",
+      "href": "/cities/montreal",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/montreal"
+    },
+    {
+      "zone": "footer",
+      "text": "Edmonton",
+      "href": "/cities/edmonton",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/edmonton"
+    },
+    {
+      "zone": "footer",
+      "text": "Winnipeg",
+      "href": "/cities/winnipeg",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/winnipeg"
+    },
+    {
+      "zone": "footer",
+      "text": "Hamilton",
+      "href": "/cities/hamilton",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/hamilton"
+    },
+    {
+      "zone": "footer",
+      "text": "Quebec City",
+      "href": "/cities/quebec-city",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/quebec-city"
+    },
+    {
+      "zone": "footer",
+      "text": "Halifax",
+      "href": "/cities/halifax",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/halifax"
+    },
+    {
+      "zone": "footer",
+      "text": "Saskatoon",
+      "href": "/cities/saskatoon",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/saskatoon"
+    },
+    {
+      "zone": "footer",
+      "text": "Mississauga",
+      "href": "/cities/mississauga",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/mississauga"
+    },
+    {
+      "zone": "footer",
+      "text": "Victoria",
+      "href": "/cities/victoria",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/victoria"
+    },
+    {
+      "zone": "footer",
+      "text": "Regina",
+      "href": "/cities/regina",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/regina"
+    },
+    {
+      "zone": "footer",
+      "text": "St. John's",
+      "href": "/cities/st-johns",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/st-johns"
+    },
+    {
+      "zone": "footer",
+      "text": "Moncton",
+      "href": "/cities/moncton",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/moncton"
+    },
+    {
+      "zone": "footer",
+      "text": "Charlottetown",
+      "href": "/cities/charlottetown",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/charlottetown"
+    },
+    {
+      "zone": "footer",
+      "text": "Technology",
+      "href": "/technology",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/technology"
+    },
+    {
+      "zone": "footer",
+      "text": "Cost Savings",
+      "href": "/cost-comparison",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cost-comparison"
+    },
+    {
+      "zone": "footer",
+      "text": "Safety & Compliance",
+      "href": "/compliance",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/compliance"
+    },
+    {
+      "zone": "footer",
+      "text": "Find an Operator",
+      "href": "/operators",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/operators"
+    },
+    {
+      "zone": "footer",
+      "text": "Join the Network",
+      "href": "/for-operators",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/for-operators"
+    },
+    {
+      "zone": "footer",
+      "text": "Blog",
+      "href": "/blog",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog"
+    },
+    {
+      "zone": "footer",
+      "text": "Commercial",
+      "href": "/industries/commercial-buildings",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/commercial-buildings"
+    },
+    {
+      "zone": "footer",
+      "text": "Residential",
+      "href": "/industries/residential-high-rise",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/residential-high-rise"
+    },
+    {
+      "zone": "footer",
+      "text": "Solar Farms",
+      "href": "/industries/solar-farms",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/solar-farms"
+    },
+    {
+      "zone": "footer",
+      "text": "Industrial",
+      "href": "/industries/warehouses",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/warehouses"
+    },
+    {
+      "zone": "footer",
+      "text": "Heritage",
+      "href": "/industries/heritage-buildings",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/heritage-buildings"
+    },
+    {
+      "zone": "network",
+      "text": "Snow.ca Snow Removal",
+      "href": "https://snow-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snow-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowGTA.ca GTA Snow Removal",
+      "href": "https://snowgta-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowgta-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowRemovalServices.ca National Directory",
+      "href": "https://snowremovalservices-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowremovalservices-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "University.ca Higher Education",
+      "href": "https://university-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://university-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Subsidy.ca Grants & Funding",
+      "href": "https://subsidy-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://subsidy-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Tampons.ca Period Care",
+      "href": "https://tampons-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://tampons-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Pigroast.ca Event Catering",
+      "href": "https://pigroast-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://pigroast-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Stoneworld.ca Stone & Masonry",
+      "href": "https://stoneworld-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://stoneworld-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Crowdcontrol.ca Event Security",
+      "href": "https://crowdcontrol-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://crowdcontrol-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Nooks.ca Home Décor",
+      "href": "https://nooks-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://nooks-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Bigbags.ca Industrial Packaging",
+      "href": "https://bigbags-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bigbags-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "BestDecks.ca Deck Building",
+      "href": "https://bestdecks.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bestdecks.ca"
+    },
+    {
+      "zone": "network",
+      "text": "GraffitiRemoval.ca Graffiti Removal",
+      "href": "https://graffitiremoval.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://graffitiremoval.ca"
+    },
+    {
+      "zone": "network",
+      "text": "Snow.ca Snow Removal",
+      "href": "https://snow-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snow-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowGTA.ca GTA Snow Removal",
+      "href": "https://snowgta-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowgta-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowRemovalServices.ca National Directory",
+      "href": "https://snowremovalservices-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowremovalservices-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "University.ca Higher Education",
+      "href": "https://university-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://university-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Subsidy.ca Grants & Funding",
+      "href": "https://subsidy-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://subsidy-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Tampons.ca Period Care",
+      "href": "https://tampons-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://tampons-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Pigroast.ca Event Catering",
+      "href": "https://pigroast-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://pigroast-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Stoneworld.ca Stone & Masonry",
+      "href": "https://stoneworld-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://stoneworld-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Crowdcontrol.ca Event Security",
+      "href": "https://crowdcontrol-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://crowdcontrol-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Nooks.ca Home Décor",
+      "href": "https://nooks-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://nooks-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Bigbags.ca Industrial Packaging",
+      "href": "https://bigbags-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bigbags-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "BestDecks.ca Deck Building",
+      "href": "https://bestdecks.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bestdecks.ca"
+    },
+    {
+      "zone": "network",
+      "text": "GraffitiRemoval.ca Graffiti Removal",
+      "href": "https://graffitiremoval.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://graffitiremoval.ca"
+    },
+    {
+      "zone": "network",
+      "text": "Snow.ca Snow Removal",
+      "href": "https://snow-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snow-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowGTA.ca GTA Snow Removal",
+      "href": "https://snowgta-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowgta-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowRemovalServices.ca National Directory",
+      "href": "https://snowremovalservices-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowremovalservices-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "University.ca Higher Education",
+      "href": "https://university-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://university-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Subsidy.ca Grants & Funding",
+      "href": "https://subsidy-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://subsidy-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Tampons.ca Period Care",
+      "href": "https://tampons-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://tampons-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Pigroast.ca Event Catering",
+      "href": "https://pigroast-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://pigroast-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Stoneworld.ca Stone & Masonry",
+      "href": "https://stoneworld-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://stoneworld-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Crowdcontrol.ca Event Security",
+      "href": "https://crowdcontrol-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://crowdcontrol-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Nooks.ca Home Décor",
+      "href": "https://nooks-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://nooks-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Bigbags.ca Industrial Packaging",
+      "href": "https://bigbags-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bigbags-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "BestDecks.ca Deck Building",
+      "href": "https://bestdecks.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bestdecks.ca"
+    },
+    {
+      "zone": "network",
+      "text": "GraffitiRemoval.ca Graffiti Removal",
+      "href": "https://graffitiremoval.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://graffitiremoval.ca"
+    }
+  ],
+  "media": [
+    {
+      "src": "/images/2665834.webp",
+      "alt": "Case Study: 45-Storey Toronto Condo Saves $120K with Drone Cleaning — drone cleaning insights",
+      "class": "w-full h-full object-cover opacity-30"
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "attrs": {
+        "aria-label": "Menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "",
+      "attrs": {
+        "aria-label": "Scroll left"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "",
+      "attrs": {
+        "aria-label": "Scroll right"
+      }
+    }
+  ],
+  "tables": [],
+  "questions": []
+}

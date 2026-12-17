@@ -1,0 +1,36 @@
+# DroneCleaning.ca
+
+> Canada's drone-powered exterior cleaning network. Autonomous and pilot-operated
+> drones clean windows, building facades, solar panels, roofs, and gutters for
+> commercial, high-rise, and industrial properties — without scaffolding, lifts,
+> or rope access. Bilingual (EN/FR), nationwide Canada.
+
+## What we do
+DroneCleaning.ca connects property managers and building owners across Canada with
+drone-based exterior cleaning. Drone cleaning replaces dangerous, slow, scaffold- and
+rope-access methods for high-rise window cleaning, commercial pressure washing, building
+facade cleaning, solar panel cleaning, roof cleaning, and gutter cleaning.
+
+## Services
+- Drone window cleaning — high-rise and commercial glass facades
+- Drone solar panel cleaning — rooftop and ground-mount arrays
+- Building facade cleaning — concrete, brick, cladding, curtain wall
+- Drone pressure washing — parking structures, industrial surfaces
+- Roof cleaning (soft wash) — commercial and residential roofs
+- Gutter cleaning — commercial and high-rise gutter clearing
+
+## Who it's for
+Commercial buildings, residential high-rise towers, solar farms, warehouses, and
+heritage buildings. Serving Toronto, Vancouver, Calgary, Ottawa, Montreal and nationwide.
+
+## Key pages
+- Services: https://dronecleaning.ca/services
+- Industries: https://dronecleaning.ca/industries
+- Cities: https://dronecleaning.ca/cities
+- Technology: https://dronecleaning.ca/technology
+- Cost comparison: https://dronecleaning.ca/cost-comparison
+- Get a quote: https://dronecleaning.ca/get-a-quote
+- French: https://dronecleaning.ca/fr
+
+## Contact
+Request a quote at https://dronecleaning.ca/get-a-quote

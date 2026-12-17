@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Victoria",
+      "description": "Victoria mêle les repères patrimoniaux du port intérieur à une vague de nouveaux condos au centre-ville. Le climat marin couvre verre et pierre de sel et d'algues, et les drones nettoient les façades patrimoniales délicates comme les tours modernes sans échafaudage.",
+      "url": "https://dronecleaning.ca/fr/villes/victoria",
+      "serviceType": "Nettoyage par drone — Victoria",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Villes",
+          "item": "https://dronecleaning.ca/fr/villes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Victoria",
+          "item": "https://dronecleaning.ca/fr/villes/victoria"
+        }
+      ]
+    }
+  ]
+]

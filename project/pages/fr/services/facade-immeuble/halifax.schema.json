@@ -1,0 +1,50 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage de façade d'immeuble par drone à Halifax",
+      "description": "Nettoyage de façade d'immeuble commercial par drone à Halifax, Nouvelle-Écosse, Canada.",
+      "url": "https://dronecleaning.ca/fr/services/facade-immeuble/halifax",
+      "serviceType": "Nettoyage de façade d'immeuble par drone à Halifax",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://dronecleaning.ca/fr/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Nettoyage de façade d'immeuble",
+          "item": "https://dronecleaning.ca/fr/services/facade-immeuble"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Halifax",
+          "item": "https://dronecleaning.ca/fr/services/facade-immeuble/halifax"
+        }
+      ]
+    }
+  ]
+]

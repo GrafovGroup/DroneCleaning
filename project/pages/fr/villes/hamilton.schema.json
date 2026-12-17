@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Hamilton",
+      "description": "Hamilton conjugue un marché résidentiel en hauteur en plein essor et l'un des fronts industriels les plus denses du Canada. Les particules industrielles se déposent vite sur le verre, ce qui rend le nettoyage régulier de façade et de vitres par drone particulièrement utile.",
+      "url": "https://dronecleaning.ca/fr/villes/hamilton",
+      "serviceType": "Nettoyage par drone — Hamilton",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Villes",
+          "item": "https://dronecleaning.ca/fr/villes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hamilton",
+          "item": "https://dronecleaning.ca/fr/villes/hamilton"
+        }
+      ]
+    }
+  ]
+]

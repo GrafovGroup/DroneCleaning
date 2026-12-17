@@ -1,0 +1,34 @@
+[
+  {
+    "step": "01",
+    "title": "Demandez une soumission",
+    "desc": "Parlez-nous de votre immeuble, du type de surface et de ce qui doit être nettoyé.",
+    "Icon": {
+      "reference": "d.HiClipboardDocumentCheck"
+    }
+  },
+  {
+    "step": "02",
+    "title": "Planification IA du vol",
+    "desc": "Notre IA cartographie votre immeuble et crée un plan de vol optimal pour le drone.",
+    "Icon": {
+      "reference": "d.HiCpuChip"
+    }
+  },
+  {
+    "step": "03",
+    "title": "Nettoyage autonome",
+    "desc": "Des opérateurs certifiés déploient des drones qui nettoient avec des systèmes de pulvérisation de précision.",
+    "Icon": {
+      "reference": "d.HiRocketLaunch"
+    }
+  },
+  {
+    "step": "04",
+    "title": "Inspection et rapport",
+    "desc": "Une inspection vidéo HD confirme les résultats. Vous recevez une documentation avant/après.",
+    "Icon": {
+      "reference": "d.HiCheckBadge"
+    }
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Transport Canada Drone Regulations: 2026 Guide for Commercial Operators",
+    "description": "Advanced RPAS certification, insurance requirements, and SFOC applications — your complete compliance checklist.",
+    "datePublished": "2026-01-05",
+    "author": {
+      "@type": "Organization",
+      "name": "DroneCleaning.ca Editorial"
+    },
+    "publisher": {
+      "@id": "https://dronecleaning.ca/#organization"
+    },
+    "mainEntityOfPage": "https://dronecleaning.ca/blog/transport-canada-drone-regulations-2026",
+    "image": "https://dronecleaning.ca/images/442587.webp",
+    "inLanguage": "en-CA"
+  }
+]

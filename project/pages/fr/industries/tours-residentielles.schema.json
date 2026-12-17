@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Tours résidentielles",
+      "description": "L'essor des condos au Canada signifie des milliers de tours de verre qui nécessitent un nettoyage régulier. Le nettoyage par drone est plus rapide, plus sûr et plus abordable que les méthodes traditionnelles.",
+      "url": "https://dronecleaning.ca/fr/industries/tours-residentielles",
+      "serviceType": "Nettoyage par drone — Tours résidentielles",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Industries",
+          "item": "https://dronecleaning.ca/fr/industries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Tours résidentielles",
+          "item": "https://dronecleaning.ca/fr/industries/tours-residentielles"
+        }
+      ]
+    }
+  ]
+]

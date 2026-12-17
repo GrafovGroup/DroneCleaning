@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Tour de condos Toronto",
+    "subtitle": "Façade de verre de 45 étages",
+    "before": "Taches de pollution, dépôts calcaires",
+    "after": "Verre cristallin, sans traces",
+    "image": "/images/323705.webp"
+  },
+  {
+    "title": "Ferme solaire Calgary",
+    "subtitle": "Installation de 2 400 panneaux",
+    "before": "Perte d'efficacité de 22 % due à la poussière",
+    "after": "Production maximale restaurée en 4 heures",
+    "image": "/images/9229394.webp"
+  },
+  {
+    "title": "Patrimoine Vancouver",
+    "subtitle": "Façade de pierre et brique",
+    "before": "Des années de mousse et d'algues",
+    "after": "Couleur originale de la pierre restaurée",
+    "image": "/images/33559338.webp"
+  }
+]

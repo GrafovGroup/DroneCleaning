@@ -1,0 +1,30 @@
+[
+  {
+    "method": "Échafaudage",
+    "cost": "45 000 $",
+    "time": "3 semaines",
+    "color": "bg-red-ca/60",
+    "width": "100%"
+  },
+  {
+    "method": "Accès par corde",
+    "cost": "28 000 $",
+    "time": "2 semaines",
+    "color": "bg-signal/60",
+    "width": "62%"
+  },
+  {
+    "method": "Nacelle suspendue",
+    "cost": "35 000 $",
+    "time": "2,5 semaines",
+    "color": "bg-gold/60",
+    "width": "78%"
+  },
+  {
+    "method": "Nettoyage par drone",
+    "cost": "12 000 $",
+    "time": "3 jours",
+    "color": "bg-sky-electric",
+    "width": "27%"
+  }
+]

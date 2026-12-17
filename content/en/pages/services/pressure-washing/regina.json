@@ -1,0 +1,1658 @@
+{
+  "url": "https://dronecleaning.ca/services/pressure-washing/regina",
+  "lang": "en",
+  "path": "/services/pressure-washing/regina",
+  "template": "local-service",
+  "original": "archive/original/dronecleaning.ca/services/pressure-washing/regina/index.html",
+  "originalSHA256": "bae181893e7a001153962b8a72a67523aa9adf37ee05628deee5f099b39d5a11",
+  "seo": {
+    "title": "Drone Pressure Washing in Regina | DroneCleaning.ca",
+    "htmlLang": "en-CA",
+    "canonical": [
+      "https://dronecleaning.ca/services/pressure-washing/regina"
+    ],
+    "hreflang": {
+      "en-CA": "https://dronecleaning.ca/services/pressure-washing/regina",
+      "fr-CA": "https://dronecleaning.ca/fr/services/lavage-pression/regina",
+      "x-default": "https://dronecleaning.ca/services/pressure-washing/regina"
+    },
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Commercial drone pressure washing in Regina — high-rise glass, facades and towers cleaned without scaffolding. Get a quote in Regina."
+      },
+      {
+        "name": "robots",
+        "content": "index, follow"
+      },
+      {
+        "name": "googlebot",
+        "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      },
+      {
+        "property": "og:title",
+        "content": "Drone Pressure Washing in Regina"
+      },
+      {
+        "property": "og:description",
+        "content": "Commercial drone pressure washing in Regina — high-rise glass, facades and towers cleaned without scaffolding. Get a quote in Regina."
+      },
+      {
+        "property": "og:url",
+        "content": "https://dronecleaning.ca/services/pressure-washing/regina"
+      },
+      {
+        "property": "og:site_name",
+        "content": "DroneCleaning.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://dronecleaning.ca/images/cities/regina.webp"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "Drone pressure washing in Regina"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Drone Pressure Washing in Regina"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Commercial drone pressure washing in Regina — high-rise glass, facades and towers cleaned without scaffolding. Get a quote in Regina."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://dronecleaning.ca/images/cities/regina.webp"
+      },
+      {
+        "name": "twitter:image:width",
+        "content": "1200"
+      },
+      {
+        "name": "twitter:image:height",
+        "content": "630"
+      },
+      {
+        "name": "twitter:image:alt",
+        "content": "Drone pressure washing in Regina"
+      }
+    ],
+    "linkTags": [
+      {
+        "rel": "preload",
+        "href": "/images/cities/regina.webp",
+        "as": "image"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/chunks/46f3bff73c1bd474.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/266bb80f12a9b9de.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+        "as": "style"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": "anonymous"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://dronecleaning.ca/services/pressure-washing/regina"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://dronecleaning.ca/services/pressure-washing/regina"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://dronecleaning.ca/fr/services/lavage-pression/regina"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://dronecleaning.ca/services/pressure-washing/regina"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?icon.b6272a47.svg",
+        "sizes": "any",
+        "type": "image/svg+xml"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/1627bf2f54f2038d.js",
+      "/_next/static/chunks/f2f58a7e93290fbb.js",
+      "/_next/static/chunks/e6dd030cd2ef21f5.js",
+      "/_next/static/chunks/turbopack-cb72284e65fc3881.js",
+      "/_next/static/chunks/2f236954d6a65e12.js",
+      "/_next/static/chunks/82f017d4e1169719.js",
+      "/_next/static/chunks/db7b9f26ad75390d.js",
+      "/_next/static/chunks/d909011e76a9f8a0.js",
+      "https://app.wtf.ca/hm.js?p=dronecleaning",
+      "https://uhnwi.ai/xp.js",
+      "/_next/static/chunks/a6dad97d9634a72d.js",
+      "/_next/static/chunks/266bb80f12a9b9de.js"
+    ],
+    "xRobotsTag": null,
+    "headings": [
+      {
+        "level": 1,
+        "text": "Drone Pressure Washing in Regina",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Why drone pressure washing for Regina properties",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pressure Washing across Regina",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Drone Pressure Washing in Regina?",
+        "zone": "main"
+      },
+      {
+        "level": 4,
+        "text": "Services",
+        "zone": "footer"
+      },
+      {
+        "level": 4,
+        "text": "Cities",
+        "zone": "footer"
+      },
+      {
+        "level": 4,
+        "text": "Company",
+        "zone": "footer"
+      },
+      {
+        "level": 4,
+        "text": "Industries",
+        "zone": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Drone Pressure Washing in Regina",
+          "description": "Commercial drone pressure washing in Regina, Saskatchewan, Canada.",
+          "url": "https://dronecleaning.ca/services/pressure-washing/regina",
+          "serviceType": "Drone Pressure Washing in Regina",
+          "provider": {
+            "@id": "https://dronecleaning.ca/#organization"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada"
+          },
+          "inLanguage": "en-CA"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://dronecleaning.ca"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://dronecleaning.ca/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Pressure Washing",
+              "item": "https://dronecleaning.ca/services/pressure-washing"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Regina",
+              "item": "https://dronecleaning.ca/services/pressure-washing/regina"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Regina, Saskatchewan"
+        },
+        {
+          "kind": "h1",
+          "text": "Drone Pressure Washing in Regina"
+        },
+        {
+          "kind": "p",
+          "text": "Regina's compact downtown core and government precinct see heavy prairie dust and extreme winter grit. Drone cleaning keeps office towers, the legislative district, and a growing base of solar installations clear with minimal disruption in a short working season. Our drone pressure washing brings industrial-grade cleaning from the sky to Regina's towers and commercial properties — no scaffolding, no rope access, no tenant disruption."
+        },
+        {
+          "kind": "a",
+          "text": "Get a Quote in Regina"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Why drone pressure washing for Regina properties"
+        },
+        {
+          "kind": "p",
+          "text": "Our heavy-lift drones carry commercial pressure washing systems to clean parking structures, industrial tanks, and hard-to-reach surfaces."
+        },
+        {
+          "kind": "p",
+          "text": "For a Regina building, that means parking structures & ramps and industrial tanks & silos, with pricing typically in the $3,000-$10,000 range depending on building size and access.Regina's downtown office towers and Saskatchewan climate make pressure washing a recurring need."
+        },
+        {
+          "kind": "span",
+          "text": "Parking structures & ramps"
+        },
+        {
+          "kind": "span",
+          "text": "Industrial tanks & silos"
+        },
+        {
+          "kind": "span",
+          "text": "Loading docks & warehouses"
+        },
+        {
+          "kind": "span",
+          "text": "Adjustable PSI for any surface"
+        },
+        {
+          "kind": "h2",
+          "text": "Pressure Washing across Regina"
+        },
+        {
+          "kind": "p",
+          "text": "Regina's compact downtown core and government precinct see heavy prairie dust and extreme winter grit. Drone cleaning keeps office towers, the legislative district, and a growing base of solar installations clear with minimal disruption in a short working season."
+        },
+        {
+          "kind": "div",
+          "text": "Downtown office towers"
+        },
+        {
+          "kind": "div",
+          "text": "Legislative Building precinct"
+        },
+        {
+          "kind": "div",
+          "text": "University of Regina campus"
+        },
+        {
+          "kind": "div",
+          "text": "Saskatchewan solar farms"
+        },
+        {
+          "kind": "div",
+          "text": "110+"
+        },
+        {
+          "kind": "div",
+          "text": "buildings"
+        },
+        {
+          "kind": "div",
+          "text": "80+"
+        },
+        {
+          "kind": "div",
+          "text": "government"
+        },
+        {
+          "kind": "div",
+          "text": "6,000+"
+        },
+        {
+          "kind": "div",
+          "text": "solar"
+        },
+        {
+          "kind": "a",
+          "text": "Full pressure washing details"
+        },
+        {
+          "kind": "a",
+          "text": "All drone cleaning in Regina"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "h2",
+          "text": "Drone Pressure Washing in Regina?"
+        },
+        {
+          "kind": "p",
+          "text": "Get a free quote for your Regina property in under 2 minutes."
+        },
+        {
+          "kind": "a",
+          "text": "Get a Free Quote"
+        }
+      ]
+    }
+  ],
+  "sharedCopy": [
+    {
+      "zone": "skip",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content"
+        }
+      ]
+    },
+    {
+      "zone": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "DroneCleaning.ca"
+        },
+        {
+          "kind": "a",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Technology"
+        },
+        {
+          "kind": "a",
+          "text": "Cost Savings"
+        },
+        {
+          "kind": "a",
+          "text": "Industries"
+        },
+        {
+          "kind": "a",
+          "text": "Cities"
+        },
+        {
+          "kind": "a",
+          "text": "Blog"
+        },
+        {
+          "kind": "a",
+          "text": "For Operators"
+        },
+        {
+          "kind": "a",
+          "text": "EN"
+        },
+        {
+          "kind": "span",
+          "text": "|"
+        },
+        {
+          "kind": "a",
+          "text": "FR"
+        },
+        {
+          "kind": "a",
+          "text": "Get a Quote"
+        }
+      ]
+    },
+    {
+      "zone": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Drone"
+        },
+        {
+          "kind": "span",
+          "text": "Cleaning"
+        },
+        {
+          "kind": "span",
+          "text": ".ca"
+        },
+        {
+          "kind": "p",
+          "text": "Canada's first drone-powered exterior cleaning network. Safer. Faster. Greener."
+        },
+        {
+          "kind": "span",
+          "text": "Proudly Canadian"
+        },
+        {
+          "kind": "h4",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Window Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Solar Panel Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Building Facade Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Pressure Washing"
+        },
+        {
+          "kind": "a",
+          "text": "Roof Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Gutter Cleaning"
+        },
+        {
+          "kind": "h4",
+          "text": "Cities"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver"
+        },
+        {
+          "kind": "a",
+          "text": "Calgary"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Edmonton"
+        },
+        {
+          "kind": "a",
+          "text": "Winnipeg"
+        },
+        {
+          "kind": "a",
+          "text": "Hamilton"
+        },
+        {
+          "kind": "a",
+          "text": "Quebec City"
+        },
+        {
+          "kind": "a",
+          "text": "Halifax"
+        },
+        {
+          "kind": "a",
+          "text": "Saskatoon"
+        },
+        {
+          "kind": "a",
+          "text": "Mississauga"
+        },
+        {
+          "kind": "a",
+          "text": "Victoria"
+        },
+        {
+          "kind": "a",
+          "text": "Regina"
+        },
+        {
+          "kind": "a",
+          "text": "St. John's"
+        },
+        {
+          "kind": "a",
+          "text": "Moncton"
+        },
+        {
+          "kind": "a",
+          "text": "Charlottetown"
+        },
+        {
+          "kind": "h4",
+          "text": "Company"
+        },
+        {
+          "kind": "a",
+          "text": "Technology"
+        },
+        {
+          "kind": "a",
+          "text": "Cost Savings"
+        },
+        {
+          "kind": "a",
+          "text": "Safety & Compliance"
+        },
+        {
+          "kind": "a",
+          "text": "Find an Operator"
+        },
+        {
+          "kind": "a",
+          "text": "Join the Network"
+        },
+        {
+          "kind": "a",
+          "text": "Blog"
+        },
+        {
+          "kind": "h4",
+          "text": "Industries"
+        },
+        {
+          "kind": "a",
+          "text": "Commercial"
+        },
+        {
+          "kind": "a",
+          "text": "Residential"
+        },
+        {
+          "kind": "a",
+          "text": "Solar Farms"
+        },
+        {
+          "kind": "a",
+          "text": "Industrial"
+        },
+        {
+          "kind": "a",
+          "text": "Heritage"
+        },
+        {
+          "kind": "p",
+          "text": "© 2026 DroneCleaning.ca — All rights reserved."
+        },
+        {
+          "kind": "p",
+          "text": "The Future of Clean"
+        }
+      ]
+    },
+    {
+      "zone": "network",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Our Network"
+        },
+        {
+          "kind": "a",
+          "text": "Snow.ca Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowGTA.ca GTA Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowRemovalServices.ca National Directory"
+        },
+        {
+          "kind": "a",
+          "text": "University.ca Higher Education"
+        },
+        {
+          "kind": "a",
+          "text": "Subsidy.ca Grants & Funding"
+        },
+        {
+          "kind": "a",
+          "text": "Tampons.ca Period Care"
+        },
+        {
+          "kind": "a",
+          "text": "Pigroast.ca Event Catering"
+        },
+        {
+          "kind": "a",
+          "text": "Stoneworld.ca Stone & Masonry"
+        },
+        {
+          "kind": "a",
+          "text": "Crowdcontrol.ca Event Security"
+        },
+        {
+          "kind": "a",
+          "text": "Nooks.ca Home Décor"
+        },
+        {
+          "kind": "a",
+          "text": "Bigbags.ca Industrial Packaging"
+        },
+        {
+          "kind": "a",
+          "text": "BestDecks.ca Deck Building"
+        },
+        {
+          "kind": "a",
+          "text": "GraffitiRemoval.ca Graffiti Removal"
+        },
+        {
+          "kind": "a",
+          "text": "Snow.ca Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowGTA.ca GTA Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowRemovalServices.ca National Directory"
+        },
+        {
+          "kind": "a",
+          "text": "University.ca Higher Education"
+        },
+        {
+          "kind": "a",
+          "text": "Subsidy.ca Grants & Funding"
+        },
+        {
+          "kind": "a",
+          "text": "Tampons.ca Period Care"
+        },
+        {
+          "kind": "a",
+          "text": "Pigroast.ca Event Catering"
+        },
+        {
+          "kind": "a",
+          "text": "Stoneworld.ca Stone & Masonry"
+        },
+        {
+          "kind": "a",
+          "text": "Crowdcontrol.ca Event Security"
+        },
+        {
+          "kind": "a",
+          "text": "Nooks.ca Home Décor"
+        },
+        {
+          "kind": "a",
+          "text": "Bigbags.ca Industrial Packaging"
+        },
+        {
+          "kind": "a",
+          "text": "BestDecks.ca Deck Building"
+        },
+        {
+          "kind": "a",
+          "text": "GraffitiRemoval.ca Graffiti Removal"
+        },
+        {
+          "kind": "a",
+          "text": "Snow.ca Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowGTA.ca GTA Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowRemovalServices.ca National Directory"
+        },
+        {
+          "kind": "a",
+          "text": "University.ca Higher Education"
+        },
+        {
+          "kind": "a",
+          "text": "Subsidy.ca Grants & Funding"
+        },
+        {
+          "kind": "a",
+          "text": "Tampons.ca Period Care"
+        },
+        {
+          "kind": "a",
+          "text": "Pigroast.ca Event Catering"
+        },
+        {
+          "kind": "a",
+          "text": "Stoneworld.ca Stone & Masonry"
+        },
+        {
+          "kind": "a",
+          "text": "Crowdcontrol.ca Event Security"
+        },
+        {
+          "kind": "a",
+          "text": "Nooks.ca Home Décor"
+        },
+        {
+          "kind": "a",
+          "text": "Bigbags.ca Industrial Packaging"
+        },
+        {
+          "kind": "a",
+          "text": "BestDecks.ca Deck Building"
+        },
+        {
+          "kind": "a",
+          "text": "GraffitiRemoval.ca Graffiti Removal"
+        }
+      ]
+    }
+  ],
+  "anchors": [
+    {
+      "zone": "skip",
+      "text": "Skip to content",
+      "href": "#main",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "#main"
+    },
+    {
+      "zone": "header",
+      "text": "DroneCleaning.ca",
+      "href": "/",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/"
+    },
+    {
+      "zone": "header",
+      "text": "Services",
+      "href": "/services",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services"
+    },
+    {
+      "zone": "header",
+      "text": "Technology",
+      "href": "/technology",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/technology"
+    },
+    {
+      "zone": "header",
+      "text": "Cost Savings",
+      "href": "/cost-comparison",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cost-comparison"
+    },
+    {
+      "zone": "header",
+      "text": "Industries",
+      "href": "/industries",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries"
+    },
+    {
+      "zone": "header",
+      "text": "Cities",
+      "href": "/cities",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities"
+    },
+    {
+      "zone": "header",
+      "text": "Blog",
+      "href": "/blog",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog"
+    },
+    {
+      "zone": "header",
+      "text": "For Operators",
+      "href": "/for-operators",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/for-operators"
+    },
+    {
+      "zone": "header",
+      "text": "EN",
+      "href": "/services/pressure-washing/regina",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/pressure-washing/regina"
+    },
+    {
+      "zone": "header",
+      "text": "FR",
+      "href": "/fr",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/fr/services/lavage-pression/regina"
+    },
+    {
+      "zone": "header",
+      "text": "Get a Quote",
+      "href": "/get-a-quote",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/get-a-quote"
+    },
+    {
+      "zone": "main",
+      "text": "Get a Quote in Regina",
+      "href": "/get-a-quote",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/get-a-quote"
+    },
+    {
+      "zone": "main",
+      "text": "Full pressure washing details",
+      "href": "/services/pressure-washing",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/pressure-washing"
+    },
+    {
+      "zone": "main",
+      "text": "All drone cleaning in Regina",
+      "href": "/cities/regina",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/regina"
+    },
+    {
+      "zone": "main",
+      "text": "Get a Free Quote",
+      "href": "/get-a-quote",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/get-a-quote"
+    },
+    {
+      "zone": "footer",
+      "text": "Window Cleaning",
+      "href": "/services/window-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/window-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Solar Panel Cleaning",
+      "href": "/services/solar-panel-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/solar-panel-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Building Facade Cleaning",
+      "href": "/services/building-facade",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/building-facade"
+    },
+    {
+      "zone": "footer",
+      "text": "Pressure Washing",
+      "href": "/services/pressure-washing",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/pressure-washing"
+    },
+    {
+      "zone": "footer",
+      "text": "Roof Cleaning",
+      "href": "/services/roof-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/roof-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Gutter Cleaning",
+      "href": "/services/gutter-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/gutter-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Toronto",
+      "href": "/cities/toronto",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/toronto"
+    },
+    {
+      "zone": "footer",
+      "text": "Vancouver",
+      "href": "/cities/vancouver",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/vancouver"
+    },
+    {
+      "zone": "footer",
+      "text": "Calgary",
+      "href": "/cities/calgary",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/calgary"
+    },
+    {
+      "zone": "footer",
+      "text": "Ottawa",
+      "href": "/cities/ottawa",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/ottawa"
+    },
+    {
+      "zone": "footer",
+      "text": "Montreal",
+      "href": "/cities/montreal",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/montreal"
+    },
+    {
+      "zone": "footer",
+      "text": "Edmonton",
+      "href": "/cities/edmonton",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/edmonton"
+    },
+    {
+      "zone": "footer",
+      "text": "Winnipeg",
+      "href": "/cities/winnipeg",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/winnipeg"
+    },
+    {
+      "zone": "footer",
+      "text": "Hamilton",
+      "href": "/cities/hamilton",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/hamilton"
+    },
+    {
+      "zone": "footer",
+      "text": "Quebec City",
+      "href": "/cities/quebec-city",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/quebec-city"
+    },
+    {
+      "zone": "footer",
+      "text": "Halifax",
+      "href": "/cities/halifax",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/halifax"
+    },
+    {
+      "zone": "footer",
+      "text": "Saskatoon",
+      "href": "/cities/saskatoon",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/saskatoon"
+    },
+    {
+      "zone": "footer",
+      "text": "Mississauga",
+      "href": "/cities/mississauga",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/mississauga"
+    },
+    {
+      "zone": "footer",
+      "text": "Victoria",
+      "href": "/cities/victoria",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/victoria"
+    },
+    {
+      "zone": "footer",
+      "text": "Regina",
+      "href": "/cities/regina",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/regina"
+    },
+    {
+      "zone": "footer",
+      "text": "St. John's",
+      "href": "/cities/st-johns",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/st-johns"
+    },
+    {
+      "zone": "footer",
+      "text": "Moncton",
+      "href": "/cities/moncton",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/moncton"
+    },
+    {
+      "zone": "footer",
+      "text": "Charlottetown",
+      "href": "/cities/charlottetown",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/charlottetown"
+    },
+    {
+      "zone": "footer",
+      "text": "Technology",
+      "href": "/technology",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/technology"
+    },
+    {
+      "zone": "footer",
+      "text": "Cost Savings",
+      "href": "/cost-comparison",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cost-comparison"
+    },
+    {
+      "zone": "footer",
+      "text": "Safety & Compliance",
+      "href": "/compliance",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/compliance"
+    },
+    {
+      "zone": "footer",
+      "text": "Find an Operator",
+      "href": "/operators",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/operators"
+    },
+    {
+      "zone": "footer",
+      "text": "Join the Network",
+      "href": "/for-operators",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/for-operators"
+    },
+    {
+      "zone": "footer",
+      "text": "Blog",
+      "href": "/blog",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog"
+    },
+    {
+      "zone": "footer",
+      "text": "Commercial",
+      "href": "/industries/commercial-buildings",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/commercial-buildings"
+    },
+    {
+      "zone": "footer",
+      "text": "Residential",
+      "href": "/industries/residential-high-rise",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/residential-high-rise"
+    },
+    {
+      "zone": "footer",
+      "text": "Solar Farms",
+      "href": "/industries/solar-farms",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/solar-farms"
+    },
+    {
+      "zone": "footer",
+      "text": "Industrial",
+      "href": "/industries/warehouses",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/warehouses"
+    },
+    {
+      "zone": "footer",
+      "text": "Heritage",
+      "href": "/industries/heritage-buildings",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/heritage-buildings"
+    },
+    {
+      "zone": "network",
+      "text": "Snow.ca Snow Removal",
+      "href": "https://snow-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snow-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowGTA.ca GTA Snow Removal",
+      "href": "https://snowgta-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowgta-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowRemovalServices.ca National Directory",
+      "href": "https://snowremovalservices-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowremovalservices-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "University.ca Higher Education",
+      "href": "https://university-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://university-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Subsidy.ca Grants & Funding",
+      "href": "https://subsidy-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://subsidy-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Tampons.ca Period Care",
+      "href": "https://tampons-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://tampons-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Pigroast.ca Event Catering",
+      "href": "https://pigroast-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://pigroast-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Stoneworld.ca Stone & Masonry",
+      "href": "https://stoneworld-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://stoneworld-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Crowdcontrol.ca Event Security",
+      "href": "https://crowdcontrol-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://crowdcontrol-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Nooks.ca Home Décor",
+      "href": "https://nooks-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://nooks-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Bigbags.ca Industrial Packaging",
+      "href": "https://bigbags-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bigbags-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "BestDecks.ca Deck Building",
+      "href": "https://bestdecks.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bestdecks.ca"
+    },
+    {
+      "zone": "network",
+      "text": "GraffitiRemoval.ca Graffiti Removal",
+      "href": "https://graffitiremoval.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://graffitiremoval.ca"
+    },
+    {
+      "zone": "network",
+      "text": "Snow.ca Snow Removal",
+      "href": "https://snow-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snow-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowGTA.ca GTA Snow Removal",
+      "href": "https://snowgta-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowgta-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowRemovalServices.ca National Directory",
+      "href": "https://snowremovalservices-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowremovalservices-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "University.ca Higher Education",
+      "href": "https://university-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://university-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Subsidy.ca Grants & Funding",
+      "href": "https://subsidy-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://subsidy-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Tampons.ca Period Care",
+      "href": "https://tampons-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://tampons-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Pigroast.ca Event Catering",
+      "href": "https://pigroast-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://pigroast-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Stoneworld.ca Stone & Masonry",
+      "href": "https://stoneworld-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://stoneworld-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Crowdcontrol.ca Event Security",
+      "href": "https://crowdcontrol-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://crowdcontrol-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Nooks.ca Home Décor",
+      "href": "https://nooks-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://nooks-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Bigbags.ca Industrial Packaging",
+      "href": "https://bigbags-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bigbags-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "BestDecks.ca Deck Building",
+      "href": "https://bestdecks.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bestdecks.ca"
+    },
+    {
+      "zone": "network",
+      "text": "GraffitiRemoval.ca Graffiti Removal",
+      "href": "https://graffitiremoval.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://graffitiremoval.ca"
+    },
+    {
+      "zone": "network",
+      "text": "Snow.ca Snow Removal",
+      "href": "https://snow-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snow-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowGTA.ca GTA Snow Removal",
+      "href": "https://snowgta-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowgta-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowRemovalServices.ca National Directory",
+      "href": "https://snowremovalservices-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowremovalservices-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "University.ca Higher Education",
+      "href": "https://university-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://university-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Subsidy.ca Grants & Funding",
+      "href": "https://subsidy-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://subsidy-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Tampons.ca Period Care",
+      "href": "https://tampons-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://tampons-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Pigroast.ca Event Catering",
+      "href": "https://pigroast-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://pigroast-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Stoneworld.ca Stone & Masonry",
+      "href": "https://stoneworld-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://stoneworld-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Crowdcontrol.ca Event Security",
+      "href": "https://crowdcontrol-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://crowdcontrol-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Nooks.ca Home Décor",
+      "href": "https://nooks-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://nooks-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Bigbags.ca Industrial Packaging",
+      "href": "https://bigbags-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bigbags-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "BestDecks.ca Deck Building",
+      "href": "https://bestdecks.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bestdecks.ca"
+    },
+    {
+      "zone": "network",
+      "text": "GraffitiRemoval.ca Graffiti Removal",
+      "href": "https://graffitiremoval.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://graffitiremoval.ca"
+    }
+  ],
+  "media": [
+    {
+      "src": "/images/cities/regina.webp",
+      "alt": "Drone pressure washing in Regina",
+      "class": "absolute inset-0 w-full h-full object-cover opacity-25"
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "attrs": {
+        "aria-label": "Menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "",
+      "attrs": {
+        "aria-label": "Scroll left"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "",
+      "attrs": {
+        "aria-label": "Scroll right"
+      }
+    }
+  ],
+  "tables": [],
+  "questions": []
+}

@@ -1,0 +1,206 @@
+[
+  {
+    "slug": "window-cleaning",
+    "name": "Window Cleaning",
+    "tagline": "Crystal-clear glass at any height",
+    "description": "Our autonomous drones deliver streak-free window cleaning for high-rise buildings without scaffolding or rope access. AI-guided precision ensures every pane is spotless.",
+    "icon": "window-cleaning",
+    "image": "/images/8811394.webp",
+    "benefits": [
+      "No scaffolding needed",
+      "Up to 60% cost savings",
+      "Zero risk to human cleaners",
+      "Faster turnaround — days not weeks"
+    ],
+    "stats": {
+      "savings": "60%",
+      "speed": "3x faster",
+      "safety": "100% ground-based"
+    },
+    "priceRange": "$200-$500/floor",
+    "details": [
+      {
+        "h": "What commercial window cleaning by drone actually involves",
+        "p": "Exterior window cleaning is the most requested drone service in Canada, and for good reason: it is where traditional methods are slowest and most dangerous. Our drones carry purified-water spray systems on AI-mapped flight paths, delivering streak-free outside window washing on towers from 4 to 60+ storeys. A typical commercial window washing contract that needs two weeks of swing-stage work is completed in two to four days, with no anchors, no roof rigging, and no one suspended over the street. The same purified-water process used in high rise window cleaning leaves glass spot-free without detergents, which matters for curtain walls where residue streaks are visible from the lobby."
+      },
+      {
+        "h": "Who books it",
+        "p": "Each window cleaning drone in our fleet is a purpose-built window washing drone rated for commercial payloads — using a drone to clean windows is now the default for managers who watched the drone cleaning windows on a neighbouring tower finish in days. Property managers running Class-A office towers book quarterly corporate window cleaning programs; condo boards schedule spring and fall outside window cleaning after winter salt; and facility teams add business window cleaning to annual maintenance contracts — window cleaning for business clients and business window washing rounds are the fastest-growing segment. The economics of window cleaning high rise buildings shift decisively at height, and window washing high rise buildings by drone removes the rigging entirely. Because setup is measured in minutes rather than days, drones make frequent exterior window washing affordable — many clients move from one outdoor window cleaning per year to three or four rounds of outdoor window washing for the same budget."
+      },
+      {
+        "h": "What it costs and how fast it goes",
+        "p": "Pricing runs $200–$500 per floor depending on glass area and access complexity — roughly 40–60% below scaffold or rope-access quotes for the same high rise window cleaning scope. A 30-storey tower averages 2–3 days. Every job ends with an HD video inspection pass so you see every pane before we invoice."
+      }
+    ]
+  },
+  {
+    "slug": "solar-panel-cleaning",
+    "name": "Solar Panel Cleaning",
+    "tagline": "Maximize energy output with precision cleaning",
+    "description": "Dirty solar panels lose up to 25% efficiency. Our drones use soft-wash technology to clean panels without micro-scratching, restoring peak energy production.",
+    "icon": "solar-panel-cleaning",
+    "image": "/images/9229394.webp",
+    "benefits": [
+      "Restore up to 25% lost efficiency",
+      "No micro-scratching",
+      "Eco-friendly — minimal water usage",
+      "Ideal for rooftop & ground arrays"
+    ],
+    "stats": {
+      "savings": "25% more energy",
+      "speed": "5x faster",
+      "safety": "No roof access needed"
+    },
+    "priceRange": "$3-$8/panel",
+    "details": [
+      {
+        "h": "Why commercial solar panel cleaning pays for itself",
+        "p": "Soiled panels quietly lose 15–25% of output — dust, pollen, bird droppings, and Canadian winter grime build a film that cuts generation long before it looks dirty. Our drones use soft-wash nozzles and deionized water, cleaning rooftop and ground-mount arrays without micro-scratching the anti-reflective coating that pressure hoses can damage. For a 2,400-panel commercial array, cleaning typically restores full output within a single day on site."
+      },
+      {
+        "h": "Rooftop arrays without roof access",
+        "p": "The hidden cost of manual solar cleaning is access: harnesses, roof permits, and walking loads on membranes. Drone cleaning eliminates all three — the aircraft works from above while the crew stays on the ground. That makes routine commercial solar panel cleaning viable for warehouse roofs, carport canopies, and steep-pitch installs that crews decline or surcharge."
+      },
+      {
+        "h": "Pricing and cadence",
+        "p": "Expect $3–$8 per panel with volume pricing on utility-scale work. In most of Canada, two cleans per year — post-pollen June and post-harvest October — captures the bulk of recoverable yield; solar farms near gravel roads or agriculture often justify quarterly service. Output telemetry before and after each visit documents the recovered generation."
+      }
+    ]
+  },
+  {
+    "slug": "building-facade",
+    "name": "Building Facade Cleaning",
+    "tagline": "Restore your building's first impression",
+    "description": "From concrete to cladding, our drones remove years of grime, pollution stains, and biological growth. Advanced sensors map every surface for complete coverage.",
+    "icon": "building-facade",
+    "image": "/images/2073623.webp",
+    "benefits": [
+      "All facade types — glass, concrete, metal",
+      "AI surface mapping",
+      "80% less water than traditional",
+      "Minimal disruption to tenants"
+    ],
+    "stats": {
+      "savings": "50%",
+      "speed": "4x faster",
+      "safety": "Zero scaffolding"
+    },
+    "priceRange": "$2,000-$15,000",
+    "details": [
+      {
+        "h": "Exterior building cleaning across every material",
+        "p": "Facade cleaning is where drone precision matters most, because one building is rarely one surface. Our aircraft map each elevation with LiDAR, then apply surface-specific programs: soft-wash for EIFS and heritage stone, mid-pressure rinse for precast and brick, and purified water for glass and ACM cladding. That lets a single visit handle a podium of granite, a shaft of curtain wall, and a mechanical penthouse of painted steel — the mix that makes traditional exterior building cleaning quotes balloon."
+      },
+      {
+        "h": "Pollution, efflorescence, and biological growth",
+        "p": "Canadian facades collect road-salt film to the third floor, diesel particulate at loading docks, algae on north elevations, and efflorescence wherever water migrates through masonry. Each has a chemistry; none needs scaffolding. We remove years of staining at 80% less water than conventional washing, with runoff capture where municipal bylaws require it."
+      },
+      {
+        "h": "Scope and cost",
+        "p": "Full-envelope projects run $2,000–$15,000 depending on height and surface area — typically half the cost of an equivalent swing-stage program once rigging, permits, and lane closures are priced in. AI surface mapping means the second clean is faster and cheaper than the first."
+      }
+    ]
+  },
+  {
+    "slug": "pressure-washing",
+    "name": "Pressure Washing",
+    "tagline": "Industrial-grade cleaning from the sky",
+    "description": "Our heavy-lift drones carry commercial pressure washing systems to clean parking structures, industrial tanks, and hard-to-reach surfaces.",
+    "icon": "pressure-washing",
+    "image": "/images/247763.webp",
+    "benefits": [
+      "Parking structures & ramps",
+      "Industrial tanks & silos",
+      "Loading docks & warehouses",
+      "Adjustable PSI for any surface"
+    ],
+    "stats": {
+      "savings": "40%",
+      "speed": "3x faster",
+      "safety": "Remote operation"
+    },
+    "priceRange": "$3,000-$10,000",
+    "details": [
+      {
+        "h": "Commercial pressure washing without lifts or lane closures",
+        "p": "Industrial pressure washing has always been limited by access: boom lifts, road permits, and crews working overhead. Each pressure washing drone in the fleet carries commercial systems delivering up to 3,000 PSI to parking structures, industrial tanks, upper facades, and stadium surfaces — with zero equipment on the ground beyond the supply line. Power washing services that required a weekend closure now run overnight without disruption."
+      },
+      {
+        "h": "Where drone power washing wins",
+        "p": "Multi-storey parkades (deck edges and elevations lifts cannot reach), food-plant exteriors that need documented washdown, distribution centres with kilometres of tilt-up wall, and municipal infrastructure like bridges and sound barriers. Commercial pressure cleaning by drone reaches all of it from the ground, and sensors modulate pressure in real time so fragile seals and signage are not blasted."
+      },
+      {
+        "h": "Rates",
+        "p": "Projects quote by surface area and soil load rather than by the day, because there is no rigging time to bill. As a drone cleaning company we quote by outcome, not by the day: typical commercial power washing engagements land 40–50% below lift-based quotes, and repeat maintenance rounds drop further once the site is mapped."
+      }
+    ]
+  },
+  {
+    "slug": "roof-cleaning",
+    "name": "Roof Cleaning",
+    "tagline": "Protect your roof without setting foot on it",
+    "description": "Moss, algae, and debris shorten roof life. Our drones apply soft-wash treatments that clean and protect — no ladders, no weight on your roof.",
+    "icon": "roof-cleaning",
+    "image": "/images/1396122.webp",
+    "benefits": [
+      "Soft-wash safe for all roof types",
+      "Remove moss, algae, lichen",
+      "Extend roof lifespan by years",
+      "No foot traffic on roof"
+    ],
+    "stats": {
+      "savings": "45%",
+      "speed": "2x faster",
+      "safety": "Zero roof access"
+    },
+    "priceRange": "$300-$800",
+    "details": [
+      {
+        "h": "Soft-wash roof cleaning with nobody on the roof",
+        "p": "Moss, algae, and lichen shorten roof life by holding moisture against the membrane and lifting shingle edges. Our drones apply low-pressure soft-wash treatment — the same biocide chemistry roofing manufacturers recommend — without a single boot on the surface. That means no crushed shingles, no anchor points, no fall-arrest plans, and no liability exposure for commercial roof cleaning at any height."
+      },
+      {
+        "h": "Membrane, metal, shingle, and tile",
+        "p": "Each roof system gets its own program: gentle rinse for TPO and EPDM membranes, oxidation removal for standing-seam metal, and zinc-based treatment for asphalt shingle moss. Post-clean drone imagery doubles as a condition report — clients routinely discover ponding, seam gaps, and flashing failures in the footage before they become leaks."
+      },
+      {
+        "h": "Cost and timing",
+        "p": "Most commercial roofs clean in a single day. Pricing tracks roof area and growth severity, and consistently undercuts any quote that includes staging or fall-protection line items. Ideal cadence in most Canadian climates is every 2–3 years, annually under heavy tree cover."
+      }
+    ]
+  },
+  {
+    "slug": "gutter-cleaning",
+    "name": "Gutter Cleaning",
+    "tagline": "Clear gutters without climbing a single ladder",
+    "description": "Drone-mounted blowers and cameras clear gutters and downspouts while providing real-time video inspection — no ladders, no risk.",
+    "icon": "gutter-cleaning",
+    "image": "/images/5667308.webp",
+    "benefits": [
+      "Video inspection included",
+      "Clear debris & flush system",
+      "No ladders needed",
+      "Preventive maintenance plans available"
+    ],
+    "stats": {
+      "savings": "35%",
+      "speed": "2x faster",
+      "safety": "Ground-level operation"
+    },
+    "priceRange": "$150-$400",
+    "details": [
+      {
+        "h": "High-rise gutter cleaning without ladders",
+        "p": "Blocked gutters and internal drains cause more commercial water damage than roof failures — and cleaning them traditionally means ladders, lifts, or confined-space rope work. Our drones clear and vacuum gutter runs, scupper boxes, and eavestroughs at any height, then fly the line with HD cameras to prove the water path is open. Commercial gutter cleaning becomes a scheduled utility instead of an emergency callout."
+      },
+      {
+        "h": "Inspection is included, not extra",
+        "p": "Every clean produces close-range footage of fascia, drip edge, and downspout inlets. Facility teams use it to catch rust-through, detached hangers, and ice-dam damage early. For portfolios, we deliver the footage per building so capital planning is based on evidence rather than guesswork."
+      },
+      {
+        "h": "Pricing",
+        "p": "Runs price by linear metre and blockage severity. Multi-building portfolio rounds — condos, campuses, retail plazas — are the sweet spot: one mobilization, every building cleared, one report. Spring and late-fall service windows keep drains open ahead of melt and leaf load, and standing contracts guarantee a slot before freeze-up — the single most common cause of commercial ice damming in Canadian buildings."
+      }
+    ]
+  }
+]

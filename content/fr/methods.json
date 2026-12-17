@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Échafaudage",
+    "costMultiplier": 1,
+    "timeMultiplier": 1,
+    "risk": "Élevé",
+    "color": "bg-red-ca"
+  },
+  {
+    "name": "Accès par corde",
+    "costMultiplier": 0.65,
+    "timeMultiplier": 0.7,
+    "risk": "Très élevé",
+    "color": "bg-signal"
+  },
+  {
+    "name": "Nacelle suspendue",
+    "costMultiplier": 0.8,
+    "timeMultiplier": 0.85,
+    "risk": "Élevé",
+    "color": "bg-gold"
+  },
+  {
+    "name": "Nettoyage par drone",
+    "costMultiplier": 0.38,
+    "timeMultiplier": 0.2,
+    "risk": "Minimal",
+    "color": "bg-sky-electric"
+  }
+]

@@ -1,0 +1,17 @@
+url,lang,label,value
+https://dronecleaning.ca/fr/technologie,fr,Temps de vol,35-45 min
+https://dronecleaning.ca/fr/technologie,fr,Capacité de charge,Jusqu'à 25 kg
+https://dronecleaning.ca/fr/technologie,fr,Altitude max,120m AGL
+https://dronecleaning.ca/fr/technologie,fr,Plage de pulvérisation,0-3 000 PSI
+https://dronecleaning.ca/fr/technologie,fr,Réservoir d'eau,15L embarqué
+https://dronecleaning.ca/fr/technologie,fr,Tolérance au vent,Jusqu'à 40 km/h
+https://dronecleaning.ca/fr/technologie,fr,Temp. d'opération,-10°C à 45°C
+https://dronecleaning.ca/fr/technologie,fr,Détection d'obstacles,LiDAR 360°
+https://dronecleaning.ca/technology,en,Flight Time,35-45 min
+https://dronecleaning.ca/technology,en,Payload Capacity,Up to 25 kg
+https://dronecleaning.ca/technology,en,Max Altitude,120m AGL
+https://dronecleaning.ca/technology,en,Spray Range,"0-3,000 PSI"
+https://dronecleaning.ca/technology,en,Water Tank,15L onboard
+https://dronecleaning.ca/technology,en,Wind Tolerance,Up to 40 km/h
+https://dronecleaning.ca/technology,en,Operating Temp,-10°C to 45°C
+https://dronecleaning.ca/technology,en,Obstacle Detection,360° LiDAR

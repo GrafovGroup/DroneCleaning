@@ -1,0 +1,50 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Drone Pressure Washing in Ottawa",
+      "description": "Commercial drone pressure washing in Ottawa, Ontario, Canada.",
+      "url": "https://dronecleaning.ca/services/pressure-washing/ottawa",
+      "serviceType": "Drone Pressure Washing in Ottawa",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "en-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dronecleaning.ca"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://dronecleaning.ca/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pressure Washing",
+          "item": "https://dronecleaning.ca/services/pressure-washing"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Ottawa",
+          "item": "https://dronecleaning.ca/services/pressure-washing/ottawa"
+        }
+      ]
+    }
+  ]
+]

@@ -1,0 +1,427 @@
+[
+  {
+    "slug": "toronto",
+    "name": "Toronto",
+    "province": "Ontario",
+    "tagline": "Nettoyage par drone pour la plus grande ville du Canada",
+    "description": "Avec plus de 2 000 gratte-ciel, Toronto est la capitale des condos en Amérique du Nord. Notre flotte de drones est conçue pour l'envergure et la densité du Grand Toronto.",
+    "image": "/images/2665834.webp",
+    "stats": {
+      "buildings": "2 000+",
+      "condos": "800+",
+      "cranes": "200+"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "condos": "Condos",
+      "cranes": "Grues"
+    },
+    "highlights": [
+      "Tours de verre du quartier financier",
+      "Condos de CityPlace et Harbourfront",
+      "Installations solaires de Scarborough",
+      "Bâtiments patrimoniaux du Distillery District"
+    ],
+    "about": "Le marché du nettoyage extérieur de Toronto est le plus grand au Canada et le plus difficile à servir traditionnellement : les permis de plateforme suspendue s'étirent sur des semaines et les fermetures de voie du centre-ville excluent les petits mandats. Le nettoyage de vitres par drone change le calcul pour les tours de verre du quartier financier et les canyons de condos de CityPlace — lavages à l'eau purifiée depuis le sol, planifiés de nuit, sans palissade de trottoir. L'hiver est le moteur : six mois de sel routier laissent un film visible jusqu'au dixième étage, et le nettoyage de façade printanier par drone est devenu la remise à neuf standard des propriétés de catégorie A. L'échelle du Grand Toronto favorise aussi les portefeuilles : une douzaine de tours sur un seul contrat, avec documentation vidéo par immeuble."
+  },
+  {
+    "slug": "vancouver",
+    "name": "Vancouver",
+    "province": "Colombie-Britannique",
+    "tagline": "Une vue cristalline sur les montagnes",
+    "description": "Les tours de verre de Vancouver, avec les montagnes et l'océan en toile de fond, exigent des extérieurs impeccables. De plus, la fumée des feux de forêt et la pluie laissent des résidus que les drones nettoient efficacement.",
+    "image": "/images/4120126.webp",
+    "stats": {
+      "buildings": "650+",
+      "condos": "400+",
+      "solar": "5 000+"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "condos": "Condos",
+      "solar": "Panneaux solaires"
+    },
+    "highlights": [
+      "Tours de Coal Harbour et Yaletown",
+      "Bâtiments du campus UBC",
+      "Condos de la Rive-Nord",
+      "Nettoyage des cendres de feux de forêt"
+    ],
+    "about": "Vancouver est peut-être le meilleur marché canadien du nettoyage par drone au mètre carré de verre. Le parc de tours est massivement en mur-rideau, le climat permet de voler à l'année, et deux facteurs locaux salissent les façades sans arrêt : la pluie hivernale qui laisse des traces minérales sur chaque vitre, et la fumée des feux de forêt de fin d'été qui dépose des cendres que la pluie ordinaire ne rince pas. Le nettoyage de vitres par drone règle les deux avec des lavages à l'eau purifiée qui laissent le verre de Coal Harbour et Yaletown réellement clair. Les condos de la Rive-Nord ajoutent les algues des élévations ombragées — réglées par lavage doux à un prix qu'aucune équipe sur cordes ne peut égaler. Au-dessus de la digue piétonne dense, l'opération au sol est simplement la réponse évidente."
+  },
+  {
+    "slug": "calgary",
+    "name": "Calgary",
+    "province": "Alberta",
+    "tagline": "Le secteur énergétique rencontre la technologie propre",
+    "description": "L'infrastructure du secteur énergétique de Calgary et son horizon en croissance créent une demande massive pour le nettoyage par drone — des tours du centre-ville aux installations industrielles.",
+    "image": "/images/26821791.webp",
+    "stats": {
+      "buildings": "300+",
+      "industrial": "500+",
+      "solar": "10 000+"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "industrial": "Industriels",
+      "solar": "Panneaux solaires"
+    },
+    "highlights": [
+      "Tours de bureaux du centre-ville",
+      "Installations industrielles et énergétiques",
+      "Entretien de fermes solaires en Alberta",
+      "Nettoyage de nouveaux développements"
+    ],
+    "about": "La demande de Calgary se divise en trois, et les drones servent les trois. Au centre-ville, les tours du secteur de l'énergie ont besoin d'un lavage de vitres et de façade qui ne ferme pas les trottoirs de Stephen Avenue. En périphérie industrielle, les installations de transformation exigent un lavage à pression documenté à des hauteurs qu'aucune nacelle n'atteint économiquement. Et dans la ceinture la plus ensoleillée du sud de l'Alberta, les parcs solaires perdent un rendement mesurable à la poussière des Prairies — le lavage doux par drone le récupère en quelques jours. Les cycles de chinook sont le problème propre à Calgary : les écarts gel-dégel poussent l'efflorescence dans la maçonnerie et strient le verre d'eau de fonte plusieurs fois par hiver. Un contrat d'entretien par drone suit ce cycle à un coût impossible pour l'accès par cordes."
+  },
+  {
+    "slug": "ottawa",
+    "name": "Ottawa",
+    "province": "Ontario",
+    "tagline": "La capitale nationale, impeccablement entretenue",
+    "description": "Bâtiments gouvernementaux, ambassades et architecture patrimoniale — Ottawa exige un nettoyage de précision qui respecte les structures modernes et historiques.",
+    "image": "/images/1045915.webp",
+    "stats": {
+      "buildings": "200+",
+      "government": "150+",
+      "heritage": "100+"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "government": "Gouvernementaux",
+      "heritage": "Patrimoniaux"
+    },
+    "highlights": [
+      "Parlement et bâtiments gouvernementaux",
+      "Rangée des ambassades",
+      "Campus technologique de Kanata",
+      "Patrimoine du marché By"
+    ],
+    "about": "Le parc immobilier d'Ottawa ne ressemble à aucun autre : campus fédéraux, ambassades aux périmètres de sécurité, et pierre patrimoniale de la Colline du Parlement au marché By. Le nettoyage par drone épouse chaque contrainte. Les installations gouvernementales reçoivent un travail extérieur documenté sans accréditations d'équipes — un opérateur au sol et un journal de vol vérifiable. Le calcaire patrimonial reçoit un lavage doux de qualité conservation sans boulons d'ancrage dans une maçonnerie de 150 ans. Les campus technologiques de Kanata reçoivent le nettoyage de vitres commercial sur horaire de banlieue. Le climat ajoute le film de sel ontarien et l'humidité du canal qui nourrit les algues des élévations nord. Les lavages printaniers par drone sont devenus la remise à zéro fiable, sans échafaudage dans des paysages de rue étroitement contrôlés."
+  },
+  {
+    "slug": "montreal",
+    "name": "Montréal",
+    "province": "Québec",
+    "tagline": "L'innovation rencontre le patrimoine dans la métropole du Québec",
+    "description": "Montréal mélange l'architecture de pierre historique avec les tours de verre modernes. Nos drones gèrent les deux avec des programmes de nettoyage spécifiques à chaque surface.",
+    "image": "/images/5971175.webp",
+    "stats": {
+      "buildings": "500+",
+      "heritage": "200+",
+      "condos": "300+"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "heritage": "Patrimoniaux",
+      "condos": "Condos"
+    },
+    "highlights": [
+      "Nouveaux développements de Griffintown",
+      "Patrimoine du Vieux-Montréal",
+      "Tours de bureaux du centre-ville",
+      "Secteur du Stade olympique"
+    ],
+    "about": "Les façades de Montréal racontent deux histoires — les walk-ups en pierre grise et le patrimoine du Vieux-Port d'un côté, le boom de condos de verre de Griffintown de l'autre — et le drone sert les deux sans toucher ni l'une ni l'autre. Le lavage doux soulève un siècle de croûte de pollution du calcaire avec une chimie appropriée à la conservation, pendant que le lavage de vitres à l'eau purifiée garde les nouvelles tours du corridor Bonaventure sans traces. Les hivers montréalais sont les plus durs pour les façades des grandes villes canadiennes : cinq mois d'embruns salins, un gel-dégel qui pousse l'efflorescence dans les joints, et des barrages de glace qui bloquent les gouttières des plex. Le dégagement de gouttières par drone et les remises à neuf printanières trouvent preneurs rapidement — et chaque rapport d'inspection est livré en français d'abord."
+  },
+  {
+    "slug": "edmonton",
+    "name": "Edmonton",
+    "province": "Alberta",
+    "tagline": "Nettoyer la capitale, du quartier ICE jusqu'au ciel",
+    "description": "Le centre-ville d'Edmonton s'est transformé autour du quartier ICE et d'une vague de nouvelles tours. Combiné à l'un des plus longs hivers du Canada, cela laisse sel et saleté de gel-dégel que les drones retirent du verre et du revêtement sans nacelle.",
+    "image": "/images/cities/edmonton.webp",
+    "stats": {
+      "buildings": "250+",
+      "towers": "40+",
+      "winterDays": "180+"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "towers": "Tours",
+      "winterDays": "Jours d'hiver"
+    },
+    "highlights": [
+      "Quartier ICE et tours Rogers Place",
+      "Noyau de bureaux du centre-ville",
+      "Campus de l'Université de l'Alberta",
+      "Condos en hauteur de la vallée"
+    ],
+    "about": "Edmonton conjugue le plus long hiver punisseur de façades au Canada avec un centre-ville reconstruit autour du quartier ICE — du verre neuf qui montre chaque trace de six mois de sel et de gravier. Le nettoyage de vitres par drone offre aux tours voisines de Rogers Place une remise à neuf printanière sans plateformes gréées à moins vingt; les drones attendent simplement la fenêtre et volent. Au nord de la rivière, la ceinture industrielle exige un lavage à pression documenté à des hauteurs où la location de nacelle dévore le budget. L'angle solaire nordique rend la flotte solaire croissante particulièrement sensible à l'encrassement — la lumière rasante amplifie la pénalité de chaque couche de poussière. La saison de nettoyage étant courte, la vitesse par immeuble décide — exactement l'avantage du drone."
+  },
+  {
+    "slug": "winnipeg",
+    "name": "Winnipeg",
+    "province": "Manitoba",
+    "tagline": "Capitale des Prairies, entretien de carrefour",
+    "description": "Centre économique du Manitoba, Winnipeg marie un Exchange District historique à des tours modernes au centre-ville. Les écarts de température extrêmes des Prairies encrassent les façades de saleté et de sel, et les drones les nettoient plus vite qu'une plateforme suspendue.",
+    "image": "/images/cities/winnipeg.webp",
+    "stats": {
+      "buildings": "200+",
+      "heritage": "150+",
+      "tempSwing": "70°C"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "heritage": "Patrimoniaux",
+      "tempSwing": "Amplitude"
+    },
+    "highlights": [
+      "Pierre patrimoniale de l'Exchange District",
+      "Centre-ville et True North Square",
+      "Secteur commercial de Polo Park",
+      "Bâtiments de l'Université du Manitoba"
+    ],
+    "about": "L'amplitude annuelle de 70 degrés de Winnipeg est l'environnement de façade le plus dur du Canada urbain : contraction du grand froid, humidité des crues printanières et poussière des Prairies dans les mêmes douze mois. La brique patrimoniale de l'Exchange District — l'un des quartiers d'entrepôts les mieux préservés d'Amérique du Nord — exige un nettoyage qui respecte le mortier de chaux fragile, précisément ce que livre le lavage doux par drone sans aucun contact mécanique. Au centre-ville, le verre neuf de True North Square rejoint des décennies de mur-rideau qui strient tous sous le sel. Le nettoyage par drone comprime toute la remise à neuf printanière dans la courte saison entre le dégel et les orages d'été. Le vent légendaire de Portage et Main ralentit notoirement les plateformes suspendues; les opérations au sol s'en moquent."
+  },
+  {
+    "slug": "hamilton",
+    "name": "Hamilton",
+    "province": "Ontario",
+    "tagline": "Ville de l'acier, surfaces impeccables",
+    "description": "Hamilton conjugue un marché résidentiel en hauteur en plein essor et l'un des fronts industriels les plus denses du Canada. Les particules industrielles se déposent vite sur le verre, ce qui rend le nettoyage régulier de façade et de vitres par drone particulièrement utile.",
+    "image": "/images/cities/hamilton.webp",
+    "stats": {
+      "buildings": "180+",
+      "industrial": "300+",
+      "condos": "120+"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "industrial": "Industriels",
+      "condos": "Condos"
+    },
+    "highlights": [
+      "Tours du centre-ville",
+      "Installations industrielles du Bayfront",
+      "Campus de l'Université McMaster",
+      "Condos en bordure de l'escarpement"
+    ],
+    "about": "L'air de Hamilton agit sur les façades plus que presque partout au Canada : la production active d'acier signifie des particules qui se lient au verre et au revêtement en quelques mois. Le nettoyage de façade et de vitres par drone transforme cette dépense périodique en entretien de routine — des lavages réguliers à l'eau purifiée empêchent le film de durcir. Le boom de tours du centre-ville le long de Main et King ajoute du verre neuf, pendant que le campus McMaster et les employeurs industriels du Bayfront exigent un lavage extérieur documenté à l'échelle industrielle. L'escarpement divise la météo de la ville, et les immeubles du sommet prennent un surplus de grime portée par le vent. Avec l'accès des nacelles contraint dans les rues victoriennes serrées de la ville basse, le drone est souvent la seule méthode qui ne ferme pas une voie."
+  },
+  {
+    "slug": "quebec-city",
+    "name": "Québec",
+    "province": "Québec",
+    "tagline": "La pierre patrimoniale rencontre l'accès moderne",
+    "description": "Le Vieux-Québec, classé par l'UNESCO, exige un nettoyage doux et précis d'une pierre centenaire, tandis que le secteur Sainte-Foy ajoute des tours de verre modernes. Les drones gèrent les deux, et les durs hivers du Saint-Laurent rendent le nettoyage printanier quasi universel.",
+    "image": "/images/cities/quebec-city.webp",
+    "stats": {
+      "buildings": "160+",
+      "heritage": "300+",
+      "towers": "30+"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "heritage": "Patrimoniaux",
+      "towers": "Tours"
+    },
+    "highlights": [
+      "Patrimoine UNESCO du Vieux-Québec",
+      "Tours de verre de Sainte-Foy",
+      "Secteur de la colline parlementaire",
+      "Redéveloppement de Saint-Roch"
+    ],
+    "about": "Québec est l'environnement de nettoyage le plus difficile à servir conventionnellement au pays : un Vieux-Québec classé UNESCO où les cicatrices d'échafaudage sont inacceptables, des remparts et des toits de cuivre à forte pente qu'aucune nacelle n'approche, et un climat qui martèle le tout de gel-dégel et de cinq mois de sel. Le lavage doux par drone semble fait pour ce marché — chimie de qualité conservation appliquée à basse pression, zéro ancrage dans une maçonnerie de 400 ans, documentation passe par passe pour les autorités patrimoniales. Hors les murs, les tours modernes de Sainte-Foy et les parcs commerciaux de Lebourgneuf reçoivent les programmes standards, livrés en français avec les soumissions et rapports attendus. L'économie touristique donne ici une valeur de revenu directe à la propreté : les façades sont le produit."
+  },
+  {
+    "slug": "halifax",
+    "name": "Halifax",
+    "province": "Nouvelle-Écosse",
+    "tagline": "Air salin de l'Atlantique, verre immaculé",
+    "description": "La silhouette du centre-ville de Halifax s'est densifiée de nouvelles tours le long du port, mais les embruns salins et le brouillard de l'Atlantique laissent un film tenace. Les drones nettoient façades et condos du port sans le gréement que le vent côtier rend dangereux.",
+    "image": "/images/cities/halifax.webp",
+    "stats": {
+      "buildings": "150+",
+      "condos": "90+",
+      "saltExposure": "Élevée"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "condos": "Condos",
+      "saltExposure": "Exposition au sel"
+    },
+    "highlights": [
+      "Tours du centre-ville et du port",
+      "Bâtiments de l'Université Dalhousie",
+      "Condos de Bedford et Dartmouth",
+      "Quartier des Historic Properties"
+    ],
+    "about": "Les façades de Halifax combattent l'Atlantique lui-même : le brouillard salin monte du port à l'année, liant au verre, au métal et à la pierre un film corrosif que les villes intérieures ne voient jamais. Le nettoyage de vitres et de façade par drone brise le cycle avec des lavages fréquents et abordables à l'eau purifiée — la seule façon économique de garder les tours du port et le nouveau quartier Queen's Marque réellement clairs. Le vent est le deuxième facteur : les équipes sur cordes perdent des semaines entières aux rafales que les opérations au sol contournent simplement. Le campus de Dalhousie, les bâtiments administratifs de l'arsenal naval et le parc de condos du bassin de Bedford complètent le marché. La saison des ouragans ajoute un créneau précis — des vols d'inspection post-tempête qui documentent les dommages pour les assureurs pendant que le nettoyage est en cours."
+  },
+  {
+    "slug": "saskatoon",
+    "name": "Saskatoon",
+    "province": "Saskatchewan",
+    "tagline": "Ville des ponts, horizons dégagés",
+    "description": "Le centre-ville en croissance de Saskatoon et les développements riverains se trouvent sous l'un des ciels les plus lumineux du Canada et de fortes charges de poussière des Prairies. Le nettoyage de vitres et de panneaux solaires par drone maintient le rendement.",
+    "image": "/images/cities/saskatoon.webp",
+    "stats": {
+      "buildings": "120+",
+      "solar": "8 000+",
+      "towers": "25+"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "solar": "Solaire",
+      "towers": "Tours"
+    },
+    "highlights": [
+      "Tours riveraines du centre-ville",
+      "Campus de l'Université de la Saskatchewan",
+      "Parcs solaires de la Saskatchewan",
+      "Développements de River Landing"
+    ],
+    "about": "Saskatoon combine le ciel le plus lumineux du Canada avec son air le plus poussiéreux — l'agriculture des Prairies entoure la ville, et chaque champ labouré envoie du sol sur le verre et les panneaux solaires. Le drone répond aux deux moitiés : le lavage de vitres à l'eau purifiée garde les nouvelles tours de River Landing claires, pendant que les programmes solaires en lavage doux récupèrent le rendement que la poussière vole aux parcs en croissance rapide de la province. Le corridor de la rivière Saskatchewan Sud ajoute des bandes d'humidité qui nourrissent les algues, et les bâtiments de pierre de l'université exigent un traitement sensible à la conservation. La saison étant comprimée — du vrai hiver au vrai été en quelques semaines — l'avantage du drone est le débit : un immeuble complet en une journée, un parc solaire en deux."
+  },
+  {
+    "slug": "mississauga",
+    "name": "Mississauga",
+    "province": "Ontario",
+    "tagline": "Silhouette de Square One, propre par drone",
+    "description": "Le centre-ville de Mississauga autour de Square One est devenu l'une des silhouettes de condos à plus forte croissance au Canada, ancrée par les tours Absolute. Cette densité de tours de verre alimente une demande constante de nettoyage de vitres et de façade par drone.",
+    "image": "/images/cities/mississauga.webp",
+    "stats": {
+      "buildings": "300+",
+      "condos": "200+",
+      "corporate": "400+"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "condos": "Condos",
+      "corporate": "Sièges sociaux"
+    },
+    "highlights": [
+      "Square One et tours Absolute",
+      "Campus corporatifs près de l'aéroport",
+      "Condos riverains de Port Credit",
+      "Quartier d'affaires Heartland"
+    ],
+    "about": "Le centre de Mississauga s'est donné une silhouette en quinze ans — les courbes des tours Absolute, l'anneau de condos de Square One et une ceinture corporative le long des autoroutes 401 et 403 qui loge plus de sièges sociaux que la plupart des provinces. Tout cela est en verre, et tout cela strie sous les hivers du Grand Toronto. Le nettoyage de vitres par drone sert les conseils de copropriété et les campus corporatifs à 40 à 60 % sous les soumissions de plateforme — avec l'avantage que les façades courbes comme les Absolute, cauchemar de gréement, sont triviales pour une plateforme volante. La proximité de l'aéroport compte : nos opérateurs coordonnent les autorisations NAV CANADA pour travailler dans la zone de contrôle de Pearson, une compétence que la plupart des services de drones n'offrent pas."
+  },
+  {
+    "slug": "victoria",
+    "name": "Victoria",
+    "province": "Colombie-Britannique",
+    "tagline": "Ville-jardin, port scintillant",
+    "description": "Victoria mêle les repères patrimoniaux du port intérieur à une vague de nouveaux condos au centre-ville. Le climat marin couvre verre et pierre de sel et d'algues, et les drones nettoient les façades patrimoniales délicates comme les tours modernes sans échafaudage.",
+    "image": "/images/cities/victoria.webp",
+    "stats": {
+      "buildings": "130+",
+      "heritage": "120+",
+      "condos": "110+"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "heritage": "Patrimoniaux",
+      "condos": "Condos"
+    },
+    "highlights": [
+      "Repères patrimoniaux du port intérieur",
+      "Tours de condos du centre-ville",
+      "Secteur de l'Assemblée législative",
+      "Bâtiments d'Oak Bay et Uptown"
+    ],
+    "about": "Le climat marin de Victoria ne gèle jamais mais ne sèche jamais : mousse, algues et lichen colonisent chaque surface ombragée, et l'air salin filme le verre du port intérieur à l'année. Le lavage doux par drone est la réponse douce pour une ville au parc patrimonial — le corridor de l'Empress, le secteur de l'Assemblée législative et les façades du Vieux-Quartier reçoivent un traitement de qualité conservation sans échafaudage dans les lignes de vue touristiques. Les nouvelles tours de condos ajoutent la demande standard de lavage de vitres, pendant que le parc commercial d'Oak Bay et d'Uptown alimente les rondes de portefeuille. L'économie locale favorise les drones : le bassin de main-d'œuvre sur cordes est petit et cher, rendant l'opération au sol compétitive avant même l'argument de sécurité. Le vol à l'année signifie des contrats sur douze mois, pas huit."
+  },
+  {
+    "slug": "regina",
+    "name": "Regina",
+    "province": "Saskatchewan",
+    "tagline": "Ville reine, polie et éclatante",
+    "description": "Le noyau compact du centre-ville de Regina et le secteur gouvernemental subissent une forte poussière des Prairies et la saleté d'hivers extrêmes. Le nettoyage par drone garde tours de bureaux, district législatif et installations solaires dégagés avec un minimum de perturbation.",
+    "image": "/images/cities/regina.webp",
+    "stats": {
+      "buildings": "110+",
+      "government": "80+",
+      "solar": "6 000+"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "government": "Gouvernementaux",
+      "solar": "Solaire"
+    },
+    "highlights": [
+      "Tours de bureaux du centre-ville",
+      "Secteur de l'édifice législatif",
+      "Campus de l'Université de Regina",
+      "Parcs solaires de la Saskatchewan"
+    ],
+    "about": "Le centre-ville compact de Regina et le secteur gouvernemental sont exposés à la prairie ouverte : la poussière arrive à l'horizontale, le gravier hivernal s'accumule cinq mois, et les écarts de température fissurent et strient tout. Le nettoyage de vitres par drone donne au noyau de bureaux et au district législatif une remise à neuf printanière rapide, pendant que les programmes documentés de lavage doux servent la capacité solaire croissante que les heures d'ensoleillement de la Saskatchewan rendent inhabituellement productive — et inhabituellement sensible à l'encrassement. Les bâtiments institutionnels du centre Wascana exigent l'approche sans échafaudage qui garde les perspectives du parc dégagées. Le marché récompense l'efficacité : peu d'immeubles hauts et une saison courte signifient qu'une équipe de drones peut servir tout le noyau dans une fenêtre que les méthodes traditionnelles ne peuvent égaler."
+  },
+  {
+    "slug": "st-johns",
+    "name": "St. John's",
+    "province": "Terre-Neuve-et-Labrador",
+    "tagline": "Ville la plus à l'est, l'usure en moins",
+    "description": "St. John's affronte parmi les conditions les plus rudes d'Amérique du Nord — pluie battante, brouillard et sel de l'Atlantique qui martèlent chaque façade. Les drones nettoient les immeubles du centre-ville et du port sans le gréement que le vent notoire de la ville rend dangereux.",
+    "image": "/images/cities/st-johns.webp",
+    "stats": {
+      "buildings": "90+",
+      "windDays": "110+",
+      "saltExposure": "Sévère"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "windDays": "Jours venteux",
+      "saltExposure": "Exposition au sel"
+    },
+    "highlights": [
+      "Tours du centre-ville et du port",
+      "Campus de l'Université Memorial",
+      "Quartier historique de Water Street",
+      "Immeubles commerciaux de l'East End"
+    ],
+    "about": "La météo de St. John's est le cas extrême du nettoyage extérieur au Canada : le plus de brouillard, le plus de cycles gel-dégel et le plus de vent de toutes les grandes villes, avec du sel atlantique dans tout. Le travail sur cordes et plateformes y perd plus de jours que partout — ce qui rend le nettoyage par drone au sol moins une innovation qu'une nécessité. Les lavages à l'eau purifiée gardent le verre du centre-ville et du port clair entre les cycles de brouillard; le lavage doux dégage la croissance biologique que le climat humide nourrit sur chaque mur orienté nord. Les rangées patrimoniales de Water Street reçoivent un soin de qualité conservation, le campus de Memorial ajoute l'échelle institutionnelle, et le parc de bureaux de l'énergie extracôtière exige une documentation corporative. Quand la fenêtre météo s'ouvre, les drones l'utilisent en entier — aucune journée perdue au gréement."
+  },
+  {
+    "slug": "moncton",
+    "name": "Moncton",
+    "province": "Nouveau-Brunswick",
+    "tagline": "Carrefour des Maritimes",
+    "description": "Moncton est le moteur commercial des Maritimes, avec un centre-ville en hausse constante et d'importants corridors commerciaux et corporatifs. L'humidité de l'Atlantique et le sel d'hiver rendent le nettoyage régulier de façade et de vitres par drone tout indiqué.",
+    "image": "/images/cities/moncton.webp",
+    "stats": {
+      "buildings": "100+",
+      "corporate": "200+",
+      "condos": "60+"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "corporate": "Sièges sociaux",
+      "condos": "Condos"
+    },
+    "highlights": [
+      "Noyau commercial du centre-ville",
+      "Campus de l'Université de Moncton",
+      "Secteur commercial de Champlain Place",
+      "Développements riverains"
+    ],
+    "about": "Moncton est le moteur logistique des Maritimes, et son parc immobilier le montre : centres de distribution le long de la Transcanadienne, un centre-ville en montée autour de l'Avenir Centre et des corridors commerciaux jusqu'à Dieppe. Le nettoyage par drone sert tout le mélange — lavage industriel documenté pour la ceinture d'entrepôts, programmes de vitres et de façade pour les nouvelles tours du centre-ville, et prestation bilingue qui compte dans la ville la plus bilingue du Canada. L'humidité atlantique nourrit les algues agressivement, et les embruns salins des autoroutes filment chaque façade riveraine. Le corridor du mascaret de la Petitcodiac ajoute une exposition au vent qui complique le travail en nacelle. Pour les propriétaires de portefeuilles à travers les Maritimes, la position centrale de Moncton en fait le pivot naturel des rondes multi-villes."
+  },
+  {
+    "slug": "charlottetown",
+    "name": "Charlottetown",
+    "province": "Île-du-Prince-Édouard",
+    "tagline": "Berceau de la Confédération, gardé impeccable",
+    "description": "Charlottetown allie une architecture patrimoniale chérie à un secteur touristique et commercial en croissance. L'air salin de l'île et une saison estivale active rendent le nettoyage doux et précis par drone idéal pour les façades historiques et les repères civiques.",
+    "image": "/images/cities/charlottetown.webp",
+    "stats": {
+      "buildings": "70+",
+      "heritage": "90+",
+      "saltExposure": "Élevée"
+    },
+    "statsLabels": {
+      "buildings": "Immeubles",
+      "heritage": "Patrimoniaux",
+      "saltExposure": "Exposition au sel"
+    },
+    "highlights": [
+      "Centre-ville historique et Province House",
+      "Secteur riverain et marina",
+      "Bâtiments de l'Université de l'Î.-P.-É.",
+      "Façades patrimoniales de Victoria Row"
+    ],
+    "about": "L'économie de Charlottetown, c'est son apparence : une capitale patrimoniale dont les façades de Victoria Row, le secteur de Province House et le front de mer sont le produit que les touristes viennent voir. Le lavage doux par drone garde ce produit propre sans échafaudage devant — chimie appropriée à la conservation sur le grès et la brique de l'Île, zéro ancrage, et travail planifié autour des escales de croisière. L'air salin est la constante : le port filme le verre et le métal à l'année, et la poussière rouge de l'Î.-P.-É. ajoute sa signature après chaque semaine sèche. Le campus de l'UPEI, le parc hôtelier croissant et les édifices gouvernementaux complètent un marché compact qu'une équipe de drones peut servir entièrement en courtes mobilisations — l'économie qui rend le nettoyage extérieur professionnel viable à l'échelle de l'Île."
+  }
+]

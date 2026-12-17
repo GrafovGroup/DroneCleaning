@@ -1,0 +1,21 @@
+url,canonical,lang,service,clientRecognizes,preselectedLabel,sameHTMLAsBase
+https://dronecleaning.ca/fr/soumission?service=building-facade,https://dronecleaning.ca/fr/soumission,fr,building-facade,True,Façade d'immeuble,True
+https://dronecleaning.ca/fr/soumission?service=facade-immeuble,https://dronecleaning.ca/fr/soumission,fr,facade-immeuble,False,,True
+https://dronecleaning.ca/fr/soumission?service=gutter-cleaning,https://dronecleaning.ca/fr/soumission,fr,gutter-cleaning,True,Gouttières,True
+https://dronecleaning.ca/fr/soumission?service=lavage-pression,https://dronecleaning.ca/fr/soumission,fr,lavage-pression,False,,True
+https://dronecleaning.ca/fr/soumission?service=multiple-services,https://dronecleaning.ca/fr/soumission,fr,multiple-services,True,Services multiples,True
+https://dronecleaning.ca/fr/soumission?service=nettoyage-gouttieres,https://dronecleaning.ca/fr/soumission,fr,nettoyage-gouttieres,False,,True
+https://dronecleaning.ca/fr/soumission?service=nettoyage-panneaux-solaires,https://dronecleaning.ca/fr/soumission,fr,nettoyage-panneaux-solaires,False,,True
+https://dronecleaning.ca/fr/soumission?service=nettoyage-toiture,https://dronecleaning.ca/fr/soumission,fr,nettoyage-toiture,False,,True
+https://dronecleaning.ca/fr/soumission?service=nettoyage-vitres,https://dronecleaning.ca/fr/soumission,fr,nettoyage-vitres,False,,True
+https://dronecleaning.ca/fr/soumission?service=pressure-washing,https://dronecleaning.ca/fr/soumission,fr,pressure-washing,True,Lavage à pression,True
+https://dronecleaning.ca/fr/soumission?service=roof-cleaning,https://dronecleaning.ca/fr/soumission,fr,roof-cleaning,True,Nettoyage de toiture,True
+https://dronecleaning.ca/fr/soumission?service=solar-panel-cleaning,https://dronecleaning.ca/fr/soumission,fr,solar-panel-cleaning,True,Panneaux solaires,True
+https://dronecleaning.ca/fr/soumission?service=window-cleaning,https://dronecleaning.ca/fr/soumission,fr,window-cleaning,True,Nettoyage de vitres,True
+https://dronecleaning.ca/get-a-quote?service=building-facade,https://dronecleaning.ca/get-a-quote,en,building-facade,True,Building Facade,True
+https://dronecleaning.ca/get-a-quote?service=gutter-cleaning,https://dronecleaning.ca/get-a-quote,en,gutter-cleaning,True,Gutter Cleaning,True
+https://dronecleaning.ca/get-a-quote?service=multiple-services,https://dronecleaning.ca/get-a-quote,en,multiple-services,True,Multiple Services,True
+https://dronecleaning.ca/get-a-quote?service=pressure-washing,https://dronecleaning.ca/get-a-quote,en,pressure-washing,True,Pressure Washing,True
+https://dronecleaning.ca/get-a-quote?service=roof-cleaning,https://dronecleaning.ca/get-a-quote,en,roof-cleaning,True,Roof Cleaning,True
+https://dronecleaning.ca/get-a-quote?service=solar-panel-cleaning,https://dronecleaning.ca/get-a-quote,en,solar-panel-cleaning,True,Solar Panel Cleaning,True
+https://dronecleaning.ca/get-a-quote?service=window-cleaning,https://dronecleaning.ca/get-a-quote,en,window-cleaning,True,Window Cleaning,True

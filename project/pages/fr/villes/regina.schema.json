@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Regina",
+      "description": "Le noyau compact du centre-ville de Regina et le secteur gouvernemental subissent une forte poussière des Prairies et la saleté d'hivers extrêmes. Le nettoyage par drone garde tours de bureaux, district législatif et installations solaires dégagés avec un minimum de perturbation.",
+      "url": "https://dronecleaning.ca/fr/villes/regina",
+      "serviceType": "Nettoyage par drone — Regina",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Villes",
+          "item": "https://dronecleaning.ca/fr/villes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Regina",
+          "item": "https://dronecleaning.ca/fr/villes/regina"
+        }
+      ]
+    }
+  ]
+]

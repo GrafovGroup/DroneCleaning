@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Montréal",
+      "description": "Montréal mélange l'architecture de pierre historique avec les tours de verre modernes. Nos drones gèrent les deux avec des programmes de nettoyage spécifiques à chaque surface.",
+      "url": "https://dronecleaning.ca/fr/villes/montreal",
+      "serviceType": "Nettoyage par drone — Montréal",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Villes",
+          "item": "https://dronecleaning.ca/fr/villes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Montréal",
+          "item": "https://dronecleaning.ca/fr/villes/montreal"
+        }
+      ]
+    }
+  ]
+]

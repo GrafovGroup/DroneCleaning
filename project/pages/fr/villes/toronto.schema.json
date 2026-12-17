@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Toronto",
+      "description": "Avec plus de 2 000 gratte-ciel, Toronto est la capitale des condos en Amérique du Nord. Notre flotte de drones est conçue pour l'envergure et la densité du Grand Toronto.",
+      "url": "https://dronecleaning.ca/fr/villes/toronto",
+      "serviceType": "Nettoyage par drone — Toronto",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Villes",
+          "item": "https://dronecleaning.ca/fr/villes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Toronto",
+          "item": "https://dronecleaning.ca/fr/villes/toronto"
+        }
+      ]
+    }
+  ]
+]

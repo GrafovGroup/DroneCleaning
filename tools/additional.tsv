@@ -1,0 +1,25 @@
+https://app.wtf.ca/hm-record.js	hm.js lazy replay script (bytes only)
+/services/nettoyage-vitres/toronto	cross-language service path sample
+/fr/services/window-cleaning/toronto	cross-language service path sample
+/services/nettoyage-vitres	cross-language service sample
+/fr/services/window-cleaning	cross-language service sample
+/fr/industries/solar-farms	cross-language industry sample
+/industries/fermes-solaires	cross-language industry sample
+/fr/blogue/how-drone-cleaning-works	cross-language blog sample
+/fr/cities/toronto	cross-language city sample
+/villes/toronto	cross-language city sample
+/fr/get-a-quote	cross-language form sample
+/soumission	cross-language form sample
+/fr/blog	cross-language index sample
+/fr/robots.txt	discovery check
+/fr/sitemap.xml	discovery check
+/fr/llms.txt	discovery check
+/llms-full.md	discovery check
+/sitemap.txt	discovery check
+/apple-touch-icon.png	icon discovery
+/site.webmanifest	icon discovery
+https://www.dronecleaning.ca/robots.txt	mirror check
+https://www.dronecleaning.ca/sitemap.xml	mirror check
+https://www.dronecleaning.ca/llms.txt	mirror check
+/_next/static/JxoJoMZY7_KMerp4R6vtP/_buildManifest.js	Next.js public build manifest
+/_next/static/JxoJoMZY7_KMerp4R6vtP/_ssgManifest.js	Next.js public build manifest

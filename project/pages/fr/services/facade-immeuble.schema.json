@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Nettoyage de façade d'immeuble",
+      "description": "Du béton au revêtement, nos drones éliminent des années de crasse, de taches de pollution et de croissance biologique. Des capteurs avancés cartographient chaque surface pour une couverture complète.",
+      "url": "https://dronecleaning.ca/fr/services/facade-immeuble",
+      "serviceType": "Nettoyage par drone — Nettoyage de façade d'immeuble",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://dronecleaning.ca/fr/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Nettoyage de façade d'immeuble",
+          "item": "https://dronecleaning.ca/fr/services/facade-immeuble"
+        }
+      ]
+    }
+  ]
+]

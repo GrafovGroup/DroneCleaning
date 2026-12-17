@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — St. John's",
+      "description": "St. John's affronte parmi les conditions les plus rudes d'Amérique du Nord — pluie battante, brouillard et sel de l'Atlantique qui martèlent chaque façade. Les drones nettoient les immeubles du centre-ville et du port sans le gréement que le vent notoire de la ville rend dangereux.",
+      "url": "https://dronecleaning.ca/fr/villes/st-johns",
+      "serviceType": "Nettoyage par drone — St. John's",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Villes",
+          "item": "https://dronecleaning.ca/fr/villes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "St. John's",
+          "item": "https://dronecleaning.ca/fr/villes/st-johns"
+        }
+      ]
+    }
+  ]
+]

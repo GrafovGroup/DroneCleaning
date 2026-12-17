@@ -1,0 +1,50 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage de toiture par drone à Calgary",
+      "description": "Nettoyage de toiture commercial par drone à Calgary, Alberta, Canada.",
+      "url": "https://dronecleaning.ca/fr/services/nettoyage-toiture/calgary",
+      "serviceType": "Nettoyage de toiture par drone à Calgary",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://dronecleaning.ca/fr/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Nettoyage de toiture",
+          "item": "https://dronecleaning.ca/fr/services/nettoyage-toiture"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Calgary",
+          "item": "https://dronecleaning.ca/fr/services/nettoyage-toiture/calgary"
+        }
+      ]
+    }
+  ]
+]

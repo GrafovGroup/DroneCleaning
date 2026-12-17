@@ -1,0 +1,214 @@
+[
+  {
+    "slug": "commercial-buildings",
+    "name": "Commercial Buildings",
+    "tagline": "Keep your commercial property gleaming",
+    "description": "Office towers, retail complexes, and mixed-use developments demand pristine exteriors. Our drone fleet handles buildings of any height with zero tenant disruption.",
+    "icon": "commercial-buildings",
+    "image": "/images/3627486.webp",
+    "benefits": [
+      "Zero tenant disruption",
+      "Weekend & off-hours scheduling",
+      "Regular maintenance contracts",
+      "Property value protection"
+    ],
+    "details": [
+      {
+        "h": "Exterior cleaning for office towers and commercial property",
+        "p": "Commercial buildings are where drone cleaning delivers its clearest return. A Class-A office tower needs exterior window cleaning two to four times a year, facade cleaning before lease renewals, and pressure washing at grade — traditionally three vendors, three mobilizations, three rounds of tenant notices. Our drones consolidate all of it: purified-water window washing on the curtain wall, surface-matched facade treatment on the podium, and commercial pressure cleaning on parkade decks, all from the ground, often outside business hours entirely."
+      },
+      {
+        "h": "Zero tenant disruption is the point",
+        "p": "Swing stages block windows for weeks and lobby scaffolds kill retail frontage. Drone operations need no roof rigging and no sidewalk closure — tenants mostly never notice the work happened, which is exactly what property managers want. Buildings from 100,000 to over 1M sq ft run on standing maintenance contracts with documented HD inspection after every visit, feeding directly into BOMA reporting."
+      },
+      {
+        "h": "What portfolio managers should know",
+        "p": "Multi-building portfolios get one mapped profile per asset, so every subsequent clean is faster and priced tighter. Typical savings versus rope access and staging run 40–60% per building per year, and the insurance conversation is shorter when nobody works at height."
+      }
+    ],
+    "windowCleaning": {
+      "h": "Window washing for office and retail glass",
+      "p": "A Class-A office tower needs its glass cleaned two to four times a year. Our drones wash it with purified water, and we schedule the work on weekends and off-hours, so your tenants are not disrupted.",
+      "linkText": "commercial window washing",
+      "cityLabel": "Commercial window cleaning in",
+      "cities": [
+        {
+          "name": "Winnipeg",
+          "href": "/services/window-cleaning/winnipeg"
+        },
+        {
+          "name": "Halifax",
+          "href": "/services/window-cleaning/halifax"
+        },
+        {
+          "name": "Ottawa",
+          "href": "/services/window-cleaning/ottawa"
+        },
+        {
+          "name": "Toronto",
+          "href": "/services/window-cleaning/toronto"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "residential-high-rise",
+    "name": "Residential High-Rise",
+    "tagline": "Condo towers deserve crystal-clear views",
+    "description": "Canada's condo boom means thousands of glass towers need regular cleaning. Drone cleaning is faster, safer, and more affordable than traditional methods.",
+    "icon": "residential-high-rise",
+    "image": "/images/323705.webp",
+    "benefits": [
+      "Strata/condo board friendly",
+      "Transparent pricing per unit",
+      "Seasonal packages available",
+      "Balcony glass included"
+    ],
+    "details": [
+      {
+        "h": "Condo and apartment tower cleaning boards can approve",
+        "p": "Residential high-rise cleaning has a constituency problem: hundreds of owners see every streak and every invoice. Drone window cleaning gives condo boards both — streak-free purified-water results on 20 to 60-storey glass, at 40–60% below the swing-stage quotes that dominate reserve-fund line items. And because the work happens from the ground in days rather than weeks, balconies stay usable and privacy complaints disappear."
+      },
+      {
+        "h": "Balconies, spandrels, and the spring clean",
+        "p": "Canadian residential towers take winter hard: road salt film to the podium, spandrel staining, balcony-glass grime. Our spring program clears all of it in one mobilization — windows, balcony glass, spandrel panels, and entrance canopies — with before/after footage the property manager can circulate to owners."
+      },
+      {
+        "h": "Working with property management",
+        "p": "We schedule around move-ins, window-ledge plantings, and quiet hours; residents get a one-page notice, not a month of scaffold shadow. For management companies running multiple towers, portfolio scheduling puts every building on a predictable exterior-cleaning calendar with a single point of contact."
+      }
+    ],
+    "windowCleaning": {
+      "h": "Window and balcony glass for condo towers",
+      "p": "Your residents get streak-free, purified-water results on every floor, balcony glass included. Our crew works from the ground, with no swing stage hanging outside anyone's window.",
+      "linkText": "window washing for condo towers",
+      "cityLabel": "High-rise window cleaning in",
+      "cities": [
+        {
+          "name": "Winnipeg",
+          "href": "/services/window-cleaning/winnipeg"
+        },
+        {
+          "name": "Halifax",
+          "href": "/services/window-cleaning/halifax"
+        },
+        {
+          "name": "Ottawa",
+          "href": "/services/window-cleaning/ottawa"
+        },
+        {
+          "name": "Toronto",
+          "href": "/services/window-cleaning/toronto"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "solar-farms",
+    "name": "Solar Farms",
+    "tagline": "Scale your solar maintenance with autonomous drones",
+    "description": "Large-scale solar installations can't afford efficiency losses. Our autonomous drone fleet cleans hundreds of panels per hour with GPS-guided precision.",
+    "icon": "solar-farms",
+    "image": "/images/11678747.webp",
+    "benefits": [
+      "GPS-guided autonomous cleaning",
+      "Hundreds of panels per hour",
+      "ROI tracking & reporting",
+      "Quarterly maintenance plans"
+    ],
+    "details": [
+      {
+        "h": "Utility-scale solar cleaning that pays back in output",
+        "p": "A utility-scale solar farm loses revenue invisibly: soiling of just 5% across a 10 MW site is real money every sunny day. Manual washing crews are slow, water-hungry, and hard on panels; racking makes lifts awkward and margins thin. Our drones soft-wash entire arrays with deionized water — no micro-scratching, no walking loads on racking, no crews between rows — restoring measured output typically within 24–48 hours of site arrival."
+      },
+      {
+        "h": "Agricultural dust, pollen, and snow country",
+        "p": "Prairie and rural Ontario installations near gravel roads or tilled fields soil three to four times faster than urban rooftops. We build cleaning cadence from your SCADA soiling data, not a calendar: clean when the derate crosses the threshold where recovered generation outweighs cleaning cost. Post-clean telemetry documents the recovery, closing the loop for asset managers and lenders."
+      },
+      {
+        "h": "O&M integration",
+        "p": "Cleaning flights double as inspection flights — thermal imagery flags hot spots, cracked glass, and failed diodes while we're already on site. One mobilization, two O&M line items closed."
+      }
+    ]
+  },
+  {
+    "slug": "warehouses",
+    "name": "Warehouses & Industrial",
+    "tagline": "Industrial-scale cleaning without downtime",
+    "description": "Warehouses, distribution centres, and manufacturing facilities need regular exterior maintenance. Drones clean massive surfaces without disrupting operations.",
+    "icon": "warehouses",
+    "image": "/images/4481256.webp",
+    "benefits": [
+      "No operational downtime",
+      "Massive surface coverage",
+      "Loading dock & roof cleaning",
+      "Safety compliance maintenance"
+    ],
+    "details": [
+      {
+        "h": "Distribution centres and industrial exteriors at scale",
+        "p": "A modern distribution centre is a kilometre of tilt-up concrete, acres of metal roof, and loading docks that collect diesel film year-round. Cleaning it with lifts means weeks of slow passes; our drones handle industrial pressure washing and exterior building cleaning across the full envelope in days, working over racking yards and truck courts without stopping operations below."
+      },
+      {
+        "h": "Food-grade and audit-ready washdown",
+        "p": "Food and pharma logistics sites need documented exterior washdown for audit trails. Every drone pass is logged and filmed — surface, pressure, solution, timestamp — producing compliance evidence automatically. Dock aprons, canopy undersides, and wall panels behind staging get the same documented treatment. For cold-storage and cross-dock operations, we schedule around shift patterns so reefer traffic and outbound waves never wait on a cleaning crew — the wash happens above the operation, not in its way."
+      },
+      {
+        "h": "Roof and gutter, same visit",
+        "p": "Warehouse roofs hide the two failure points that flood inventory: ponding membranes and blocked internal drains. Our roof-cleaning and gutter-clearing programs run in the same mobilization as wall washing, with condition footage per drain — one visit, whole-envelope certainty."
+      }
+    ],
+    "windowCleaning": {
+      "h": "Windows and glazing on industrial sites",
+      "p": "Add your office fronts and high glazing to the same visit as the walls and roof. Our crew flies the drones from the ground and washes the glass with purified water, so your racking yards and truck courts keep running while we work.",
+      "linkText": "window washing for warehouses",
+      "cityLabel": "Commercial window cleaning in",
+      "cities": [
+        {
+          "name": "Winnipeg",
+          "href": "/services/window-cleaning/winnipeg"
+        },
+        {
+          "name": "Halifax",
+          "href": "/services/window-cleaning/halifax"
+        },
+        {
+          "name": "Ottawa",
+          "href": "/services/window-cleaning/ottawa"
+        },
+        {
+          "name": "Toronto",
+          "href": "/services/window-cleaning/toronto"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "heritage-buildings",
+    "name": "Heritage Buildings",
+    "tagline": "Gentle care for Canada's architectural treasures",
+    "description": "Heritage buildings require delicate cleaning methods. Our drones use adjustable pressure and eco-friendly solutions to clean without damaging historic surfaces.",
+    "icon": "heritage-buildings",
+    "image": "/images/33559338.webp",
+    "benefits": [
+      "Ultra-gentle soft wash",
+      "Heritage-safe solutions",
+      "Zero structural contact",
+      "Documentation & reporting"
+    ],
+    "details": [
+      {
+        "h": "Cleaning century-old facades without touching them",
+        "p": "Heritage masonry punishes conventional cleaning: pressure spalls soft brick, scaffolding anchors scar stone, and harsh chemistry dissolves lime mortar. Drone soft-washing removes biological growth, pollution crusts, and salt staining using low-pressure application and conservation-appropriate chemistry — with zero mechanical contact and zero anchor points in the fabric of the building."
+      },
+      {
+        "h": "Working within conservation constraints",
+        "p": "We work from conservation plans and heritage-permit conditions: test patches on record, dwell times controlled by the second, runoff captured where required. Because the drone maps the facade first, every pass is repeatable and documented — the paper trail heritage authorities actually want to see."
+      },
+      {
+        "h": "Churches, courthouses, and Old Town blocks",
+        "p": "Steeples, cornices, and clock towers that would demand cathedral scaffolding clean in an afternoon. For municipalities and congregations, that converts a six-figure restoration-adjacent expense into a maintenance line item — and buildings that look cared-for attract the grants that keep them standing. We have profiles for sandstone, limestone, terracotta, and Victorian brick, each with documented dwell times and application pressures matched to the material's current condition survey."
+      }
+    ]
+  }
+]

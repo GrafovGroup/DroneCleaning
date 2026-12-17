@@ -1,0 +1,46 @@
+{
+  "https://dronecleaning.ca/get-a-quote": {
+    "missing": {
+      "text": "Please fill in all required fields before submitting.",
+      "source": "https://dronecleaning.ca/_next/static/chunks/ecb33224e515777e.js",
+      "startCharacter": 3897
+    },
+    "phone": {
+      "text": "Please enter a valid phone number.",
+      "source": "https://dronecleaning.ca/_next/static/chunks/ecb33224e515777e.js",
+      "startCharacter": 9989
+    },
+    "submitting": {
+      "text": "Sending…",
+      "source": "https://dronecleaning.ca/_next/static/chunks/ecb33224e515777e.js",
+      "startCharacter": 11454
+    },
+    "error": {
+      "text": "Something went wrong sending your request. Please try again, or email us directly.",
+      "source": "https://dronecleaning.ca/_next/static/chunks/ecb33224e515777e.js",
+      "startCharacter": 4184
+    },
+    "success": {
+      "text": "Quote Request Received!",
+      "source": "https://dronecleaning.ca/_next/static/chunks/ecb33224e515777e.js",
+      "startCharacter": 4645
+    },
+    "detail": {
+      "text": "Our team will review your request and get back to you within 24 hours with a custom quote.",
+      "source": "https://dronecleaning.ca/_next/static/chunks/ecb33224e515777e.js",
+      "startCharacter": 4736
+    },
+    "return": {
+      "text": "Back to Home",
+      "source": "https://dronecleaning.ca/_next/static/chunks/ecb33224e515777e.js",
+      "startCharacter": 4967
+    }
+  },
+  "https://dronecleaning.ca/operators": {
+    "empty": {
+      "text": "No certified operators in this city yet — check back soon or apply to be the first.",
+      "source": "https://dronecleaning.ca/_next/static/chunks/d35a68bf2b7a1e90.js",
+      "startCharacter": 3449
+    }
+  }
+}

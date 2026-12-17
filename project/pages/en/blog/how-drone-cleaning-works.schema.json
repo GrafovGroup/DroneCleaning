@@ -1,0 +1,19 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How Drone Cleaning Works: The Complete Guide",
+    "description": "From AI flight planning to precision spray systems — everything you need to know about how drones are revolutionizing exterior cleaning.",
+    "datePublished": "2026-01-15",
+    "author": {
+      "@type": "Organization",
+      "name": "DroneCleaning.ca Editorial"
+    },
+    "publisher": {
+      "@id": "https://dronecleaning.ca/#organization"
+    },
+    "mainEntityOfPage": "https://dronecleaning.ca/blog/how-drone-cleaning-works",
+    "image": "https://dronecleaning.ca/images/724921.webp",
+    "inLanguage": "en-CA"
+  }
+]

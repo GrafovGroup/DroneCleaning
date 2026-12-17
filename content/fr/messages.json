@@ -1,0 +1,34 @@
+{
+  "https://dronecleaning.ca/fr/soumission": {
+    "phone": {
+      "text": "Veuillez entrer un numéro de téléphone valide.",
+      "source": "https://dronecleaning.ca/_next/static/chunks/4dfc4668029fb31d.js",
+      "startCharacter": 9401
+    },
+    "submitting": {
+      "text": "Envoi…",
+      "source": "https://dronecleaning.ca/_next/static/chunks/4dfc4668029fb31d.js",
+      "startCharacter": 10785
+    },
+    "error": {
+      "text": "Une erreur est survenue lors de l’envoi. Veuillez réessayer ou nous écrire directement.",
+      "source": "https://dronecleaning.ca/_next/static/chunks/4dfc4668029fb31d.js",
+      "startCharacter": 3940
+    },
+    "success": {
+      "text": "Demande de soumission reçue !",
+      "source": "https://dronecleaning.ca/_next/static/chunks/4dfc4668029fb31d.js",
+      "startCharacter": 4406
+    },
+    "detail": {
+      "text": "Notre équipe examinera votre demande et vous répondra dans les 24 heures avec une soumission personnalisée.",
+      "source": "https://dronecleaning.ca/_next/static/chunks/4dfc4668029fb31d.js",
+      "startCharacter": 4503
+    },
+    "return": {
+      "text": "Retour à l'accueil",
+      "source": "https://dronecleaning.ca/_next/static/chunks/4dfc4668029fb31d.js",
+      "startCharacter": 4753
+    }
+  }
+}

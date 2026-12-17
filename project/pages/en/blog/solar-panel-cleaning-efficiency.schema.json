@@ -1,0 +1,19 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Dirty Solar Panels Are Costing You 25% — Here's the Fix",
+    "description": "Canadian weather is tough on solar panels. Snow, pollen, dust, and bird droppings slash efficiency. Drone cleaning restores peak output in hours.",
+    "datePublished": "2025-12-28",
+    "author": {
+      "@type": "Organization",
+      "name": "DroneCleaning.ca Editorial"
+    },
+    "publisher": {
+      "@id": "https://dronecleaning.ca/#organization"
+    },
+    "mainEntityOfPage": "https://dronecleaning.ca/blog/solar-panel-cleaning-efficiency",
+    "image": "https://dronecleaning.ca/images/15751131.webp",
+    "inLanguage": "en-CA"
+  }
+]

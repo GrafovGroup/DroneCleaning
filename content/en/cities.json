@@ -1,0 +1,342 @@
+[
+  {
+    "slug": "toronto",
+    "name": "Toronto",
+    "province": "Ontario",
+    "tagline": "Drone cleaning for Canada's largest city",
+    "description": "With over 2,000 high-rise buildings, Toronto is the condo capital of North America. Our drone fleet is built for the scale and density of the GTA.",
+    "image": "/images/2665834.webp",
+    "stats": {
+      "buildings": "2,000+",
+      "condos": "800+",
+      "cranes": "200+"
+    },
+    "highlights": [
+      "Financial District glass towers",
+      "CityPlace & Harbourfront condos",
+      "Scarborough solar installations",
+      "Heritage buildings in The Distillery"
+    ],
+    "about": "Toronto's exterior-cleaning market is the largest in Canada and the hardest to serve traditionally: swing-stage permits queue for weeks, and downtown lane closures price small jobs out entirely. Drone window cleaning changes the math for the Financial District's glass towers and the condo canyons of CityPlace — purified-water washes from the ground, scheduled overnight, with no sidewalk hoarding. Winter is the driver: six months of road salt leaves a visible film to the tenth floor along the Gardiner corridor, and spring drone facade cleaning has become the standard reset for Class-A properties. The GTA's scale also means portfolio work: management firms put a dozen towers on one drone contract, from Scarborough solar arrays to Etobicoke's waterfront high-rises, with per-building video documentation replacing four different vendors' paperwork."
+  },
+  {
+    "slug": "vancouver",
+    "name": "Vancouver",
+    "province": "British Columbia",
+    "tagline": "Crystal-clear views of the mountains",
+    "description": "Vancouver's glass towers against mountain and ocean backdrops demand spotless exteriors. Plus, wildfire smoke and rain leave residue that drones clean efficiently.",
+    "image": "/images/4120126.webp",
+    "stats": {
+      "buildings": "650+",
+      "condos": "400+",
+      "solar": "5,000+"
+    },
+    "highlights": [
+      "Coal Harbour & Yaletown towers",
+      "UBC campus buildings",
+      "North Shore condos",
+      "Wildfire ash cleaning"
+    ],
+    "about": "Vancouver may be Canada's best drone-cleaning market per square metre of glass. The city's tower stock is overwhelmingly curtain-wall, the climate never freezes flying out of season, and two local factors keep facades dirty year-round: winter rain mineral-streaking every pane, and late-summer wildfire smoke depositing ash that ordinary rain won't rinse. Drone window cleaning handles both with purified-water washes that leave Coal Harbour and Yaletown glass genuinely clear, not just wet. North Shore condos add a third problem — algae on shaded elevations facing the mountains — solved with soft-wash treatment no rope crew can price competitively. Add UBC's campus stock and the sensitivity of working over dense seawall foot traffic, and ground-based drone operations are less a novelty here than the obvious answer."
+  },
+  {
+    "slug": "calgary",
+    "name": "Calgary",
+    "province": "Alberta",
+    "tagline": "Energy sector meets clean technology",
+    "description": "Calgary's energy sector infrastructure and growing skyline create massive demand for drone cleaning — from downtown towers to industrial facilities.",
+    "image": "/images/26821791.webp",
+    "stats": {
+      "buildings": "300+",
+      "industrial": "500+",
+      "solar": "10,000+"
+    },
+    "highlights": [
+      "Downtown core office towers",
+      "Industrial & energy facilities",
+      "Alberta solar farm maintenance",
+      "New development cleaning"
+    ],
+    "about": "Calgary's exterior cleaning demand splits three ways, and drones serve all of them. Downtown, the energy sector's office towers need window and facade washing that doesn't close Stephen Avenue sidewalks. On the industrial edges, processing facilities and tank farms need documented pressure washing at heights no lift reaches economically. And across southern Alberta's sunniest belt, utility-scale solar farms lose measurable output to prairie dust — drone soft-washing recovers it in days, guided by SCADA soiling data. Chinook cycles are Calgary's special problem: freeze-thaw swings drive efflorescence through masonry and streak glass with meltwater minerals repeatedly each winter. A drone maintenance contract keeps up with that cycle at a cost rope access never could, which is why Calgary adoption runs ahead of most Canadian markets."
+  },
+  {
+    "slug": "ottawa",
+    "name": "Ottawa",
+    "province": "Ontario",
+    "tagline": "The nation's capital, impeccably maintained",
+    "description": "Government buildings, embassies, and heritage architecture — Ottawa requires precision cleaning that respects both modern and historic structures.",
+    "image": "/images/1045915.webp",
+    "stats": {
+      "buildings": "200+",
+      "government": "150+",
+      "heritage": "100+"
+    },
+    "highlights": [
+      "Parliament & government buildings",
+      "Embassy row",
+      "Kanata tech campus",
+      "ByWard Market heritage"
+    ],
+    "about": "Ottawa's building stock is unlike anywhere else in Canada: federal office campuses, embassies with security perimeters, and heritage stone from Parliament Hill to the ByWard Market. Drone cleaning fits each constraint. Government facilities get documented, badge-free exterior work — no rope crews requiring clearances, just a ground-based operator and an auditable flight log. Heritage limestone gets conservation-grade soft-washing without anchor bolts in 150-year-old masonry. And Kanata's tech campuses get routine commercial window cleaning on suburban schedules. The capital's climate adds the usual Ontario salt-film problem plus canal-corridor humidity that feeds algae on north elevations. Spring drone facade washes have become the reliable reset, and the absence of scaffolding matters doubly in a city where streetscapes near national institutions are tightly controlled."
+  },
+  {
+    "slug": "montreal",
+    "name": "Montreal",
+    "province": "Quebec",
+    "tagline": "Innovation meets heritage in Quebec's metropolis",
+    "description": "Montreal blends historic stone architecture with modern glass towers. Our drones handle both with surface-specific cleaning programs.",
+    "image": "/images/5971175.webp",
+    "stats": {
+      "buildings": "500+",
+      "heritage": "200+",
+      "condos": "300+"
+    },
+    "highlights": [
+      "Griffintown new developments",
+      "Old Montreal heritage",
+      "Downtown office towers",
+      "Olympic Stadium precinct"
+    ],
+    "about": "Montreal's facades tell two stories — greystone walk-ups and Old Port heritage on one side, Griffintown's glass condo boom on the other — and drone cleaning serves both without touching either. Soft-wash passes lift a century of pollution crust off limestone with conservation-appropriate chemistry, while purified-water window washing keeps the new towers along the Bonaventure corridor streak-free. Montreal winters are the hardest on facades of any major Canadian city: five months of salt spray, freeze-thaw that drives efflorescence through masonry joints, and ice damming that blocks gutters on flat-roofed plexes. Drone gutter clearing and spring facade resets have found fast uptake with gestionnaires managing mixed portfolios. Bilingual crews and documentation matter here, and every rapport d'inspection ships in French first."
+  },
+  {
+    "slug": "edmonton",
+    "name": "Edmonton",
+    "province": "Alberta",
+    "tagline": "Capital cleaning, from ICE District up",
+    "description": "Edmonton's downtown has transformed around the ICE District and a wave of new towers. Combined with one of Canada's longest winters, that means salt, grit, and freeze-thaw grime that drones strip from glass and cladding without lifts.",
+    "image": "/images/cities/edmonton.webp",
+    "stats": {
+      "buildings": "250+",
+      "towers": "40+",
+      "winterDays": "180+"
+    },
+    "highlights": [
+      "ICE District & Rogers Place towers",
+      "Downtown office core",
+      "University of Alberta campus",
+      "River Valley high-rise condos"
+    ],
+    "about": "Edmonton pairs Canada's longest facade-punishing winter with a downtown that rebuilt itself around the ICE District — new glass that shows every streak of six months' salt and grit. Drone window cleaning gives Rogers Place-adjacent towers and the office core a spring reset without swing stages fighting minus-twenty rigging conditions; the drones simply wait for the window and fly. North of the river, the refinery-adjacent industrial belt needs documented pressure washing at heights where lift rental eats the budget. And Edmonton's far-north sun angle makes the growing solar fleet unusually soiling-sensitive — low-angle light amplifies every dust layer's output penalty. University of Alberta campus buildings and River Valley condos round out a market where the cleaning season is short, so speed per building is the deciding factor — exactly the drone advantage."
+  },
+  {
+    "slug": "winnipeg",
+    "name": "Winnipeg",
+    "province": "Manitoba",
+    "tagline": "Prairie capital, gateway maintenance",
+    "description": "As Manitoba's economic hub, Winnipeg pairs a historic Exchange District with modern downtown towers. Extreme prairie temperature swings leave facades caked in grit and salt, and drones clean them faster than any swing stage in a short cleaning season.",
+    "image": "/images/cities/winnipeg.webp",
+    "stats": {
+      "buildings": "200+",
+      "heritage": "150+",
+      "tempSwing": "70°C"
+    },
+    "highlights": [
+      "Exchange District heritage stone",
+      "Downtown & True North Square",
+      "Polo Park commercial district",
+      "University of Manitoba buildings"
+    ],
+    "about": "Winnipeg's 70-degree annual temperature swing is the toughest facade environment in urban Canada: deep-freeze contraction, spring flood humidity, and prairie dust in the same twelve months. The Exchange District's heritage brick — one of North America's best-preserved warehouse districts — needs cleaning that respects fragile lime mortar, which is precisely what drone soft-washing delivers with zero mechanical contact. Downtown, True North Square's new glass joins decades of curtain wall that all streak under salt and grit. Drone window cleaning compresses the entire spring reset into the short season between thaw and summer storms. Portage & Main's wind exposure makes traditional swing-stage work notoriously slow here; ground-based drone operations don't care about the corner's famous gusts, and property managers have noticed."
+  },
+  {
+    "slug": "hamilton",
+    "name": "Hamilton",
+    "province": "Ontario",
+    "tagline": "Steel city, spotless surfaces",
+    "description": "Hamilton mixes a booming residential high-rise market with one of Canada's densest industrial waterfronts. Industrial particulate settles fast on glass and cladding here, making routine drone facade and window cleaning especially valuable for downtown and Bayfront properties.",
+    "image": "/images/cities/hamilton.webp",
+    "stats": {
+      "buildings": "180+",
+      "industrial": "300+",
+      "condos": "120+"
+    },
+    "highlights": [
+      "Downtown core high-rises",
+      "Bayfront industrial facilities",
+      "McMaster University campus",
+      "Escarpment-edge condos"
+    ],
+    "about": "Hamilton's air does more to facades than almost anywhere in Canada: active steel production means airborne particulate that bonds to glass and cladding within months, not years. Drone facade and window cleaning turn that from a periodic capital expense into routine maintenance — regular purified-water washes keep the film from ever hardening. The downtown high-rise boom along Main and King adds new condo glass to the mix, while McMaster's campus and the Bayfront industrial employers need documented exterior washdown at industrial scale. The escarpment splits the city's weather, and mountain-brow buildings take extra wind-driven grime. With lift access constrained on the lower city's tight Victorian streets, ground-based drone work is often the only cleaning method that doesn't require closing a lane of traffic."
+  },
+  {
+    "slug": "quebec-city",
+    "name": "Quebec City",
+    "province": "Quebec",
+    "tagline": "Heritage stone meets modern access",
+    "description": "Quebec City's UNESCO-listed Old Town demands gentle, precise cleaning of centuries-old stone, while the Sainte-Foy corridor adds modern glass towers. Drones handle both extremes, and harsh St. Lawrence winters make spring facade cleaning a near-universal need.",
+    "image": "/images/cities/quebec-city.webp",
+    "stats": {
+      "buildings": "160+",
+      "heritage": "300+",
+      "towers": "30+"
+    },
+    "highlights": [
+      "Old Quebec UNESCO heritage",
+      "Sainte-Foy glass towers",
+      "Parliament Hill precinct",
+      "Saint-Roch redevelopment"
+    ],
+    "about": "Quebec City is the hardest cleaning environment in the country to serve conventionally: a UNESCO-listed Old Town where scaffolding scars are unacceptable, stone ramparts and steep-pitched copper roofs no lift can approach, and a climate that batters it all with freeze-thaw and five months of salt. Drone soft-washing was effectively made for this market — conservation-grade chemistry applied at low pressure with zero anchors in 400-year-old masonry, documented pass by pass for heritage authorities. Outside the walls, Sainte-Foy's modern towers and Lebourgneuf's commercial parks need standard window and facade programs, delivered in French with soumissions and rapports the gestionnaires expect. The Château-corridor tourism economy gives cleanliness direct revenue value here: facades are the product."
+  },
+  {
+    "slug": "halifax",
+    "name": "Halifax",
+    "province": "Nova Scotia",
+    "tagline": "Atlantic salt air, immaculate glass",
+    "description": "Halifax's downtown skyline has surged with new towers along the harbour, but Atlantic salt spray and fog leave a persistent film on glass and metal. Drones clean harbourfront facades and condos without the rigging that coastal wind makes hazardous.",
+    "image": "/images/cities/halifax.webp",
+    "stats": {
+      "buildings": "150+",
+      "condos": "90+",
+      "saltExposure": "High"
+    },
+    "highlights": [
+      "Downtown & harbourfront towers",
+      "Dalhousie University buildings",
+      "Bedford & Dartmouth condos",
+      "Historic Properties district"
+    ],
+    "about": "Halifax facades fight the Atlantic itself: salt fog rolls off the harbour year-round, bonding a corrosive film to glass, metal, and stone that inland cities never see. Drone window and facade cleaning breaks the cycle with frequent, affordable purified-water washes — the only economical way to keep harbourfront towers and the new Queen's Marque district actually clear. Wind is the second factor: rope and swing-stage crews lose whole weeks to gusts that ground-based drone operations simply schedule around. Dalhousie's campus, the naval dockyard's administrative buildings, and Bedford Basin's growing condo stock round out the market. Hurricane season adds a specific niche — post-storm inspection flights that document facade and roof damage for insurers while cleaning is underway."
+  },
+  {
+    "slug": "saskatoon",
+    "name": "Saskatoon",
+    "province": "Saskatchewan",
+    "tagline": "Bridge city, clear horizons",
+    "description": "Saskatoon's growing downtown and riverbank developments sit under some of Canada's brightest skies and biggest dust loads from surrounding prairie. Drone window and solar cleaning keep glass towers and the province's expanding solar installations performing.",
+    "image": "/images/cities/saskatoon.webp",
+    "stats": {
+      "buildings": "120+",
+      "solar": "8,000+",
+      "towers": "25+"
+    },
+    "highlights": [
+      "Downtown riverbank towers",
+      "University of Saskatchewan campus",
+      "Saskatchewan solar arrays",
+      "River Landing developments"
+    ],
+    "about": "Saskatoon combines Canada's brightest skies with its dustiest air — prairie agriculture surrounds the city, and every tilled field sends soil onto glass and solar panels. Drone cleaning answers both halves: purified-water window washing keeps River Landing's new towers and the downtown core clear, while soft-wash solar programs recover the output that dust steals from the province's fast-growing arrays. The South Saskatchewan River corridor adds humidity bands that feed algae on shaded elevations, and the university's stone buildings need conservation-sensitive treatment. Saskatoon's cleaning season is compressed — real winter to real summer in weeks — so the drone advantage is throughput: an entire downtown building washed in a day, an entire solar farm in two, before the next dust cycle begins."
+  },
+  {
+    "slug": "mississauga",
+    "name": "Mississauga",
+    "province": "Ontario",
+    "tagline": "Square One skyline, drone-clean",
+    "description": "Mississauga's city centre around Square One has become one of Canada's fastest-growing condo skylines, anchored by the Absolute Towers. That density of glass high-rises, plus corporate campuses along the 401/403, drives steady demand for drone window and facade cleaning.",
+    "image": "/images/cities/mississauga.webp",
+    "stats": {
+      "buildings": "300+",
+      "condos": "200+",
+      "corporate": "400+"
+    },
+    "highlights": [
+      "Square One & Absolute Towers",
+      "Airport corporate campuses",
+      "Port Credit waterfront condos",
+      "Heartland business district"
+    ],
+    "about": "Mississauga's centre grew a skyline in fifteen years — the Absolute Towers' curves, Square One's condo ring, and a corporate belt along the 401/403 that houses more head offices than most provinces. All of it is glass, and all of it streaks under GTA winters. Drone window cleaning serves the condo boards and corporate campuses at 40-60% below swing-stage quotes, with the added advantage that curved facades like the Absolutes — a rigging nightmare — are trivial for a flying platform. Airport-adjacency matters here: our operators coordinate NAV CANADA authorizations for work inside Pearson's control zone, a competency most drone services can't offer. Port Credit's waterfront mid-rises and Heartland's big-box logistics add residential and industrial layers to Canada's sixth-largest cleaning market."
+  },
+  {
+    "slug": "victoria",
+    "name": "Victoria",
+    "province": "British Columbia",
+    "tagline": "Garden city, glittering harbour",
+    "description": "Victoria blends heritage Inner Harbour landmarks with a wave of new downtown condos. The marine climate coats glass and stone in salt and algae, and drones clean both delicate heritage facades and modern towers without scaffolding in the tight harbour core.",
+    "image": "/images/cities/victoria.webp",
+    "stats": {
+      "buildings": "130+",
+      "heritage": "120+",
+      "condos": "110+"
+    },
+    "highlights": [
+      "Inner Harbour heritage landmarks",
+      "Downtown condo towers",
+      "Legislature precinct",
+      "Oak Bay & Uptown buildings"
+    ],
+    "about": "Victoria's marine climate never freezes but never dries: moss, algae, and lichen colonize every shaded surface, and salt air films the Inner Harbour's glass year-round. Drone soft-washing is the gentle answer for a city whose building stock skews heritage — the Empress corridor, Legislature precinct, and Old Town facades take conservation-grade treatment with no scaffolding in tourist sightlines. Downtown's new condo towers add standard window-cleaning demand, while Oak Bay and Uptown's commercial stock keeps portfolio rounds busy. Victoria's specific economics favour drones: the region's rope-access labour pool is small and priced accordingly, making ground-based operations the competitive option even before the safety argument. Year-round flying weather means maintenance contracts here run twelve months, not eight."
+  },
+  {
+    "slug": "regina",
+    "name": "Regina",
+    "province": "Saskatchewan",
+    "tagline": "Queen city, polished and bright",
+    "description": "Regina's compact downtown core and government precinct see heavy prairie dust and extreme winter grit. Drone cleaning keeps office towers, the legislative district, and a growing base of solar installations clear with minimal disruption in a short working season.",
+    "image": "/images/cities/regina.webp",
+    "stats": {
+      "buildings": "110+",
+      "government": "80+",
+      "solar": "6,000+"
+    },
+    "highlights": [
+      "Downtown office towers",
+      "Legislative Building precinct",
+      "University of Regina campus",
+      "Saskatchewan solar farms"
+    ],
+    "about": "Regina's compact downtown and government precinct sit exposed on open prairie: dust arrives horizontally, winter grit accumulates for five months, and the temperature swings crack and streak everything. Drone window cleaning gives the office core and the Legislative district a fast spring reset, while documented soft-wash programs serve the growing solar capacity that Saskatchewan's sunshine hours make unusually productive — and unusually soiling-sensitive. Wascana Centre's institutional buildings need the no-scaffold approach that keeps park sightlines clean. Regina's market rewards efficiency above all: a small number of taller buildings and a short season mean a drone crew can service the entire core in a compressed window that traditional access methods simply cannot match."
+  },
+  {
+    "slug": "st-johns",
+    "name": "St. John's",
+    "province": "Newfoundland and Labrador",
+    "tagline": "Easternmost city, weather-worn no more",
+    "description": "St. John's faces some of the harshest weather in North America — driving rain, fog, and salt off the Atlantic that batter every facade. Drones clean downtown and harbourfront buildings without the rigging that the city's notorious wind makes dangerous.",
+    "image": "/images/cities/st-johns.webp",
+    "stats": {
+      "buildings": "90+",
+      "windDays": "110+",
+      "saltExposure": "Severe"
+    },
+    "highlights": [
+      "Downtown & harbourfront towers",
+      "Memorial University campus",
+      "Historic Water Street district",
+      "East End commercial buildings"
+    ],
+    "about": "St. John's weather is the extreme case for exterior cleaning in Canada: the most fog, the most freeze-thaw cycles, and the most wind of any major city, with Atlantic salt in all of it. Traditional rope and stage work loses more days here than anywhere — which makes ground-based drone cleaning less an innovation than a necessity. Purified-water washes keep downtown and harbourfront glass clear between fog cycles; soft-wash treatment clears the biological growth that the damp climate feeds on every north-facing wall. Water Street's heritage rows take conservation-grade care, Memorial University's campus adds institutional scale, and the offshore-energy office stock needs corporate-grade documentation. When the weather window opens, drones use all of it — no rigging day lost to setup."
+  },
+  {
+    "slug": "moncton",
+    "name": "Moncton",
+    "province": "New Brunswick",
+    "tagline": "Hub city of the Maritimes",
+    "description": "Moncton is the commercial engine of the Maritimes, with a steadily rising downtown and major retail and corporate corridors. Atlantic humidity and winter salt make regular drone facade and window cleaning a practical fit for the city's growing building stock.",
+    "image": "/images/cities/moncton.webp",
+    "stats": {
+      "buildings": "100+",
+      "corporate": "200+",
+      "condos": "60+"
+    },
+    "highlights": [
+      "Downtown commercial core",
+      "Université de Moncton campus",
+      "Champlain Place retail district",
+      "Riverfront developments"
+    ],
+    "about": "Moncton is the Maritimes' logistics engine, and its building stock shows it: distribution centres along the Trans-Canada, a rising downtown around Avenir Centre, and retail corridors that stretch to Dieppe. Drone cleaning serves the full mix — documented industrial washdown for the warehouse belt, window and facade programs for the downtown's new mid-rises, and bilingual service delivery that matters in Canada's most bilingual city. Atlantic humidity feeds algae aggressively here, and winter salt spray off the highways films every roadside facade. The Petitcodiac's tidal bore corridor adds wind exposure that complicates lift work. For portfolio owners running properties across the Maritimes, Moncton's central position makes it the natural hub for multi-city drone maintenance rounds."
+  },
+  {
+    "slug": "charlottetown",
+    "name": "Charlottetown",
+    "province": "Prince Edward Island",
+    "tagline": "Birthplace of Confederation, kept pristine",
+    "description": "Charlottetown pairs cherished heritage architecture with a growing tourism and commercial sector. Island salt air and a busy summer season make gentle, precise drone cleaning ideal for historic facades, waterfront properties, and the city's civic landmarks.",
+    "image": "/images/cities/charlottetown.webp",
+    "stats": {
+      "buildings": "70+",
+      "heritage": "90+",
+      "saltExposure": "High"
+    },
+    "highlights": [
+      "Historic downtown & Province House",
+      "Waterfront & marina district",
+      "University of PEI buildings",
+      "Victoria Row heritage facades"
+    ],
+    "about": "Charlottetown's economy is its appearance: a heritage capital whose Victoria Row facades, Province House precinct, and waterfront are the product tourists come for. Drone soft-washing keeps that product clean without scaffolding in front of it — conservation-appropriate chemistry on Island sandstone and brick, zero anchors, and work scheduled around cruise-ship calls. Salt air is the constant: the harbour films glass and metal year-round, and PEI's red dust adds its own signature grime after every dry week. The University of PEI campus, the growing hotel stock, and government buildings round out a compact market that a drone crew can service comprehensively in short mobilizations — the economics that make professional exterior cleaning viable at Island scale at all."
+  }
+]

@@ -1,0 +1,1688 @@
+{
+  "url": "https://dronecleaning.ca/blog/transport-canada-drone-regulations-2026",
+  "lang": "en",
+  "path": "/blog/transport-canada-drone-regulations-2026",
+  "template": "article",
+  "original": "archive/original/dronecleaning.ca/blog/transport-canada-drone-regulations-2026/index.html",
+  "originalSHA256": "c09c93da030b654fe781d01794c5fbc4b551554e790068fc0afd21036c5f8723",
+  "seo": {
+    "title": "Transport Canada Drone Regulations: 2026 Guide for Commercial Operators",
+    "htmlLang": "en-CA",
+    "canonical": [
+      "https://dronecleaning.ca/blog/transport-canada-drone-regulations-2026"
+    ],
+    "hreflang": {
+      "en-CA": "https://dronecleaning.ca/blog/transport-canada-drone-regulations-2026",
+      "fr-CA": "https://dronecleaning.ca/fr/blogue/reglements-drones-transports-canada-2026",
+      "x-default": "https://dronecleaning.ca/blog/transport-canada-drone-regulations-2026"
+    },
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Advanced RPAS certification, insurance requirements, and SFOC applications — your complete compliance checklist."
+      },
+      {
+        "name": "robots",
+        "content": "index, follow"
+      },
+      {
+        "name": "googlebot",
+        "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      },
+      {
+        "property": "og:title",
+        "content": "Transport Canada Drone Regulations: 2026 Guide for Commercial Operators"
+      },
+      {
+        "property": "og:description",
+        "content": "Advanced RPAS certification, insurance requirements, and SFOC applications — your complete compliance checklist."
+      },
+      {
+        "property": "og:url",
+        "content": "https://dronecleaning.ca/blog/transport-canada-drone-regulations-2026"
+      },
+      {
+        "property": "og:site_name",
+        "content": "DroneCleaning.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://dronecleaning.ca/images/442587.webp"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "Transport Canada Drone Regulations: 2026 Guide for Commercial Operators"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Transport Canada Drone Regulations: 2026 Guide for Commercial Operators"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Advanced RPAS certification, insurance requirements, and SFOC applications — your complete compliance checklist."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://dronecleaning.ca/images/442587.webp"
+      },
+      {
+        "name": "twitter:image:width",
+        "content": "1200"
+      },
+      {
+        "name": "twitter:image:height",
+        "content": "630"
+      },
+      {
+        "name": "twitter:image:alt",
+        "content": "Transport Canada Drone Regulations: 2026 Guide for Commercial Operators"
+      }
+    ],
+    "linkTags": [
+      {
+        "rel": "preload",
+        "href": "/images/442587.webp",
+        "as": "image"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/chunks/46f3bff73c1bd474.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/266bb80f12a9b9de.js"
+      },
+      {
+        "rel": "preload",
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+        "as": "style"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": "anonymous"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://dronecleaning.ca/blog/transport-canada-drone-regulations-2026"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://dronecleaning.ca/blog/transport-canada-drone-regulations-2026"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://dronecleaning.ca/fr/blogue/reglements-drones-transports-canada-2026"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://dronecleaning.ca/blog/transport-canada-drone-regulations-2026"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?icon.b6272a47.svg",
+        "sizes": "any",
+        "type": "image/svg+xml"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/1627bf2f54f2038d.js",
+      "/_next/static/chunks/f2f58a7e93290fbb.js",
+      "/_next/static/chunks/e6dd030cd2ef21f5.js",
+      "/_next/static/chunks/turbopack-cb72284e65fc3881.js",
+      "/_next/static/chunks/2f236954d6a65e12.js",
+      "/_next/static/chunks/82f017d4e1169719.js",
+      "/_next/static/chunks/db7b9f26ad75390d.js",
+      "/_next/static/chunks/d909011e76a9f8a0.js",
+      "https://app.wtf.ca/hm.js?p=dronecleaning",
+      "https://uhnwi.ai/xp.js",
+      "/_next/static/chunks/a6dad97d9634a72d.js",
+      "/_next/static/chunks/266bb80f12a9b9de.js"
+    ],
+    "xRobotsTag": null,
+    "headings": [
+      {
+        "level": 1,
+        "text": "Transport Canada Drone Regulations: 2026 Guide for Commercial Operators",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "The regulatory framework in plain language",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "What Advanced operations require",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "The 2026 updates that matter to building owners",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Insurance and liability documentation",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Privacy and building etiquette",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "What to ask any provider",
+        "zone": "main"
+      },
+      {
+        "level": 2,
+        "text": "Key takeaways",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ready to experience drone cleaning?",
+        "zone": "main"
+      },
+      {
+        "level": 3,
+        "text": "More Articles",
+        "zone": "main"
+      },
+      {
+        "level": 4,
+        "text": "How Drone Cleaning Works: The Complete Guide",
+        "zone": "main"
+      },
+      {
+        "level": 4,
+        "text": "Drone vs Traditional Cleaning: Real Cost Comparison",
+        "zone": "main"
+      },
+      {
+        "level": 4,
+        "text": "Dirty Solar Panels Are Costing You 25% — Here's the Fix",
+        "zone": "main"
+      },
+      {
+        "level": 4,
+        "text": "Services",
+        "zone": "footer"
+      },
+      {
+        "level": 4,
+        "text": "Cities",
+        "zone": "footer"
+      },
+      {
+        "level": 4,
+        "text": "Company",
+        "zone": "footer"
+      },
+      {
+        "level": 4,
+        "text": "Industries",
+        "zone": "footer"
+      }
+    ],
+    "jsonLD": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Transport Canada Drone Regulations: 2026 Guide for Commercial Operators",
+        "description": "Advanced RPAS certification, insurance requirements, and SFOC applications — your complete compliance checklist.",
+        "datePublished": "2026-01-05",
+        "author": {
+          "@type": "Organization",
+          "name": "DroneCleaning.ca Editorial"
+        },
+        "publisher": {
+          "@id": "https://dronecleaning.ca/#organization"
+        },
+        "mainEntityOfPage": "https://dronecleaning.ca/blog/transport-canada-drone-regulations-2026",
+        "image": "https://dronecleaning.ca/images/442587.webp",
+        "inLanguage": "en-CA"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Regulations"
+        },
+        {
+          "kind": "span",
+          "text": "2026-01-05"
+        },
+        {
+          "kind": "span",
+          "text": "10 min"
+        },
+        {
+          "kind": "h1",
+          "text": "Transport Canada Drone Regulations: 2026 Guide for Commercial Operators"
+        },
+        {
+          "kind": "p",
+          "text": "Advanced RPAS certification, insurance requirements, and SFOC applications — your complete compliance checklist."
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Advanced RPAS certification, insurance requirements, and SFOC applications — your complete compliance checklist."
+        },
+        {
+          "kind": "h2",
+          "text": "The regulatory framework in plain language"
+        },
+        {
+          "kind": "p",
+          "text": "Commercial drone operations in Canada run under the Canadian Aviation Regulations Part IX, administered by Transport Canada. Every aircraft over 250 grams must be registered; every commercial pilot must hold an RPAS certificate — Basic or Advanced depending on the environment. Cleaning operations in cities are Advanced-category work: they happen near people, near buildings, and often in controlled airspace. That means the operator you hire should hold an Advanced RPAS certificate, fly a drone from Transport Canada's safety-assured list for the operation class, and carry the paperwork to prove both."
+        },
+        {
+          "kind": "h2",
+          "text": "What Advanced operations require"
+        },
+        {
+          "kind": "p",
+          "text": "Advanced certification demands a written exam, an in-person flight review, and aircraft meeting manufacturer safety declarations for operations near people. Flying within controlled airspace — which covers most Canadian downtowns near airports — additionally requires an RPAS Flight Authorization from NAV CANADA, filed with the flight geometry and timing. Our Mississauga and downtown Toronto work, for example, routinely operates inside Pearson's and Billy Bishop's control zones under standing authorizations. If a cleaning provider cannot explain their airspace process for your address, that is the conversation-ending question."
+        },
+        {
+          "kind": "h2",
+          "text": "The 2026 updates that matter to building owners"
+        },
+        {
+          "kind": "p",
+          "text": "Recent regulatory evolution has expanded routine approvals for operations over people using safety-assured aircraft, streamlined recurring authorizations for repeat sites, and formalized beyond-visual-line-of-sight pathways that will eventually allow campus-scale cleaning programs under single authorizations. The practical effect for property managers: less lead time per job, standing site approvals for buildings on maintenance contracts, and a clearer paper trail for compliance files."
+        },
+        {
+          "kind": "h2",
+          "text": "Insurance and liability documentation"
+        },
+        {
+          "kind": "p",
+          "text": "Regulation sets the floor; contracts set the standard. A professional operation carries commercial general liability naming aviation operations, aviation-specific hull and liability coverage, and provides certificates on request. Every flight generates a log — aircraft, pilot, location, duration — that becomes part of your building's maintenance record. For REITs and institutional owners, that flight log plus inspection footage is exactly the documentation an auditor wants attached to an exterior-maintenance line item."
+        },
+        {
+          "kind": "h2",
+          "text": "Privacy and building etiquette"
+        },
+        {
+          "kind": "p",
+          "text": "Cleaning drones carry cameras for navigation and verification, which residents notice. Compliant operations plan flight paths to avoid dwelling on windows, notify occupants in advance, and retain footage under a stated policy. Provincial privacy law and common-sense communication both apply: a one-page resident notice before the job eliminates virtually all complaints."
+        },
+        {
+          "kind": "h2",
+          "text": "What to ask any provider"
+        },
+        {
+          "kind": "p",
+          "text": "Five questions separate professionals from hobbyists: Who holds the Advanced RPAS certificate for this job? Which safety-assured aircraft will be used? What is your NAV CANADA authorization status for this address? Show me your insurance certificates. And where is my flight log and inspection footage delivered? Full answers to all five should take a professional operator about ninety seconds."
+        },
+        {
+          "kind": "h2",
+          "text": "Key takeaways"
+        },
+        {
+          "kind": "p",
+          "text": "Regulatory compliance is the clearest marker separating professional drone-cleaning operations from improvised ones. Advanced RPAS certification, safety-assured aircraft, NAV CANADA authorizations in controlled airspace, aviation-rated insurance, and delivered flight logs are the five non-negotiables — any provider should produce all five on request in minutes. The 2026 rule evolution is making repeat commercial work easier to authorize, which benefits buildings on standing maintenance contracts most. Resident communication and a stated footage policy prevent virtually all privacy friction. For property managers, the practical move is to write these requirements into the RFP: compliant operators clear the bar without effort, and the rest disqualify themselves before your procurement team spends a single meeting on them. Regulation, used this way, is not overhead — it is your cheapest vendor filter."
+        },
+        {
+          "kind": "h3",
+          "text": "Ready to experience drone cleaning?"
+        },
+        {
+          "kind": "a",
+          "text": "Get a Free Quote →"
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "id": null,
+      "blocks": [
+        {
+          "kind": "h3",
+          "text": "More Articles"
+        },
+        {
+          "kind": "span",
+          "text": "Technology"
+        },
+        {
+          "kind": "h4",
+          "text": "How Drone Cleaning Works: The Complete Guide"
+        },
+        {
+          "kind": "p",
+          "text": "From AI flight planning to precision spray systems — everything you need to know about how drones are revolutionizing exterior cleaning."
+        },
+        {
+          "kind": "span",
+          "text": "Cost Savings"
+        },
+        {
+          "kind": "h4",
+          "text": "Drone vs Traditional Cleaning: Real Cost Comparison"
+        },
+        {
+          "kind": "p",
+          "text": "We break down the numbers — scaffolding rental, rope access teams, and swing stages versus a single drone operator. The savings are staggering."
+        },
+        {
+          "kind": "span",
+          "text": "Solar"
+        },
+        {
+          "kind": "h4",
+          "text": "Dirty Solar Panels Are Costing You 25% — Here's the Fix"
+        },
+        {
+          "kind": "p",
+          "text": "Canadian weather is tough on solar panels. Snow, pollen, dust, and bird droppings slash efficiency. Drone cleaning restores peak output in hours."
+        }
+      ]
+    }
+  ],
+  "sharedCopy": [
+    {
+      "zone": "skip",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "Skip to content"
+        }
+      ]
+    },
+    {
+      "zone": "header",
+      "blocks": [
+        {
+          "kind": "a",
+          "text": "DroneCleaning.ca"
+        },
+        {
+          "kind": "a",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Technology"
+        },
+        {
+          "kind": "a",
+          "text": "Cost Savings"
+        },
+        {
+          "kind": "a",
+          "text": "Industries"
+        },
+        {
+          "kind": "a",
+          "text": "Cities"
+        },
+        {
+          "kind": "a",
+          "text": "Blog"
+        },
+        {
+          "kind": "a",
+          "text": "For Operators"
+        },
+        {
+          "kind": "a",
+          "text": "EN"
+        },
+        {
+          "kind": "span",
+          "text": "|"
+        },
+        {
+          "kind": "a",
+          "text": "FR"
+        },
+        {
+          "kind": "a",
+          "text": "Get a Quote"
+        }
+      ]
+    },
+    {
+      "zone": "footer",
+      "blocks": [
+        {
+          "kind": "span",
+          "text": "Drone"
+        },
+        {
+          "kind": "span",
+          "text": "Cleaning"
+        },
+        {
+          "kind": "span",
+          "text": ".ca"
+        },
+        {
+          "kind": "p",
+          "text": "Canada's first drone-powered exterior cleaning network. Safer. Faster. Greener."
+        },
+        {
+          "kind": "span",
+          "text": "Proudly Canadian"
+        },
+        {
+          "kind": "h4",
+          "text": "Services"
+        },
+        {
+          "kind": "a",
+          "text": "Window Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Solar Panel Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Building Facade Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Pressure Washing"
+        },
+        {
+          "kind": "a",
+          "text": "Roof Cleaning"
+        },
+        {
+          "kind": "a",
+          "text": "Gutter Cleaning"
+        },
+        {
+          "kind": "h4",
+          "text": "Cities"
+        },
+        {
+          "kind": "a",
+          "text": "Toronto"
+        },
+        {
+          "kind": "a",
+          "text": "Vancouver"
+        },
+        {
+          "kind": "a",
+          "text": "Calgary"
+        },
+        {
+          "kind": "a",
+          "text": "Ottawa"
+        },
+        {
+          "kind": "a",
+          "text": "Montreal"
+        },
+        {
+          "kind": "a",
+          "text": "Edmonton"
+        },
+        {
+          "kind": "a",
+          "text": "Winnipeg"
+        },
+        {
+          "kind": "a",
+          "text": "Hamilton"
+        },
+        {
+          "kind": "a",
+          "text": "Quebec City"
+        },
+        {
+          "kind": "a",
+          "text": "Halifax"
+        },
+        {
+          "kind": "a",
+          "text": "Saskatoon"
+        },
+        {
+          "kind": "a",
+          "text": "Mississauga"
+        },
+        {
+          "kind": "a",
+          "text": "Victoria"
+        },
+        {
+          "kind": "a",
+          "text": "Regina"
+        },
+        {
+          "kind": "a",
+          "text": "St. John's"
+        },
+        {
+          "kind": "a",
+          "text": "Moncton"
+        },
+        {
+          "kind": "a",
+          "text": "Charlottetown"
+        },
+        {
+          "kind": "h4",
+          "text": "Company"
+        },
+        {
+          "kind": "a",
+          "text": "Technology"
+        },
+        {
+          "kind": "a",
+          "text": "Cost Savings"
+        },
+        {
+          "kind": "a",
+          "text": "Safety & Compliance"
+        },
+        {
+          "kind": "a",
+          "text": "Find an Operator"
+        },
+        {
+          "kind": "a",
+          "text": "Join the Network"
+        },
+        {
+          "kind": "a",
+          "text": "Blog"
+        },
+        {
+          "kind": "h4",
+          "text": "Industries"
+        },
+        {
+          "kind": "a",
+          "text": "Commercial"
+        },
+        {
+          "kind": "a",
+          "text": "Residential"
+        },
+        {
+          "kind": "a",
+          "text": "Solar Farms"
+        },
+        {
+          "kind": "a",
+          "text": "Industrial"
+        },
+        {
+          "kind": "a",
+          "text": "Heritage"
+        },
+        {
+          "kind": "p",
+          "text": "© 2026 DroneCleaning.ca — All rights reserved."
+        },
+        {
+          "kind": "p",
+          "text": "The Future of Clean"
+        }
+      ]
+    },
+    {
+      "zone": "network",
+      "blocks": [
+        {
+          "kind": "p",
+          "text": "Our Network"
+        },
+        {
+          "kind": "a",
+          "text": "Snow.ca Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowGTA.ca GTA Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowRemovalServices.ca National Directory"
+        },
+        {
+          "kind": "a",
+          "text": "University.ca Higher Education"
+        },
+        {
+          "kind": "a",
+          "text": "Subsidy.ca Grants & Funding"
+        },
+        {
+          "kind": "a",
+          "text": "Tampons.ca Period Care"
+        },
+        {
+          "kind": "a",
+          "text": "Pigroast.ca Event Catering"
+        },
+        {
+          "kind": "a",
+          "text": "Stoneworld.ca Stone & Masonry"
+        },
+        {
+          "kind": "a",
+          "text": "Crowdcontrol.ca Event Security"
+        },
+        {
+          "kind": "a",
+          "text": "Nooks.ca Home Décor"
+        },
+        {
+          "kind": "a",
+          "text": "Bigbags.ca Industrial Packaging"
+        },
+        {
+          "kind": "a",
+          "text": "BestDecks.ca Deck Building"
+        },
+        {
+          "kind": "a",
+          "text": "GraffitiRemoval.ca Graffiti Removal"
+        },
+        {
+          "kind": "a",
+          "text": "Snow.ca Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowGTA.ca GTA Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowRemovalServices.ca National Directory"
+        },
+        {
+          "kind": "a",
+          "text": "University.ca Higher Education"
+        },
+        {
+          "kind": "a",
+          "text": "Subsidy.ca Grants & Funding"
+        },
+        {
+          "kind": "a",
+          "text": "Tampons.ca Period Care"
+        },
+        {
+          "kind": "a",
+          "text": "Pigroast.ca Event Catering"
+        },
+        {
+          "kind": "a",
+          "text": "Stoneworld.ca Stone & Masonry"
+        },
+        {
+          "kind": "a",
+          "text": "Crowdcontrol.ca Event Security"
+        },
+        {
+          "kind": "a",
+          "text": "Nooks.ca Home Décor"
+        },
+        {
+          "kind": "a",
+          "text": "Bigbags.ca Industrial Packaging"
+        },
+        {
+          "kind": "a",
+          "text": "BestDecks.ca Deck Building"
+        },
+        {
+          "kind": "a",
+          "text": "GraffitiRemoval.ca Graffiti Removal"
+        },
+        {
+          "kind": "a",
+          "text": "Snow.ca Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowGTA.ca GTA Snow Removal"
+        },
+        {
+          "kind": "a",
+          "text": "SnowRemovalServices.ca National Directory"
+        },
+        {
+          "kind": "a",
+          "text": "University.ca Higher Education"
+        },
+        {
+          "kind": "a",
+          "text": "Subsidy.ca Grants & Funding"
+        },
+        {
+          "kind": "a",
+          "text": "Tampons.ca Period Care"
+        },
+        {
+          "kind": "a",
+          "text": "Pigroast.ca Event Catering"
+        },
+        {
+          "kind": "a",
+          "text": "Stoneworld.ca Stone & Masonry"
+        },
+        {
+          "kind": "a",
+          "text": "Crowdcontrol.ca Event Security"
+        },
+        {
+          "kind": "a",
+          "text": "Nooks.ca Home Décor"
+        },
+        {
+          "kind": "a",
+          "text": "Bigbags.ca Industrial Packaging"
+        },
+        {
+          "kind": "a",
+          "text": "BestDecks.ca Deck Building"
+        },
+        {
+          "kind": "a",
+          "text": "GraffitiRemoval.ca Graffiti Removal"
+        }
+      ]
+    }
+  ],
+  "anchors": [
+    {
+      "zone": "skip",
+      "text": "Skip to content",
+      "href": "#main",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "#main"
+    },
+    {
+      "zone": "header",
+      "text": "DroneCleaning.ca",
+      "href": "/",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/"
+    },
+    {
+      "zone": "header",
+      "text": "Services",
+      "href": "/services",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services"
+    },
+    {
+      "zone": "header",
+      "text": "Technology",
+      "href": "/technology",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/technology"
+    },
+    {
+      "zone": "header",
+      "text": "Cost Savings",
+      "href": "/cost-comparison",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cost-comparison"
+    },
+    {
+      "zone": "header",
+      "text": "Industries",
+      "href": "/industries",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries"
+    },
+    {
+      "zone": "header",
+      "text": "Cities",
+      "href": "/cities",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities"
+    },
+    {
+      "zone": "header",
+      "text": "Blog",
+      "href": "/blog",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog"
+    },
+    {
+      "zone": "header",
+      "text": "For Operators",
+      "href": "/for-operators",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/for-operators"
+    },
+    {
+      "zone": "header",
+      "text": "EN",
+      "href": "/blog/transport-canada-drone-regulations-2026",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog/transport-canada-drone-regulations-2026"
+    },
+    {
+      "zone": "header",
+      "text": "FR",
+      "href": "/fr",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/fr/blogue/reglements-drones-transports-canada-2026"
+    },
+    {
+      "zone": "header",
+      "text": "Get a Quote",
+      "href": "/get-a-quote",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/get-a-quote"
+    },
+    {
+      "zone": "main",
+      "text": "Get a Free Quote →",
+      "href": "/get-a-quote",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/get-a-quote"
+    },
+    {
+      "zone": "main",
+      "text": "Technology How Drone Cleaning Works: The Complete Guide From AI flight planning to precision spray systems — everything you need to know about how drones are revolutionizing exterior cleaning.",
+      "href": "/blog/how-drone-cleaning-works",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog/how-drone-cleaning-works"
+    },
+    {
+      "zone": "main",
+      "text": "Cost Savings Drone vs Traditional Cleaning: Real Cost Comparison We break down the numbers — scaffolding rental, rope access teams, and swing stages versus a single drone operator. The savings are staggering.",
+      "href": "/blog/drone-vs-traditional-cleaning-costs",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog/drone-vs-traditional-cleaning-costs"
+    },
+    {
+      "zone": "main",
+      "text": "Solar Dirty Solar Panels Are Costing You 25% — Here's the Fix Canadian weather is tough on solar panels. Snow, pollen, dust, and bird droppings slash efficiency. Drone cleaning restores peak output in hours.",
+      "href": "/blog/solar-panel-cleaning-efficiency",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog/solar-panel-cleaning-efficiency"
+    },
+    {
+      "zone": "footer",
+      "text": "Window Cleaning",
+      "href": "/services/window-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/window-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Solar Panel Cleaning",
+      "href": "/services/solar-panel-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/solar-panel-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Building Facade Cleaning",
+      "href": "/services/building-facade",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/building-facade"
+    },
+    {
+      "zone": "footer",
+      "text": "Pressure Washing",
+      "href": "/services/pressure-washing",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/pressure-washing"
+    },
+    {
+      "zone": "footer",
+      "text": "Roof Cleaning",
+      "href": "/services/roof-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/roof-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Gutter Cleaning",
+      "href": "/services/gutter-cleaning",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/services/gutter-cleaning"
+    },
+    {
+      "zone": "footer",
+      "text": "Toronto",
+      "href": "/cities/toronto",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/toronto"
+    },
+    {
+      "zone": "footer",
+      "text": "Vancouver",
+      "href": "/cities/vancouver",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/vancouver"
+    },
+    {
+      "zone": "footer",
+      "text": "Calgary",
+      "href": "/cities/calgary",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/calgary"
+    },
+    {
+      "zone": "footer",
+      "text": "Ottawa",
+      "href": "/cities/ottawa",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/ottawa"
+    },
+    {
+      "zone": "footer",
+      "text": "Montreal",
+      "href": "/cities/montreal",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/montreal"
+    },
+    {
+      "zone": "footer",
+      "text": "Edmonton",
+      "href": "/cities/edmonton",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/edmonton"
+    },
+    {
+      "zone": "footer",
+      "text": "Winnipeg",
+      "href": "/cities/winnipeg",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/winnipeg"
+    },
+    {
+      "zone": "footer",
+      "text": "Hamilton",
+      "href": "/cities/hamilton",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/hamilton"
+    },
+    {
+      "zone": "footer",
+      "text": "Quebec City",
+      "href": "/cities/quebec-city",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/quebec-city"
+    },
+    {
+      "zone": "footer",
+      "text": "Halifax",
+      "href": "/cities/halifax",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/halifax"
+    },
+    {
+      "zone": "footer",
+      "text": "Saskatoon",
+      "href": "/cities/saskatoon",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/saskatoon"
+    },
+    {
+      "zone": "footer",
+      "text": "Mississauga",
+      "href": "/cities/mississauga",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/mississauga"
+    },
+    {
+      "zone": "footer",
+      "text": "Victoria",
+      "href": "/cities/victoria",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/victoria"
+    },
+    {
+      "zone": "footer",
+      "text": "Regina",
+      "href": "/cities/regina",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/regina"
+    },
+    {
+      "zone": "footer",
+      "text": "St. John's",
+      "href": "/cities/st-johns",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/st-johns"
+    },
+    {
+      "zone": "footer",
+      "text": "Moncton",
+      "href": "/cities/moncton",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/moncton"
+    },
+    {
+      "zone": "footer",
+      "text": "Charlottetown",
+      "href": "/cities/charlottetown",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cities/charlottetown"
+    },
+    {
+      "zone": "footer",
+      "text": "Technology",
+      "href": "/technology",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/technology"
+    },
+    {
+      "zone": "footer",
+      "text": "Cost Savings",
+      "href": "/cost-comparison",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/cost-comparison"
+    },
+    {
+      "zone": "footer",
+      "text": "Safety & Compliance",
+      "href": "/compliance",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/compliance"
+    },
+    {
+      "zone": "footer",
+      "text": "Find an Operator",
+      "href": "/operators",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/operators"
+    },
+    {
+      "zone": "footer",
+      "text": "Join the Network",
+      "href": "/for-operators",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/for-operators"
+    },
+    {
+      "zone": "footer",
+      "text": "Blog",
+      "href": "/blog",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/blog"
+    },
+    {
+      "zone": "footer",
+      "text": "Commercial",
+      "href": "/industries/commercial-buildings",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/commercial-buildings"
+    },
+    {
+      "zone": "footer",
+      "text": "Residential",
+      "href": "/industries/residential-high-rise",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/residential-high-rise"
+    },
+    {
+      "zone": "footer",
+      "text": "Solar Farms",
+      "href": "/industries/solar-farms",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/solar-farms"
+    },
+    {
+      "zone": "footer",
+      "text": "Industrial",
+      "href": "/industries/warehouses",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/warehouses"
+    },
+    {
+      "zone": "footer",
+      "text": "Heritage",
+      "href": "/industries/heritage-buildings",
+      "rel": "",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "/industries/heritage-buildings"
+    },
+    {
+      "zone": "network",
+      "text": "Snow.ca Snow Removal",
+      "href": "https://snow-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snow-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowGTA.ca GTA Snow Removal",
+      "href": "https://snowgta-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowgta-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowRemovalServices.ca National Directory",
+      "href": "https://snowremovalservices-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowremovalservices-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "University.ca Higher Education",
+      "href": "https://university-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://university-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Subsidy.ca Grants & Funding",
+      "href": "https://subsidy-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://subsidy-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Tampons.ca Period Care",
+      "href": "https://tampons-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://tampons-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Pigroast.ca Event Catering",
+      "href": "https://pigroast-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://pigroast-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Stoneworld.ca Stone & Masonry",
+      "href": "https://stoneworld-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://stoneworld-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Crowdcontrol.ca Event Security",
+      "href": "https://crowdcontrol-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://crowdcontrol-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Nooks.ca Home Décor",
+      "href": "https://nooks-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://nooks-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Bigbags.ca Industrial Packaging",
+      "href": "https://bigbags-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bigbags-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "BestDecks.ca Deck Building",
+      "href": "https://bestdecks.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bestdecks.ca"
+    },
+    {
+      "zone": "network",
+      "text": "GraffitiRemoval.ca Graffiti Removal",
+      "href": "https://graffitiremoval.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://graffitiremoval.ca"
+    },
+    {
+      "zone": "network",
+      "text": "Snow.ca Snow Removal",
+      "href": "https://snow-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snow-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowGTA.ca GTA Snow Removal",
+      "href": "https://snowgta-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowgta-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowRemovalServices.ca National Directory",
+      "href": "https://snowremovalservices-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowremovalservices-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "University.ca Higher Education",
+      "href": "https://university-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://university-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Subsidy.ca Grants & Funding",
+      "href": "https://subsidy-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://subsidy-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Tampons.ca Period Care",
+      "href": "https://tampons-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://tampons-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Pigroast.ca Event Catering",
+      "href": "https://pigroast-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://pigroast-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Stoneworld.ca Stone & Masonry",
+      "href": "https://stoneworld-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://stoneworld-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Crowdcontrol.ca Event Security",
+      "href": "https://crowdcontrol-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://crowdcontrol-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Nooks.ca Home Décor",
+      "href": "https://nooks-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://nooks-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Bigbags.ca Industrial Packaging",
+      "href": "https://bigbags-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bigbags-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "BestDecks.ca Deck Building",
+      "href": "https://bestdecks.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bestdecks.ca"
+    },
+    {
+      "zone": "network",
+      "text": "GraffitiRemoval.ca Graffiti Removal",
+      "href": "https://graffitiremoval.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://graffitiremoval.ca"
+    },
+    {
+      "zone": "network",
+      "text": "Snow.ca Snow Removal",
+      "href": "https://snow-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snow-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowGTA.ca GTA Snow Removal",
+      "href": "https://snowgta-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowgta-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "SnowRemovalServices.ca National Directory",
+      "href": "https://snowremovalservices-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://snowremovalservices-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "University.ca Higher Education",
+      "href": "https://university-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://university-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Subsidy.ca Grants & Funding",
+      "href": "https://subsidy-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://subsidy-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Tampons.ca Period Care",
+      "href": "https://tampons-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://tampons-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Pigroast.ca Event Catering",
+      "href": "https://pigroast-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://pigroast-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Stoneworld.ca Stone & Masonry",
+      "href": "https://stoneworld-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://stoneworld-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Crowdcontrol.ca Event Security",
+      "href": "https://crowdcontrol-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://crowdcontrol-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Nooks.ca Home Décor",
+      "href": "https://nooks-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://nooks-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "Bigbags.ca Industrial Packaging",
+      "href": "https://bigbags-ca.vercel.app",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bigbags-ca.vercel.app"
+    },
+    {
+      "zone": "network",
+      "text": "BestDecks.ca Deck Building",
+      "href": "https://bestdecks.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://bestdecks.ca"
+    },
+    {
+      "zone": "network",
+      "text": "GraffitiRemoval.ca Graffiti Removal",
+      "href": "https://graffitiremoval.ca",
+      "rel": "noopener noreferrer",
+      "title": "",
+      "ariaLabel": "",
+      "renderedHref": "https://graffitiremoval.ca"
+    }
+  ],
+  "media": [
+    {
+      "src": "/images/442587.webp",
+      "alt": "Transport Canada Drone Regulations: 2026 Guide for Commercial Operators — drone cleaning insights",
+      "class": "w-full h-full object-cover opacity-30"
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "attrs": {
+        "aria-label": "Menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "",
+      "attrs": {
+        "aria-label": "Scroll left"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "",
+      "attrs": {
+        "aria-label": "Scroll right"
+      }
+    }
+  ],
+  "tables": [],
+  "questions": []
+}

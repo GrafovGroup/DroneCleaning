@@ -1,0 +1,214 @@
+{
+  "browser": "159.0.8154.107",
+  "playwright": "1.62.1",
+  "start": "2026-12-17T07:05:50.624Z",
+  "mode": "capture",
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 960
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "end": "2026-12-17T07:08:58.360Z",
+  "problems": [
+    {
+      "source": "/blog",
+      "device": "mobile",
+      "error": "Screenshot and page dimensions differ",
+      "size": [
+        495,
+        5487
+      ],
+      "extent": [
+        390,
+        5487
+      ]
+    },
+    {
+      "source": "/for-operators",
+      "device": "mobile",
+      "error": "Screenshot and page dimensions differ",
+      "size": [
+        408,
+        6066
+      ],
+      "extent": [
+        390,
+        6066
+      ]
+    },
+    {
+      "source": "/fr/blogue",
+      "device": "mobile",
+      "error": "Screenshot and page dimensions differ",
+      "size": [
+        495,
+        5579
+      ],
+      "extent": [
+        390,
+        5579
+      ]
+    },
+    {
+      "source": "/fr/industries/batiments-patrimoniaux",
+      "device": "mobile",
+      "error": "Screenshot and page dimensions differ",
+      "size": [
+        430,
+        5185
+      ],
+      "extent": [
+        390,
+        5185
+      ]
+    },
+    {
+      "source": "/fr/industries/entrepots",
+      "device": "mobile",
+      "error": "Screenshot and page dimensions differ",
+      "size": [
+        430,
+        5189
+      ],
+      "extent": [
+        390,
+        5189
+      ]
+    },
+    {
+      "source": "/fr/industries/fermes-solaires",
+      "device": "mobile",
+      "error": "Screenshot and page dimensions differ",
+      "size": [
+        430,
+        5088
+      ],
+      "extent": [
+        390,
+        5088
+      ]
+    },
+    {
+      "source": "/fr/industries/tours-residentielles",
+      "device": "mobile",
+      "error": "Screenshot and page dimensions differ",
+      "size": [
+        430,
+        5179
+      ],
+      "extent": [
+        390,
+        5179
+      ]
+    },
+    {
+      "source": "/fr/industries/immeubles-commerciaux",
+      "device": "mobile",
+      "error": "Screenshot and page dimensions differ",
+      "size": [
+        430,
+        5359
+      ],
+      "extent": [
+        390,
+        5359
+      ]
+    },
+    {
+      "source": "/fr/technologie",
+      "device": "mobile",
+      "error": "Screenshot and page dimensions differ",
+      "size": [
+        495,
+        8155
+      ],
+      "extent": [
+        390,
+        8155
+      ]
+    },
+    {
+      "source": "/industries/commercial-buildings",
+      "device": "mobile",
+      "error": "Screenshot and page dimensions differ",
+      "size": [
+        430,
+        5939
+      ],
+      "extent": [
+        390,
+        5939
+      ]
+    },
+    {
+      "source": "/industries/heritage-buildings",
+      "device": "mobile",
+      "error": "Screenshot and page dimensions differ",
+      "size": [
+        430,
+        5016
+      ],
+      "extent": [
+        390,
+        5016
+      ]
+    },
+    {
+      "source": "/industries/residential-high-rise",
+      "device": "mobile",
+      "error": "Screenshot and page dimensions differ",
+      "size": [
+        430,
+        5612
+      ],
+      "extent": [
+        390,
+        5612
+      ]
+    },
+    {
+      "source": "/industries/solar-farms",
+      "device": "mobile",
+      "error": "Screenshot and page dimensions differ",
+      "size": [
+        430,
+        4835
+      ],
+      "extent": [
+        390,
+        4835
+      ]
+    },
+    {
+      "source": "/industries/warehouses",
+      "device": "mobile",
+      "error": "Screenshot and page dimensions differ",
+      "size": [
+        430,
+        5846
+      ],
+      "extent": [
+        390,
+        5846
+      ]
+    },
+    {
+      "source": "/technology",
+      "device": "mobile",
+      "error": "Screenshot and page dimensions differ",
+      "size": [
+        495,
+        7713
+      ],
+      "extent": [
+        390,
+        7713
+      ]
+    }
+  ]
+}

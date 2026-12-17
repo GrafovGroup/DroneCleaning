@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Bâtiments patrimoniaux",
+      "description": "Les bâtiments patrimoniaux exigent des méthodes de nettoyage délicates. Nos drones utilisent une pression ajustable et des solutions écologiques pour nettoyer sans endommager les surfaces historiques.",
+      "url": "https://dronecleaning.ca/fr/industries/batiments-patrimoniaux",
+      "serviceType": "Nettoyage par drone — Bâtiments patrimoniaux",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Industries",
+          "item": "https://dronecleaning.ca/fr/industries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bâtiments patrimoniaux",
+          "item": "https://dronecleaning.ca/fr/industries/batiments-patrimoniaux"
+        }
+      ]
+    }
+  ]
+]

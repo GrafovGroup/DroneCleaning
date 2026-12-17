@@ -1,0 +1,30 @@
+[
+  {
+    "num": "2,500+",
+    "label": "Buildings Cleaned",
+    "Icon": {
+      "reference": "d.HiBuildingOffice2"
+    }
+  },
+  {
+    "num": "58%",
+    "label": "Average Cost Savings",
+    "Icon": {
+      "reference": "d.HiCurrencyDollar"
+    }
+  },
+  {
+    "num": "100%",
+    "label": "Safety Record",
+    "Icon": {
+      "reference": "d.HiShieldCheck"
+    }
+  },
+  {
+    "num": "80%",
+    "label": "Less Water Used",
+    "Icon": {
+      "reference": "d.HiSparkles"
+    }
+  }
+]

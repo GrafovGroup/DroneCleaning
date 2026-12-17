@@ -1,0 +1,91 @@
+{
+  "pageCount": 298,
+  "language": {
+    "en": 149,
+    "fr": 149
+  },
+  "templates": {
+    "home": 2,
+    "directory": 8,
+    "article": 12,
+    "city": 34,
+    "compliance": 2,
+    "calculator": 2,
+    "recruitment": 2,
+    "legal": 4,
+    "industry": 10,
+    "operators": 2,
+    "service": 12,
+    "local-service": 204,
+    "quote": 2,
+    "technology": 2
+  },
+  "sitemapURLs": 226,
+  "otherURLs": 72,
+  "distinctTitle": 298,
+  "distinctDescription": 298,
+  "distinctMainCopy": 298,
+  "resourceSearchRows": 1453,
+  "languagePairs": 149,
+  "reciprocalPairs": 149,
+  "internalAnchors": 15222,
+  "internalDestinationsExcludingFragments": 300,
+  "fragmentReferences": 298,
+  "externalAnchors": 11622,
+  "externalDestinations": 13,
+  "external404": 11,
+  "languageLinkUpdatedAfterRender": 296,
+  "incomingLinksFromNoOtherPage": 76,
+  "depthFromEitherHome": {
+    "0": 2,
+    "1": 82,
+    "2": 138,
+    "unreachable": 76
+  },
+  "issues": {
+    "og image dimensions": 298,
+    "twitter image dimensions": 298,
+    "missing sentence space in local pricing paragraph": 204,
+    "unreachable from either home by initial HTML anchors": 76
+  },
+  "queryResponses": 20,
+  "queryPreselection": 14,
+  "sameHTMLAsBase": 20,
+  "migrationRows": 1104,
+  "identicalWWW": 386,
+  "httpStatusCounts": {
+    "301": 2,
+    "200": 775,
+    "404": 30,
+    "308": 297
+  },
+  "soft404": 3,
+  "browserDataSets": 28,
+  "jsonLDScripts": 300,
+  "objectsByType": {
+    "Organization": 2,
+    "WebSite": 1,
+    "Service": 261,
+    "BreadcrumbList": 285,
+    "FAQPage": 2,
+    "Article": 12
+  },
+  "businessRows": {
+    "articles": 12,
+    "services": 12,
+    "cities": 34,
+    "industries": 10,
+    "questions": 30,
+    "compliance": 12,
+    "earnings": 8,
+    "operators": 12,
+    "equipment": 16
+  },
+  "matchingFAQEntries": 30,
+  "htmlTables": 0,
+  "headings": 2995,
+  "images": 408,
+  "imagesMissingAlt": 0,
+  "imageURLs": 33,
+  "missingImageDimensions": 0
+}

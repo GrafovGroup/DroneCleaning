@@ -1,0 +1,8 @@
+work/
+private/
+recovery-checks/
+*.zip
+*.local
+*.tmp
+__pycache__/
+.DS_Store

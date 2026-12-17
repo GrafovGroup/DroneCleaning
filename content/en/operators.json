@@ -1,0 +1,68 @@
+[
+  {
+    "name": "SkyClean Toronto",
+    "city": "Toronto",
+    "rating": 4.9,
+    "jobs": 340,
+    "specialties": [
+      "Window Cleaning",
+      "Facade"
+    ],
+    "certified": true
+  },
+  {
+    "name": "Pacific Drone Wash",
+    "city": "Vancouver",
+    "rating": 4.8,
+    "jobs": 215,
+    "specialties": [
+      "Solar Panels",
+      "Roof"
+    ],
+    "certified": true
+  },
+  {
+    "name": "Prairie Sky Services",
+    "city": "Calgary",
+    "rating": 4.9,
+    "jobs": 180,
+    "specialties": [
+      "Industrial",
+      "Pressure Washing"
+    ],
+    "certified": true
+  },
+  {
+    "name": "Capital Clean Drones",
+    "city": "Ottawa",
+    "rating": 4.7,
+    "jobs": 95,
+    "specialties": [
+      "Heritage",
+      "Government"
+    ],
+    "certified": true
+  },
+  {
+    "name": "Aéro-Nettoyage MTL",
+    "city": "Montreal",
+    "rating": 4.8,
+    "jobs": 160,
+    "specialties": [
+      "Condo Towers",
+      "Facade"
+    ],
+    "certified": true
+  },
+  {
+    "name": "Great Lakes Drone Co.",
+    "city": "Toronto",
+    "rating": 4.6,
+    "jobs": 120,
+    "specialties": [
+      "Solar Farms",
+      "Warehouse"
+    ],
+    "certified": true
+  }
+]

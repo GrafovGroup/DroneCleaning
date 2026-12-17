@@ -1,0 +1,19 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Drone vs nettoyage traditionnel : Comparaison réelle des coûts",
+    "description": "Nous décomposons les chiffres — location d'échafaudage, équipes d'accès par corde et nacelles versus un seul opérateur de drone. Les économies sont stupéfiantes.",
+    "datePublished": "2026-01-10",
+    "author": {
+      "@type": "Organization",
+      "name": "Équipe éditoriale DroneCleaning.ca"
+    },
+    "publisher": {
+      "@id": "https://dronecleaning.ca/#organization"
+    },
+    "mainEntityOfPage": "https://dronecleaning.ca/fr/blogue/drone-vs-nettoyage-traditionnel-couts",
+    "image": "https://dronecleaning.ca/images/4386431.webp",
+    "inLanguage": "fr-CA"
+  }
+]

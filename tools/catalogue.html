@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en-CA">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>DroneCleaning.ca · Archive catalogue</title>
+<style>
+* { box-sizing:border-box }
+:root { font: 100%/1.5 system-ui,sans-serif; color:#102435; background:#f0f4f6; --accent:#00567a; --secondary:#426077; --rule:#c9d5dc }
+body { margin:0 }
+main, header>div { width:min(1120px,94%); margin:auto }
+header { background:#102435; color:white; padding:1.5rem 0 1.8rem; border-bottom:.25rem solid #00aad1 }
+header p { font:600 .83rem/1.4 ui-monospace,monospace; letter-spacing:.12em; color:#99eaff; margin:0 }
+h1 { font-size:clamp(1.8rem,5vw,2.7rem); margin:.25rem 0 .3rem; letter-spacing:-.04em; line-height:1.18 }
+h2 { font-size:1.15rem; line-height:1.35; margin:.35rem 0 }
+header a { color:#fff }
+nav { margin-top:1rem }
+a { color:var(--accent); text-underline-offset:.2em; font-weight:600 }
+a:hover { text-decoration-thickness:.16em }
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible { outline:3px solid #e47d0b; outline-offset:3px }
+article { background:white; border:1px solid var(--rule); padding:1.2rem 1.35rem; border-radius:.55rem; margin:.75rem 0; overflow-wrap:anywhere }
+article p { margin:.5rem 0; max-width:84ch }
+small { color:var(--secondary); font-size:.88rem; display:block }
+code { font-size:.88rem; color:var(--secondary); display:block }
+.controls { display:grid; align-items:end; gap:.7rem; margin:1.3rem 0 .9rem; grid-template-columns:1.3fr 3fr 1.2fr 1.4fr auto }
+label { display:block; color:#29455b; font-size:.88rem; font-weight:650; min-width:0 }
+button,select,input { color:#102435; font:normal 1rem/1.4 system-ui,sans-serif; border:1px solid #7e99ab; background:white; border-radius:.4rem; padding:.5rem; min-height:2.8rem }
+button { background:var(--accent); color:white; cursor:pointer; font-weight:600; border-color:var(--accent); padding-inline:1rem }
+select,input { display:block; margin-top:.3rem; width:100% }
+#count { font-weight:700 }
+#shared { display:inline; width:1.1rem; min-height:1.1rem; margin:0 .35rem 0 0; vertical-align:middle }
+#scope { margin-bottom:1rem; width:fit-content }
+.links,nav,.status { display:flex; align-items:center; flex-wrap:wrap; gap:.5rem 1.1rem }
+.links { margin-top:.9rem }
+.status { justify-content:space-between }
+#more { display:block; margin:1rem auto 3rem }
+#more[hidden] { display:none }
+details { margin-top:.6rem }
+summary { cursor:pointer; font-weight:600; color:var(--accent) }
+.copy { white-space:pre-line; max-width:80ch; margin-top:.5rem; line-height:1.64 }
+@media(max-width:820px) {
+ .controls { grid-template-columns:1fr 1fr }
+ label:nth-child(2) { grid-area:1/1/2/3 }
+ article { padding:.9rem 1rem }
+}
+</style>
+<header><div>
+<p>DRONECLEANING.CA &nbsp; / &nbsp; 17 DEC 2026</p>
+<h1>Archive catalogue</h1>
+Search the English and French pages or find an archived response by URL, path or checksum.
+<nav><a href="pages.csv">Pages CSV</a><a href="../seo/language-pairs.csv">Translation map</a><a href="../seo/migration.csv">Migration plan</a><a href="summary.json">Counts</a><a href="../docs/CONTENT.md">Content guide</a></nav>
+</div></header>
+<main>
+<div class="controls">
+<label>Collection<select id="collection"><option value="pages">Pages</option><option value="resources">Responses</option></select></label>
+<label>Search<input id="term" type="search" placeholder="Try façade, Toronto, 120K…" autocomplete="off"></label>
+<label><span id="languageLabel">Language</span><select id="language"></select></label>
+<label><span id="groupLabel">Page type</span><select id="group"></select></label>
+<button id="reset">Reset</button>
+</div>
+<label id="scope"><input id="shared" type="checkbox">Include shared navigation and footer text</label>
+<div class="status"><output id="count" aria-live="polite"></output><small id="note"></small></div>
+<noscript>Enable JavaScript for local filtering or open pages.csv above.</noscript>
+<section id="results" aria-label="Results"></section>
+<button id="more" hidden>Show more</button>
+</main>
+<script type="application/json" id="catalogue">%%CATALOGUE%%</script>
+<script>
+'use strict'
+const byId=id=>document.getElementById(id)
+const data=JSON.parse(byId('catalogue').textContent)
+const [collection,term,language,group,count,results,more,note]=['collection','term','language','group','count','results','more','note'].map(byId)
+const fold=x=>String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+const pageMode=()=>collection.value==='pages'
+let records, matches, shown, field1, field2
+function choices(target,field) {
+  const items=Array.from(new Set(records.map(r=>String(r[field])))).sort()
+  target.replaceChildren(new Option('All',''),...items.map(t=>new Option(t,t)))
+}
+function configure() {
+  const pages=pageMode()
+  byId('scope').style.display=pages?'block':'none'
+  byId('shared').checked=false
+  field1=pages?'lang':'status'
+  field2=pages?'template':'kind'
+  records=data[collection.value]
+  byId('languageLabel').textContent=pages?'Language':'HTTP status'
+  byId('groupLabel').textContent=pages?'Page type':'Response type'
+  term.placeholder=pages?'Try façade, Toronto, 120K…':'Try 404, .woff2, a path or SHA-256…'
+  choices(language,field1)
+  choices(group,field2)
+  note.textContent=pages?'Preview links require the local server on port 8000.':'Originals may contain live scripts. Inspect them as files.'
+  filter()
+}
+function element(parent,tag,text,css) {
+  const child=document.createElement(tag)
+  if (text!==undefined) child.textContent=text
+  if (css) child.className=css
+  parent.append(child)
+  return child
+}
+function link(parent,title,url) {
+  const a=element(parent,'a',title)
+  a.href=url
+  return a
+}
+function renderPage(article,r) {
+  article.lang=r.lang
+  element(article,'small',[r.lang.toUpperCase(),r.template,r.sitemap?'Sitemap':'Outside sitemap',
+    r.depth===null?'Unlinked':'Link depth '+r.depth].join(' · '))
+  element(article,'h2',r.title)
+  element(article,'code',r.path)
+  element(article,'p',r.description)
+  element(article,'small',r.types.join(' · '))
+  const details=element(article,'details')
+  element(details,'summary',r.lang==='en'?'Read page text':'Lire le texte')
+  element(details,'div',r.text,'copy')
+  if(r.extra) {
+    const aux=element(article,'details')
+    element(aux,'summary',r.lang==='en'?'Additional source text':'Textes supplémentaires des sources')
+    element(aux,'div',r.extra,'copy')
+  }
+  if(byId('shared').checked) {
+    const common=element(article,'details')
+    element(common,'summary',r.lang==='en'?'Navigation and footer':'Navigation et pied de page')
+    element(common,'div',r.shared,'copy')
+  }
+  const links=element(article,'div',undefined,'links')
+  link(links,'Markdown',r.md)
+  link(links,'JSON',r.data)
+  const other=data.pages.find(item=>item.url===r.counterpart)
+  if(other) {
+    const a=link(links,other.lang.toUpperCase()+' translation',other.md)
+    a.title=other.path
+  }
+  link(links,'Local preview','http://127.0.0.1:8000'+r.path)
+}
+function renderResource(article,r) {
+  element(article,'small',[r.group,r.kind,'HTTP '+r.status,r.mime,r.bytes.toLocaleString('en-CA')+' bytes'].filter(Boolean).join(' · '))
+  element(article,'h2',r.url)
+  if(r.redirect) element(article,'p','→ '+r.redirect)
+  element(article,'code',r.file)
+  element(article,'code','SHA-256  '+r.sha256)
+}
+function show() {
+  const fragment=document.createDocumentFragment()
+  for (const row of matches.slice(shown, shown+30)) {
+    const article=element(fragment,'article')
+    if(pageMode()) renderPage(article,row)
+    else renderResource(article,row)
+    shown+=1
+  }
+  results.append(fragment)
+  count.textContent=matches.length+' of '+records.length+' '+collection.value
+  more.hidden=shown>=matches.length
+  more.textContent='Show next '+Math.min(30,matches.length-shown)
+  if(!matches.length) element(results,'p','No matches. Try fewer words or reset the filters.')
+}
+function filter() {
+  const words=fold(term.value).split(/\s+/).filter(Boolean)
+  matches=records.filter(r=>{
+    if (language.value && String(r[field1])!==language.value) return false
+    if (group.value && String(r[field2])!==group.value) return false
+    if (!words.length) return true
+    if (!r._search) {
+      const {shared,...fields}=r
+      r._search=fold(Object.values(fields).join(' '))
+      r._shared=fold(shared||'')
+    }
+    return words.every(w=>r._search.includes(w)||(byId('shared').checked&&r._shared.includes(w)))
+  })
+  results.replaceChildren()
+  shown=0
+  show()
+}
+collection.addEventListener('change',configure)
+term.addEventListener('input',filter)
+byId('shared').addEventListener('change',filter)
+group.addEventListener('change',filter)
+language.addEventListener('change',filter)
+byId('reset').addEventListener('click',()=>{term.value=''; configure(); term.focus()})
+more.addEventListener('click',show)
+configure()
+</script>
+</html>

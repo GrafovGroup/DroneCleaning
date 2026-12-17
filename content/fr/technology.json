@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Planification de vol par IA",
+    "Icon": {
+      "reference": "a.HiCpuChip"
+    },
+    "desc": "Notre IA analyse les plans d'immeuble et les modèles 3D pour générer des trajectoires de vol optimales. Chaque fenêtre, chaque panneau, chaque surface est cartographié avant le décollage du drone."
+  },
+  {
+    "title": "Systèmes de pulvérisation de précision",
+    "Icon": {
+      "reference": "a.HiBeaker"
+    },
+    "desc": "Des buses conçues sur mesure délivrent la bonne pression pour chaque type de surface. De la brume douce pour la pierre patrimoniale à la haute pression pour la crasse industrielle."
+  },
+  {
+    "title": "Évitement d'obstacles LiDAR",
+    "Icon": {
+      "reference": "a.HiSignal"
+    },
+    "desc": "Des capteurs LiDAR multidirectionnels détectent les obstacles en temps réel — rebords de fenêtres, unités CVC, balcons — assurant un vol de proximité sécuritaire."
+  },
+  {
+    "title": "Surveillance HD en temps réel",
+    "Icon": {
+      "reference": "a.HiVideoCamera"
+    },
+    "desc": "Les opérateurs surveillent le nettoyage via un flux 4K en direct. La vision par ordinateur IA détecte les zones manquées et ajuste automatiquement le parcours de nettoyage."
+  },
+  {
+    "title": "Retour et recharge autonomes",
+    "Icon": {
+      "reference": "a.HiBolt"
+    },
+    "desc": "Gestion intelligente de la batterie. Les drones retournent automatiquement à la base pour se recharger et remplir la solution, puis reprennent exactement là où ils se sont arrêtés."
+  },
+  {
+    "title": "Inspection post-nettoyage",
+    "Icon": {
+      "reference": "a.HiCheckBadge"
+    },
+    "desc": "Après le nettoyage, les drones effectuent un survol de vérification. La vision par ordinateur confirme une couverture à 100 % et génère une documentation avant/après."
+  }
+]

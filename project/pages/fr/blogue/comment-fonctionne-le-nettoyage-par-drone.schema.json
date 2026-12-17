@@ -1,0 +1,19 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Comment fonctionne le nettoyage par drone : Le guide complet",
+    "description": "De la planification de vol par IA aux systèmes de pulvérisation de précision — tout ce que vous devez savoir sur la façon dont les drones révolutionnent le nettoyage extérieur.",
+    "datePublished": "2026-01-15",
+    "author": {
+      "@type": "Organization",
+      "name": "Équipe éditoriale DroneCleaning.ca"
+    },
+    "publisher": {
+      "@id": "https://dronecleaning.ca/#organization"
+    },
+    "mainEntityOfPage": "https://dronecleaning.ca/fr/blogue/comment-fonctionne-le-nettoyage-par-drone",
+    "image": "https://dronecleaning.ca/images/724921.webp",
+    "inLanguage": "fr-CA"
+  }
+]

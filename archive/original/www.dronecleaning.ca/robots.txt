@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://dronecleaning.ca
+Sitemap: https://dronecleaning.ca/sitemap.xml

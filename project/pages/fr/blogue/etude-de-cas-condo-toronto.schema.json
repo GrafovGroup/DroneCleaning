@@ -1,0 +1,19 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Étude de cas : Un condo de 45 étages à Toronto économise 120 000 $ avec le nettoyage par drone",
+    "description": "Un conseil de copropriété de Harbourfront est passé de l'accès traditionnel par corde au nettoyage par drone et a réduit les coûts de 58 % tout en complétant le travail 4x plus rapidement.",
+    "datePublished": "2025-12-20",
+    "author": {
+      "@type": "Organization",
+      "name": "Équipe éditoriale DroneCleaning.ca"
+    },
+    "publisher": {
+      "@id": "https://dronecleaning.ca/#organization"
+    },
+    "mainEntityOfPage": "https://dronecleaning.ca/fr/blogue/etude-de-cas-condo-toronto",
+    "image": "https://dronecleaning.ca/images/2665834.webp",
+    "inLanguage": "fr-CA"
+  }
+]

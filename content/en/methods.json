@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Scaffolding",
+    "costMultiplier": 1,
+    "timeMultiplier": 1,
+    "risk": "High",
+    "color": "bg-red-ca"
+  },
+  {
+    "name": "Rope Access",
+    "costMultiplier": 0.65,
+    "timeMultiplier": 0.7,
+    "risk": "Very High",
+    "color": "bg-signal"
+  },
+  {
+    "name": "Swing Stage",
+    "costMultiplier": 0.8,
+    "timeMultiplier": 0.85,
+    "risk": "High",
+    "color": "bg-gold"
+  },
+  {
+    "name": "Drone Cleaning",
+    "costMultiplier": 0.38,
+    "timeMultiplier": 0.2,
+    "risk": "Minimal",
+    "color": "bg-sky-electric"
+  }
+]

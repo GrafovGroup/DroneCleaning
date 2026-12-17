@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Fermes solaires",
+      "description": "Les installations solaires à grande échelle ne peuvent pas se permettre des pertes d'efficacité. Notre flotte de drones autonomes nettoie des centaines de panneaux par heure avec une précision guidée par GPS.",
+      "url": "https://dronecleaning.ca/fr/industries/fermes-solaires",
+      "serviceType": "Nettoyage par drone — Fermes solaires",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Industries",
+          "item": "https://dronecleaning.ca/fr/industries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Fermes solaires",
+          "item": "https://dronecleaning.ca/fr/industries/fermes-solaires"
+        }
+      ]
+    }
+  ]
+]

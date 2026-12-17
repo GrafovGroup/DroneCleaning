@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Charlottetown",
+      "description": "Charlottetown allie une architecture patrimoniale chérie à un secteur touristique et commercial en croissance. L'air salin de l'île et une saison estivale active rendent le nettoyage doux et précis par drone idéal pour les façades historiques et les repères civiques.",
+      "url": "https://dronecleaning.ca/fr/villes/charlottetown",
+      "serviceType": "Nettoyage par drone — Charlottetown",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Villes",
+          "item": "https://dronecleaning.ca/fr/villes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Charlottetown",
+          "item": "https://dronecleaning.ca/fr/villes/charlottetown"
+        }
+      ]
+    }
+  ]
+]

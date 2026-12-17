@@ -1,0 +1,58 @@
+[
+  {
+    "label": "Temps de vol",
+    "value": "35-45 min",
+    "Icon": {
+      "reference": "a.HiClock"
+    }
+  },
+  {
+    "label": "Capacité de charge",
+    "value": "Jusqu'à 25 kg",
+    "Icon": {
+      "reference": "a.HiCube"
+    }
+  },
+  {
+    "label": "Altitude max",
+    "value": "120m AGL",
+    "Icon": {
+      "reference": "a.HiArrowsPointingOut"
+    }
+  },
+  {
+    "label": "Plage de pulvérisation",
+    "value": "0-3 000 PSI",
+    "Icon": {
+      "reference": "a.HiBeaker"
+    }
+  },
+  {
+    "label": "Réservoir d'eau",
+    "value": "15L embarqué",
+    "Icon": {
+      "reference": "a.HiCloud"
+    }
+  },
+  {
+    "label": "Tolérance au vent",
+    "value": "Jusqu'à 40 km/h",
+    "Icon": {
+      "reference": "a.HiSun"
+    }
+  },
+  {
+    "label": "Temp. d'opération",
+    "value": "-10°C à 45°C",
+    "Icon": {
+      "reference": "a.HiSun"
+    }
+  },
+  {
+    "label": "Détection d'obstacles",
+    "value": "LiDAR 360°",
+    "Icon": {
+      "reference": "a.HiWifi"
+    }
+  }
+]

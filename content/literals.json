@@ -1,0 +1,256 @@
+{
+  "en/articles": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/07dfbeef886d9b0f.js",
+      "startCharacter": 1659,
+      "endCharacterExclusive": 27888,
+      "literalSHA256": "5a552bce15f059bd1b19f225a0f52f6b6c821cf1d9aeb022c948d4a113d0fe98"
+    },
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/386e97d2f6903181.js",
+      "startCharacter": 16563,
+      "endCharacterExclusive": 42792,
+      "literalSHA256": "5a552bce15f059bd1b19f225a0f52f6b6c821cf1d9aeb022c948d4a113d0fe98"
+    }
+  ],
+  "en/before-after": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/386e97d2f6903181.js",
+      "startCharacter": 55445,
+      "endCharacterExclusive": 55963,
+      "literalSHA256": "38a2dc0c2b71ab3106ac3834234299caec2e9f9ba4f8d72b6d282929972ad16c"
+    }
+  ],
+  "en/cities": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/82f017d4e1169719.js",
+      "startCharacter": 12954,
+      "endCharacterExclusive": 36708,
+      "literalSHA256": "ed49e33044d2acab0838f44e9c39374677b1e2c68bb9317b3a3cd35b7be32847"
+    }
+  ],
+  "en/cost-examples": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/386e97d2f6903181.js",
+      "startCharacter": 55966,
+      "endCharacterExclusive": 56317,
+      "literalSHA256": "fdaa4774f9d61bd7438a795c9fe5eb3d17450093a7f5e2f6666e2a44d2c68a5c"
+    }
+  ],
+  "en/faq": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/386e97d2f6903181.js",
+      "startCharacter": 42933,
+      "endCharacterExclusive": 54550,
+      "literalSHA256": "06a1257510a9be4e4451f39e44fb853afc291072ded7b6e07c749511e2e8040b"
+    }
+  ],
+  "en/industries": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/386e97d2f6903181.js",
+      "startCharacter": 6681,
+      "endCharacterExclusive": 16517,
+      "literalSHA256": "5dac3ee4554a2405eb6cade7947a63e4de031b47f489a090de061b4df62b7aa3"
+    },
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/759f52525b5d7a9e.js",
+      "startCharacter": 395,
+      "endCharacterExclusive": 10231,
+      "literalSHA256": "5dac3ee4554a2405eb6cade7947a63e4de031b47f489a090de061b4df62b7aa3"
+    }
+  ],
+  "en/methods": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/db7f196b87a3a637.js",
+      "startCharacter": 1702,
+      "endCharacterExclusive": 2067,
+      "literalSHA256": "1494d7f9082b205e856fb28a060ba8a2b5fdd3900fd6642c9e0eb06971b699d6"
+    }
+  ],
+  "en/navigation": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js",
+      "startCharacter": 25886,
+      "endCharacterExclusive": 26671,
+      "literalSHA256": "c2a03e809f85d069325f2aabf8da11ffc66c43d6f09ef9e4523556ef93d4dc00"
+    }
+  ],
+  "en/operators": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/d35a68bf2b7a1e90.js",
+      "startCharacter": 197,
+      "endCharacterExclusive": 899,
+      "literalSHA256": "8cb8e830b7674043ae287d88ca6b81f94ad8b37e7becb8fa47bb9c7a329747b8"
+    }
+  ],
+  "en/process": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/386e97d2f6903181.js",
+      "startCharacter": 54882,
+      "endCharacterExclusive": 55442,
+      "literalSHA256": "54b62c9ded6daa30ac61335e24bdd29a1a5c95a3bbad6ff2e0e1a2a9c7ce46ee"
+    }
+  ],
+  "en/services": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/82f017d4e1169719.js",
+      "startCharacter": 1134,
+      "endCharacterExclusive": 12911,
+      "literalSHA256": "b5f7ca69134b32c5168b997abcd3c11b2b0d583382de3497c0bb28a6f9a1b6d6"
+    }
+  ],
+  "en/specifications": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/776a02114192accf.js",
+      "startCharacter": 2898,
+      "endCharacterExclusive": 3378,
+      "literalSHA256": "94ab3e06e63639d929f70a127cd7aaa6adf0c684caa3ec10a4b02df362f37134"
+    }
+  ],
+  "en/stats": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/386e97d2f6903181.js",
+      "startCharacter": 54637,
+      "endCharacterExclusive": 54879,
+      "literalSHA256": "29a9a9c0b4e248d58d333f54e05ac8af470caf3f9e84a3fcab90e3a833ba95dc"
+    }
+  ],
+  "en/technology": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/776a02114192accf.js",
+      "startCharacter": 1689,
+      "endCharacterExclusive": 2895,
+      "literalSHA256": "d54ed1c4d1305f708bd5e99931002934d7d27916c97045bee5407c29e17edd02"
+    }
+  ],
+  "fr/articles": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/c92484e6622af6d6.js",
+      "startCharacter": 1661,
+      "endCharacterExclusive": 33504,
+      "literalSHA256": "c7397d76049796605a4dc9609accf112fce3343a1e58acaa20e20fa03df77eaf"
+    },
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/e355c956848763c4.js",
+      "startCharacter": 16090,
+      "endCharacterExclusive": 47933,
+      "literalSHA256": "c7397d76049796605a4dc9609accf112fce3343a1e58acaa20e20fa03df77eaf"
+    }
+  ],
+  "fr/before-after": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/e355c956848763c4.js",
+      "startCharacter": 60789,
+      "endCharacterExclusive": 61374,
+      "literalSHA256": "dae7594ab3cdf3b45c05cb4bf59f055bb39722b0029f4fb77fbea4e6026a3d67"
+    }
+  ],
+  "fr/cities": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/82f017d4e1169719.js",
+      "startCharacter": 49203,
+      "endCharacterExclusive": 75826,
+      "literalSHA256": "0b995edac464e6080f0f37b1d5a3d0edd42b0e619fcbf8849469d9e5d34c978f"
+    }
+  ],
+  "fr/cost-examples": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/e355c956848763c4.js",
+      "startCharacter": 61377,
+      "endCharacterExclusive": 61757,
+      "literalSHA256": "aab7971e2fc2bdaa9a9317525a473627e239cf11ae154afbedc881d6870ffae1"
+    }
+  ],
+  "fr/faq": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/e355c956848763c4.js",
+      "startCharacter": 48074,
+      "endCharacterExclusive": 59784,
+      "literalSHA256": "d2fccf78901c4916588752dd8220f34adb80e98be3fa2b82db3939180514caca"
+    }
+  ],
+  "fr/industries": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/07f50ea817229a20.js",
+      "startCharacter": 157,
+      "endCharacterExclusive": 9756,
+      "literalSHA256": "4560d820ac64154b9da00654942e71e600af5509305d0cb1164806f05da1da40"
+    },
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/e355c956848763c4.js",
+      "startCharacter": 6443,
+      "endCharacterExclusive": 16042,
+      "literalSHA256": "4560d820ac64154b9da00654942e71e600af5509305d0cb1164806f05da1da40"
+    }
+  ],
+  "fr/methods": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/6112672c55c27df5.js",
+      "startCharacter": 1702,
+      "endCharacterExclusive": 2085,
+      "literalSHA256": "f0814dd50a33bfb53cae7f259e581564434209eb79cd54a697d7a15c821159ee"
+    }
+  ],
+  "fr/navigation": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/db7b9f26ad75390d.js",
+      "startCharacter": 26674,
+      "endCharacterExclusive": 27529,
+      "literalSHA256": "89db5a595f79163def900d7f62b550e9b420490ac71958e1b19b4801eb38f008"
+    }
+  ],
+  "fr/process": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/e355c956848763c4.js",
+      "startCharacter": 60131,
+      "endCharacterExclusive": 60786,
+      "literalSHA256": "d9375098383b2bfea562a79a8cd34917385ab97dcf461a1b4e9824050a30833e"
+    }
+  ],
+  "fr/services": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/82f017d4e1169719.js",
+      "startCharacter": 36755,
+      "endCharacterExclusive": 49158,
+      "literalSHA256": "c59e3b39888998251d38a266cee17630ea2d856f37b14818e2d9d44d9cd4e415"
+    }
+  ],
+  "fr/specifications": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/bdd6e4a89c0c8f04.js",
+      "startCharacter": 3141,
+      "endCharacterExclusive": 3653,
+      "literalSHA256": "33215b54f2c3d9ec533bfe94a974edd3185e2b2420548b7fc05e6f2bb26bdcf9"
+    }
+  ],
+  "fr/stats": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/e355c956848763c4.js",
+      "startCharacter": 59875,
+      "endCharacterExclusive": 60128,
+      "literalSHA256": "75ded709b2dd7b47dfb013e516a09c13b06d34a728316d4e386e61a40ce761d6"
+    }
+  ],
+  "fr/technology": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/bdd6e4a89c0c8f04.js",
+      "startCharacter": 1689,
+      "endCharacterExclusive": 3138,
+      "literalSHA256": "c010d44d27604683eafba20970980723c6ae2e742beb6d4abcb3e45fba355c25"
+    }
+  ],
+  "quote-widget": [
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/386e97d2f6903181.js",
+      "startCharacter": 3078,
+      "endCharacterExclusive": 3857,
+      "literalSHA256": "f866ecc9154b7a7ea7ec1412eb5345f1084b3113211cf9fcbcacc64ebe5e5571"
+    },
+    {
+      "source": "https://dronecleaning.ca/_next/static/chunks/e355c956848763c4.js",
+      "startCharacter": 3078,
+      "endCharacterExclusive": 3857,
+      "literalSHA256": "f866ecc9154b7a7ea7ec1412eb5345f1084b3113211cf9fcbcacc64ebe5e5571"
+    }
+  ]
+}

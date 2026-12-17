@@ -1,0 +1,98 @@
+[
+ {
+  "url": "https://bestdecks.ca/",
+  "in_page": true,
+  "when": "2026-12-17T07:09:27+00:00",
+  "status": 200
+ },
+ {
+  "url": "https://bigbags-ca.vercel.app/",
+  "in_page": true,
+  "when": "2026-12-17T07:09:28+00:00",
+  "status": 404,
+  "result": "deployment missing"
+ },
+ {
+  "url": "https://crowdcontrol-ca.vercel.app/",
+  "in_page": true,
+  "when": "2026-12-17T07:09:29+00:00",
+  "status": 404,
+  "result": "deployment missing"
+ },
+ {
+  "url": "https://dronecleaning-ca.vercel.app/",
+  "in_page": false,
+  "when": "2026-12-17T07:09:29+00:00",
+  "status": 404,
+  "result": "deployment missing"
+ },
+ {
+  "url": "https://graffitiremoval.ca/",
+  "in_page": true,
+  "when": "2026-12-17T07:09:30+00:00",
+  "status": 200
+ },
+ {
+  "url": "https://nooks-ca.vercel.app/",
+  "in_page": true,
+  "when": "2026-12-17T07:09:30+00:00",
+  "status": 404,
+  "result": "deployment missing"
+ },
+ {
+  "url": "https://pigroast-ca.vercel.app/",
+  "in_page": true,
+  "when": "2026-12-17T07:09:31+00:00",
+  "status": 404,
+  "result": "deployment missing"
+ },
+ {
+  "url": "https://snow-ca.vercel.app/",
+  "in_page": true,
+  "when": "2026-12-17T07:09:32+00:00",
+  "status": 404,
+  "result": "deployment missing"
+ },
+ {
+  "url": "https://snowgta-ca.vercel.app/",
+  "in_page": true,
+  "when": "2026-12-17T07:09:32+00:00",
+  "status": 404,
+  "result": "deployment missing"
+ },
+ {
+  "url": "https://snowremovalservices-ca.vercel.app/",
+  "in_page": true,
+  "when": "2026-12-17T07:09:33+00:00",
+  "status": 404,
+  "result": "deployment missing"
+ },
+ {
+  "url": "https://stoneworld-ca.vercel.app/",
+  "in_page": true,
+  "when": "2026-12-17T07:09:34+00:00",
+  "status": 404,
+  "result": "deployment missing"
+ },
+ {
+  "url": "https://subsidy-ca.vercel.app/",
+  "in_page": true,
+  "when": "2026-12-17T07:09:34+00:00",
+  "status": 404,
+  "result": "deployment missing"
+ },
+ {
+  "url": "https://tampons-ca.vercel.app/",
+  "in_page": true,
+  "when": "2026-12-17T07:09:35+00:00",
+  "status": 404,
+  "result": "deployment missing"
+ },
+ {
+  "url": "https://university-ca.vercel.app/",
+  "in_page": true,
+  "when": "2026-12-17T07:09:35+00:00",
+  "status": 404,
+  "result": "deployment missing"
+ }
+]

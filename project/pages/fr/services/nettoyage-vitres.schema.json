@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Nettoyage de vitres",
+      "description": "Nos drones autonomes offrent un nettoyage de vitres sans traces pour les gratte-ciel, sans échafaudage ni accès par corde. La précision guidée par IA assure que chaque carreau soit impeccable.",
+      "url": "https://dronecleaning.ca/fr/services/nettoyage-vitres",
+      "serviceType": "Nettoyage par drone — Nettoyage de vitres",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://dronecleaning.ca/fr/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Nettoyage de vitres",
+          "item": "https://dronecleaning.ca/fr/services/nettoyage-vitres"
+        }
+      ]
+    }
+  ]
+]

@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Saskatoon",
+      "description": "Le centre-ville en croissance de Saskatoon et les développements riverains se trouvent sous l'un des ciels les plus lumineux du Canada et de fortes charges de poussière des Prairies. Le nettoyage de vitres et de panneaux solaires par drone maintient le rendement.",
+      "url": "https://dronecleaning.ca/fr/villes/saskatoon",
+      "serviceType": "Nettoyage par drone — Saskatoon",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Villes",
+          "item": "https://dronecleaning.ca/fr/villes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Saskatoon",
+          "item": "https://dronecleaning.ca/fr/villes/saskatoon"
+        }
+      ]
+    }
+  ]
+]

@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Nettoyage par drone — Entrepôts et industriel",
+      "description": "Les entrepôts, centres de distribution et installations manufacturières ont besoin d'un entretien extérieur régulier. Les drones nettoient des surfaces massives sans perturber les opérations.",
+      "url": "https://dronecleaning.ca/fr/industries/entrepots",
+      "serviceType": "Nettoyage par drone — Entrepôts et industriel",
+      "provider": {
+        "@id": "https://dronecleaning.ca/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "inLanguage": "fr-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dronecleaning.ca/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Industries",
+          "item": "https://dronecleaning.ca/fr/industries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Entrepôts et industriel",
+          "item": "https://dronecleaning.ca/fr/industries/entrepots"
+        }
+      ]
+    }
+  ]
+]
