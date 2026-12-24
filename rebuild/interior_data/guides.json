@@ -1,0 +1,286 @@
+{
+  "how-drone-cleaning-works": {
+    "en": {
+      "body": [
+        {
+          "h": "What the aircraft carries",
+          "p": "A cleaning drone positions a spray nozzle near the surface. Some systems use a supply line connected to a pump on the ground. Others carry a tank. The distinction affects how the crew moves around the building, where it needs water and what can be reached in one pass."
+        },
+        {
+          "h": "Map the building first",
+          "p": "Start with an elevation drawing. Mark the curtain wall, balconies, projecting signs and every change of material. A photo survey or a three-dimensional scan can help locate obstacles. Ask which areas the crew expects to wash from the air and which still require another method."
+        },
+        {
+          "h": "Agree on a sample wash",
+          "p": "On exterior glass, a purified-water rinse can help limit drying marks. Coated panels, concrete and stone have different care requirements. Choose a representative bay and inspect it once dry. A test beneath a canopy alone tells you little about the finish on an exposed upper floor."
+        },
+        {
+          "h": "Verify the result",
+          "p": "Match completion photos to the same drawing and agree in advance on what counts as a missed area. A dry pane photographed from inside can show a streak that a wide aerial image misses. Ask for a list of exceptions and a contact for any follow-up."
+        },
+        {
+          "h": "What to ask the pilot",
+          "p": "Before booking, ask who will assess the site, confirm flight permissions and coordinate access below the work. A notice for residents should explain when the crew will be present and how any images will be handled."
+        }
+      ],
+      "title": "How drone cleaning works",
+      "intro": "A drone can reach exposed surfaces from the air. The real test is whether the crew can wash, rinse and check every area that matters to your building."
+    },
+    "fr": {
+      "body": [
+        {
+          "h": "L’équipement à bord",
+          "p": "Le drone de nettoyage place une buse près de la surface. Certains systèmes sont reliés à une pompe au sol par un tuyau. D’autres transportent un réservoir. Le choix influence les déplacements, l’accès à l’eau et la surface traitée à chaque passage."
+        },
+        {
+          "h": "Dresser le plan du bâtiment",
+          "p": "Partez d’un plan des façades. Repérez les murs-rideaux, les balcons, les enseignes en saillie et les changements de matériau. Des photos ou un relevé en trois dimensions aident à situer les obstacles. Faites préciser les endroits qui demandent une autre méthode."
+        },
+        {
+          "h": "Approuver une zone d’essai",
+          "p": "Sur le verre extérieur, un rinçage à l’eau purifiée peut limiter les traces de séchage. Les panneaux enduits, le béton et la pierre ont des exigences différentes. Choisissez une travée représentative et examinez-la une fois sèche. Un essai sous une marquise renseigne peu sur un étage exposé."
+        },
+        {
+          "h": "Vérifier le résultat",
+          "p": "Reliez les photos finales au même plan et convenez de la façon de signaler un oubli. Une vitre sèche photographiée de l’intérieur peut révéler une trace invisible sur une vue aérienne. Demandez la liste des exceptions et les coordonnées de la personne responsable du suivi."
+        },
+        {
+          "h": "Les questions à poser au pilote",
+          "p": "Avant de réserver, demandez qui évaluera le site, vérifiera les autorisations de vol et coordonnera l’accès au sol. L’avis aux résidents devrait préciser les heures de présence de l’équipe et l’usage prévu des images."
+        }
+      ],
+      "title": "Comment fonctionne le nettoyage par drone",
+      "intro": "Un drone peut atteindre les surfaces exposées. Reste à déterminer si l’équipe peut laver, rincer et vérifier chaque zone importante de votre immeuble."
+    }
+  },
+  "drone-vs-traditional-cleaning-costs": {
+    "en": {
+      "body": [
+        {
+          "h": "Define a common scope",
+          "p": "Send each bidder the same marked-up drawings. Separate glass, metal panels, balcony railings and windows behind screens. Ask for a line item for anything outside the base wash. A price per floor means little when one floor is a narrow tower and another is a full retail podium."
+        },
+        {
+          "h": "Separate setup from the wash",
+          "p": "A swing-stage proposal might include rigging, anchor checks and equipment rental. A drone proposal might include a site review, water treatment and control of the area below. Check who pays for access arrangements, protection of adjacent property and any return visit."
+        },
+        {
+          "h": "Compare a full year",
+          "p": "Suppose a property budgets $40,000 for one visit and receives a $12,000 option for the same work. Three $12,000 visits would cost $36,000 before extras. That example shows the effect of frequency. It is a budgeting exercise using hypothetical prices."
+        },
+        {
+          "h": "Where hands-on work helps",
+          "p": "Interior glass, adhesive left after construction and deep recesses can make a second method worthwhile. Ask for a combined price and time window. Include the cost of repeated tenant notices and access to suites if those tasks fall to your team."
+        }
+      ],
+      "title": "Drone vs. traditional cleaning costs",
+      "intro": "Compare drone washing with rope access, swing stages and lifts on the same surfaces. A low total can hide a second visit for hard-to-reach glass."
+    },
+    "fr": {
+      "body": [
+        {
+          "h": "Définir les mêmes travaux",
+          "p": "Envoyez les mêmes plans annotés à chaque fournisseur. Distinguez le verre, les panneaux métalliques, les garde-corps et les fenêtres derrière des moustiquaires. Demandez un prix pour les extras. Un étage de tour étroite se compare mal au vaste socle commercial."
+        },
+        {
+          "h": "Distinguer la préparation du lavage",
+          "p": "Une offre avec plateforme suspendue peut inclure le montage, la vérification des ancrages et la location. Le drone peut nécessiter une visite, le traitement de l’eau et le contrôle de la zone au sol. Vérifiez qui assume les frais d’accès, de protection et de retour."
+        },
+        {
+          "h": "Comparer une année complète",
+          "p": "Supposons un budget de 40 000 $ pour une visite et une autre offre de 12 000 $ pour les mêmes travaux. Trois visites à 12 000 $ coûteraient 36 000 $ avant les extras. Cet exemple fictif illustre l’effet de la fréquence sur le budget."
+        },
+        {
+          "h": "Quand le lavage à la main est utile",
+          "p": "Les vitres intérieures, la colle laissée après des travaux et les renfoncements profonds peuvent justifier une deuxième méthode. Demandez un prix global et un échéancier. Comptez le temps des avis aux occupants et de l’accès aux logements si votre équipe s’en charge."
+        }
+      ],
+      "title": "Coûts du nettoyage par drone et des méthodes classiques",
+      "intro": "Comparez drone, corde, nacelle et plateforme suspendue sur les mêmes surfaces. Un prix bas peut cacher une seconde visite pour les vitres difficiles d’accès."
+    }
+  },
+  "transport-canada-drone-regulations-2026": {
+    "en": {
+      "body": [
+        {
+          "h": "Start with the actual operation",
+          "p": "Transport Canada distinguishes drone operations by factors including the aircraft’s operating weight, its capabilities, the airspace and the proximity of people. For cleaning, the proposed equipment and the public areas around the building both matter. Ask the operator to identify the category relevant to the site."
+        },
+        {
+          "h": "Check the scope of the credentials",
+          "p": "Request the name of the pilot responsible for the work. Ask what pilot certificate, aircraft registration and safety documentation apply to the proposed flight. If a different aircraft or pilot is assigned, repeat the check against the revised plan."
+        },
+        {
+          "h": "Review the address and timing",
+          "p": "Have the operator explain any required airspace authorization, restrictions near people and the plan for activity at ground level. A busy plaza, a nearby airport or a scheduled event can change what is possible. Ask who will check for changes before the visit."
+        },
+        {
+          "h": "Ask about insurance and imagery",
+          "p": "Request evidence that the proposed cleaning work is covered by the contractor’s insurance. If cameras are involved, agree on what may be recorded, who receives the images and when they will be removed. Include these decisions in the written proposal."
+        }
+      ],
+      "title": "Transport Canada drone regulations for commercial cleaning in 2026",
+      "intro": "Before comparing bids, ask which pilot, aircraft and permissions apply to your property. A contractor’s experience at another address is only a starting point."
+    },
+    "fr": {
+      "body": [
+        {
+          "h": "Partir du vol prévu",
+          "p": "Transports Canada distingue les catégories d’opérations selon la masse du drone en service, ses capacités, l’espace aérien et la proximité des personnes. L’équipement de nettoyage et les espaces publics autour du bâtiment comptent. Demandez à l’exploitant d’identifier la catégorie pertinente."
+        },
+        {
+          "h": "Vérifier la portée des qualifications",
+          "p": "Demandez le nom du pilote responsable. Faites préciser le certificat de pilote, l’immatriculation et les documents de sécurité applicables au vol proposé. Si le pilote ou le drone change, reprenez la vérification."
+        },
+        {
+          "h": "Vérifier l’adresse et la date",
+          "p": "Demandez à l’exploitant d’expliquer les autorisations aériennes requises, les contraintes près des personnes et le plan au sol. Une place publique, un aéroport voisin ou un événement peuvent changer les possibilités. Vérifiez qui fera le suivi avant la visite."
+        },
+        {
+          "h": "Parler des assurances et des images",
+          "p": "Demandez une preuve que l’assurance de l’entrepreneur couvre les travaux prévus. Si des caméras sont utilisées, précisez ce qui peut être filmé, qui recevra les images et quand elles seront supprimées. Inscrivez ces décisions dans l’offre écrite."
+        }
+      ],
+      "title": "Règles de Transports Canada pour le nettoyage par drone en 2026",
+      "intro": "Avant de comparer les offres, vérifiez le pilote, le drone et les autorisations prévus pour votre site. Chaque adresse a ses propres contraintes."
+    }
+  },
+  "solar-panel-cleaning-efficiency": {
+    "en": {
+      "body": [
+        {
+          "h": "Locate the buildup",
+          "p": "Dust can settle unevenly near a gravel road. Pollen, bird droppings and deposits along the lower frame may remain after rain. Compare edge rows with rows in the centre and note the tilt of each group before assuming that all panels need the same treatment."
+        },
+        {
+          "h": "Read the production data",
+          "p": "Ask the maintenance team to compare similar strings over the same period. Differences in sunlight, temperature, shading and downtime can all affect output. If the team already tracks irradiance and expected generation, use that baseline to estimate the portion of the loss that cleaning might address."
+        },
+        {
+          "h": "Price the recoverable energy",
+          "p": "For a simple example, 4,000 additional kilowatt-hours valued at $0.12 per kilowatt-hour would be worth $480. Compare that with the full cost of the visit, including minimum charges and any special access. Use your own tariff and an estimate from your operations team."
+        },
+        {
+          "h": "Choose a test and a date",
+          "p": "A trial on comparable rows can help measure the result before scheduling the whole array. Check the proposed cleaning method against the manufacturer’s instructions. Record the weather and any nearby seasonal activity, such as harvest or construction, when you review the results."
+        }
+      ],
+      "title": "When does solar panel cleaning pay off?",
+      "intro": "A visible film on the glass is one clue. Production data, the expected value of recovered energy and the price of access help decide whether a wash is worthwhile."
+    },
+    "fr": {
+      "body": [
+        {
+          "h": "Repérer les dépôts",
+          "p": "La poussière peut se déposer de façon inégale près d’un chemin de gravier. Le pollen, les déjections et les dépôts au bas du cadre peuvent subsister après la pluie. Comparez le bord et le centre du parc et notez l’inclinaison de chaque groupe."
+        },
+        {
+          "h": "Interpréter les données de production",
+          "p": "Demandez à l’équipe d’entretien de comparer des chaînes semblables sur la même période. L’ensoleillement, la température, l’ombrage et les arrêts influencent la production. Les relevés d’irradiance et de production prévue aident à estimer la part de la perte liée aux dépôts."
+        },
+        {
+          "h": "Chiffrer l’énergie récupérable",
+          "p": "À titre d’exemple, 4 000 kilowattheures supplémentaires à 0,12 $ le kilowattheure valent 480 $. Comparez ce montant au coût complet de la visite, y compris le minimum facturé et les accès particuliers. Refaites le calcul avec votre tarif et votre équipe."
+        },
+        {
+          "h": "Choisir un essai et une date",
+          "p": "Un essai sur des rangées comparables permet de mesurer le résultat avant de réserver tout le parc. Vérifiez la méthode proposée auprès du fabricant. Notez la météo et les activités saisonnières voisines, comme les récoltes ou les travaux de construction."
+        }
+      ],
+      "title": "Quand le nettoyage des panneaux solaires est-il rentable?",
+      "intro": "Un dépôt visible donne un premier indice. La production, la valeur de l’énergie récupérable et le coût d’accès aident à décider si un lavage est rentable."
+    }
+  },
+  "case-study-toronto-condo": {
+    "en": {
+      "body": [
+        {
+          "h": "One tower, three types of glass",
+          "p": "Imagine a 45-storey tower in CityPlace with 2,100 exterior panes. Three sides include balcony glazing. Before requesting prices, the board marks exposed curtain wall, outer balcony panels and windows recessed behind the railings on separate layers of the drawings."
+        },
+        {
+          "h": "Compare the same work",
+          "p": "In this example, a swing-stage proposal for $58,000 allocates four weeks. A $21,500 drone option allows six working days. The difference is $36,500 for one visit if both prices cover the same glass. These illustrative amounts are in Canadian dollars, before tax, with no allowance for additional access."
+        },
+        {
+          "h": "Check the exclusions",
+          "p": "Suppose the drone quote leaves out sheltered windows and a separate crew prices them at $5,500. The combined option now costs $27,000, leaving a $31,000 difference. The board still needs to compare resident notices, suite entry and the time required for both crews."
+        },
+        {
+          "h": "Set the acceptance criteria",
+          "p": "The board could agree on a sample bay before the visit and use marked-up photos for final review. One person should collect reports from residents and compare them with the agreed list of panes. Decide how the contractor will address missed areas before signing."
+        }
+      ],
+      "title": "A 45-storey Toronto condo compares cleaning quotes",
+      "intro": "A worked example for a Toronto condo board comparing a swing stage with drone window cleaning. The scenario and prices illustrate a budget decision."
+    },
+    "fr": {
+      "body": [
+        {
+          "h": "Une tour, trois types de vitrage",
+          "p": "Imaginez une tour de 45 étages à CityPlace avec 2 100 vitres extérieures. Trois façades comprennent des balcons vitrés. Le conseil distingue sur les plans le mur-rideau, les garde-corps et les fenêtres en retrait derrière les balcons."
+        },
+        {
+          "h": "Comparer les mêmes travaux",
+          "p": "Dans cet exemple, une offre à 58 000 $ avec plateforme suspendue prévoit quatre semaines. L’option par drone à 21 500 $ prévoit six jours de travail. L’écart est de 36 500 $ pour une visite si les deux offres couvrent les mêmes vitres. Les montants sont en dollars canadiens, avant taxes et accès supplémentaires."
+        },
+        {
+          "h": "Vérifier les exclusions",
+          "p": "Si l’offre par drone exclut les fenêtres abritées et qu’une autre équipe demande 5 500 $ pour les laver, le coût combiné passe à 27 000 $. L’écart est alors de 31 000 $. Le conseil doit aussi comparer les avis, l’accès aux logements et les horaires des deux équipes."
+        },
+        {
+          "h": "Convenir des critères d’acceptation",
+          "p": "Le conseil peut approuver une travée témoin avant la visite et utiliser des photos annotées pour la vérification finale. Une personne peut regrouper les commentaires des résidents et les comparer à la liste des vitres prévues. Convenez du suivi des oublis avant de signer."
+        }
+      ],
+      "title": "Un immeuble de 45 étages à Toronto compare deux offres de lavage",
+      "intro": "Un exemple de calcul pour un conseil de copropriété de Toronto qui compare la plateforme suspendue au lavage par drone. Le scénario et les prix sont fictifs."
+    }
+  },
+  "future-of-building-maintenance": {
+    "en": {
+      "body": [
+        {
+          "h": "Build a repeatable record",
+          "p": "An annual photo of an entire tower rarely explains why one section needs a second wash. Assign a reference to each elevation and bay. Keep the date, the method and any exclusions beside a photo taken from a consistent angle."
+        },
+        {
+          "h": "Use AI to flag changes",
+          "p": "Image comparison tools can help sort a large set of photographs for review. Reflections, different lighting and wet surfaces can look like new staining. Have someone familiar with the building check flagged areas before turning them into work orders."
+        },
+        {
+          "h": "Connect records to a budget",
+          "p": "If one wall repeatedly shows buildup near a vent, compare a targeted visit with another full-envelope wash. Ask the maintenance team to review the cause. A wall that stays clean may need fewer visits even if a neighbouring section needs attention."
+        },
+        {
+          "h": "Keep people responsible for decisions",
+          "p": "Decide who may capture images, how long they will be stored and who can authorize a follow-up visit. A photo may justify further investigation. Repairs and condition assessments still belong with the appropriate building professionals."
+        }
+      ],
+      "title": "The future of building maintenance with AI and drones",
+      "intro": "A useful maintenance record starts with the same view of the same surface over time. Here is how drone imagery and human review can fit together."
+    },
+    "fr": {
+      "body": [
+        {
+          "h": "Créer un dossier comparable",
+          "p": "Une photo annuelle de toute la tour explique rarement pourquoi une zone exige un nouveau lavage. Attribuez un repère à chaque façade et travée. Joignez la date, la méthode et les exclusions à une photo prise sous un angle comparable."
+        },
+        {
+          "h": "Utiliser l’IA pour signaler les changements",
+          "p": "Des outils de comparaison peuvent trier un grand nombre de photos. Les reflets, l’éclairage et les surfaces mouillées peuvent ressembler à de nouvelles taches. Faites vérifier les zones signalées par une personne qui connaît le bâtiment avant de commander des travaux."
+        },
+        {
+          "h": "Relier les observations au budget",
+          "p": "Si des dépôts reviennent près d’un évent, comparez une visite ciblée à un lavage complet. Demandez à l’équipe d’entretien d’examiner la cause. Un mur qui reste propre peut demander moins de visites que la section voisine."
+        },
+        {
+          "h": "Préciser les responsabilités",
+          "p": "Précisez qui peut prendre des images, la durée de conservation et la personne qui peut autoriser une autre visite. Une photo peut justifier un examen supplémentaire. Confiez les réparations et l’évaluation de l’état du bâtiment aux professionnels compétents."
+        }
+      ],
+      "title": "L’entretien des immeubles à l’ère des drones et de l’IA",
+      "intro": "Un dossier d’entretien utile suit la même surface sous le même angle au fil du temps. Les images de drone et la vérification humaine peuvent se compléter."
+    }
+  }
+}

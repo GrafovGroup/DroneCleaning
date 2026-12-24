@@ -1,0 +1,16 @@
+{
+  "/en": "/",
+  "/fr/blog": "/fr/blogue",
+  "/fr/blogue/how-drone-cleaning-works": "/fr/blogue/comment-fonctionne-le-nettoyage-par-drone",
+  "/fr/cities/toronto": "/fr/villes/toronto",
+  "/fr/get-a-quote": "/fr/soumission",
+  "/fr/industries/solar-farms": "/fr/industries/fermes-solaires",
+  "/fr/services/window-cleaning": "/fr/services/nettoyage-vitres",
+  "/fr/services/window-cleaning/toronto": "/fr/services/nettoyage-vitres/toronto",
+  "/industries/fermes-solaires": "/fr/industries/fermes-solaires",
+  "/services/nettoyage-vitres": "/fr/services/nettoyage-vitres",
+  "/services/nettoyage-vitres/toronto": "/fr/services/nettoyage-vitres/toronto",
+  "/cities/toronto/window-cleaning": "/services/window-cleaning/toronto",
+  "/soumission": "/fr/soumission",
+  "/villes/toronto": "/fr/villes/toronto"
+}

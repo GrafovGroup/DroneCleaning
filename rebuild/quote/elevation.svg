@@ -1,0 +1,31 @@
+<svg viewBox="0 0 440 228" fill="none" stroke="#4f7399" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <pattern id="rq-glass" width="30" height="33" patternUnits="userSpaceOnUse" patternTransform="matrix(1 .21 0 1 0 0)">
+      <rect width="30" height="33" fill="#eef6ff"/><path d="M0 0h30v33H0zM0 26h30"/>
+    </pattern>
+    <pattern id="rq-blue" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 0h24v24" opacity=".19"/></pattern>
+  </defs>
+  <path fill="#e1efff" stroke="none" d="M0 0h440v228H0z"/>
+  <path fill="url(#rq-blue)" stroke="none" d="M0 0h440v228H0z"/>
+  <g stroke-linejoin="round">
+    <path fill="white" d="M122 228V68L38 48v180M302 228V74l94-20v174"/>
+    <path fill="url(#rq-glass)" d="M38 228V48l136 29v151"/>
+    <path fill="white" d="M174 228V77l114-29v180"/>
+    <path d="M174 110l114-29m-114 62 114-29m-114 62 114-29m-114 62 114-29m-114 62 114-29M202 70v158m29-165v165m29-172v172"/>
+    <path d="M38 48l115-26 135 26-114 29Z" fill="white" data-surface="roof-cleaning"/>
+    <g data-surface="solar-panel-cleaning" fill="#bfd9f4">
+      <path d="m93 46 30-19 79 16-29 19z"/><path d="m108 36 79 16m-73-2 28-19m-8 23 29-19m-8 24 28-20"/>
+    </g>
+    <path d="M174 77 38 48v8l136 29 114-29v-8L174 77Z" fill="#cbe1f7" data-surface="gutter-cleaning"/>
+    <path d="m174 85 114-29v172H174Z" stroke="none" data-surface="building-facade"/>
+    <path d="m60 79 90 19v100l-90-19Z" stroke="none" data-surface="window-cleaning"/>
+    <path d="M4 228v-20l34-10 136 29 130-34 125 35" fill="#eef6ff" data-surface="pressure-washing"/>
+  </g>
+  <g transform="translate(347 98)" stroke="#071e38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <g fill="#071e38"><path d="M-15-8h30l-4 14h-22Z"/><path d="M-2-7-36-20v-7M2-7l36-13v-7M-13 0-30-5h-12v-7M14 0l32-5v-8"/></g>
+    <path d="M-51-28h29M23-28h30M-57-13h29M30-14h30M-10 4l-6 13h-5M10 4l6 13h5"/>
+    <path d="M1 7v8l-28 5M-27 16v8"/><path d="M-10-4H3" stroke="white" stroke-width="2"/>
+    <path d="M7 11c27 24-8 64 10 125" stroke-width="2"/>
+  </g>
+  <g stroke="#075dfa" stroke-dasharray="5 5" stroke-width="2"><path d="m314 118-50-10m50 10-50 6m50-6-50 20"/></g>
+</svg>

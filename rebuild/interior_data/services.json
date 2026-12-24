@@ -1,0 +1,158 @@
+{
+  "window-cleaning": {
+    "industry": "residential-high-rise",
+    "article": "case-study-toronto-condo",
+    "en": {
+      "name": "Window cleaning",
+      "intro": "Plan a purified-water wash for high-rise windows, curtain walls and the outer faces of balcony glass.",
+      "scope": "Which glass is included?",
+      "detail": "Outline the storeys and sides of the building. A clear run of curtain wall is a different job from recessed windows under a balcony. Mark the railings, spandrel panels and frames you want included.",
+      "method": "A spray pass can rinse surface dirt without touching the pane. Purified water helps limit mineral residue as the glass dries. Ask for a sample on a representative bay before agreeing on the finish.",
+      "limits": "Interior panes, sheltered corners, adhesive and established mineral deposits may call for a separate hands-on visit. Ask the estimator to identify those panes on the same elevation drawing.",
+      "request": "Number of storeys, approximate glass area and any balconies or recessed windows.",
+      "measure": "Glass area and floor count",
+      "photo": "Exterior window cleaning on a glass building"
+    },
+    "fr": {
+      "name": "Nettoyage de vitres",
+      "intro": "Prévoyez un lavage à l’eau purifiée pour les vitres en hauteur, les murs-rideaux et la face extérieure des garde-corps vitrés.",
+      "scope": "Quelles vitres faut-il laver?",
+      "detail": "Précisez les étages et les côtés de l’immeuble. Un mur-rideau continu se lave différemment des fenêtres en retrait sous un balcon. Indiquez les garde-corps, les panneaux d’allège et les cadres à inclure.",
+      "method": "Le drone peut rincer les saletés en surface sans toucher au verre. L’eau purifiée aide à limiter les traces minérales au séchage. Demandez un essai sur une fenêtre représentative avant de convenir du résultat attendu.",
+      "limits": "Les vitres intérieures, les coins abrités, les résidus de colle et les dépôts minéraux tenaces peuvent exiger un lavage à la main. Demandez d’indiquer les vitres concernées sur le plan de la façade.",
+      "request": "Le nombre d’étages, la superficie vitrée approximative et la présence de balcons ou de fenêtres en retrait.",
+      "measure": "Superficie vitrée et nombre d’étages",
+      "photo": "Lavage des vitres extérieures d’un immeuble"
+    }
+  },
+  "solar-panel-cleaning": {
+    "industry": "solar-farms",
+    "article": "solar-panel-cleaning-efficiency",
+    "en": {
+      "name": "Solar panel cleaning",
+      "intro": "Compare cleaning options for rooftop arrays, solar carports and ground-mounted panels affected by dust, pollen or bird droppings.",
+      "scope": "Which rows need attention?",
+      "detail": "A dusty perimeter row can look very different from the middle of an array. Group the modules by location, tilt and exposure. If you monitor production, flag the strings you want assessed first.",
+      "method": "Ask for a proposed rinse that follows the module manufacturer’s care instructions. Include the type of water, how the crew will reach each row and which areas will need separate access.",
+      "limits": "A change in energy output can have several causes. Compare production under similar conditions and rule out shading or equipment faults with your maintenance team before attributing a loss to dirt.",
+      "request": "Panel count, roof or ground mounting, row layout and any manufacturer cleaning restrictions.",
+      "measure": "Panel count and row layout",
+      "photo": "Drone above rows of solar panels"
+    },
+    "fr": {
+      "name": "Nettoyage de panneaux solaires",
+      "intro": "Comparez les options de lavage pour les panneaux sur toit, sur abri d’auto ou au sol exposés à la poussière, au pollen ou aux déjections d’oiseaux.",
+      "scope": "Quelles rangées faut-il nettoyer?",
+      "detail": "Une rangée en bordure peut accumuler plus de poussière que les modules du centre. Regroupez les panneaux par emplacement, inclinaison et exposition. Si vous suivez la production, indiquez les chaînes à examiner en priorité.",
+      "method": "Demandez une méthode de rinçage conforme aux consignes d’entretien du fabricant. Faites préciser le type d’eau, l’accès aux rangées et les endroits qui demandent une intervention distincte.",
+      "limits": "Une baisse de production peut avoir plusieurs causes. Comparez des périodes semblables et vérifiez l’ombrage et l’état du matériel avec votre équipe avant d’attribuer une perte à la saleté.",
+      "request": "Le nombre de panneaux, le type d’installation, la disposition des rangées et les restrictions de lavage du fabricant.",
+      "measure": "Nombre de panneaux et disposition des rangées",
+      "photo": "Drone au-dessus de rangées de panneaux solaires"
+    }
+  },
+  "building-facade": {
+    "industry": "commercial-buildings",
+    "article": "how-drone-cleaning-works",
+    "en": {
+      "name": "Building facade cleaning",
+      "intro": "Break down a facade wash by material, from precast concrete and brick to metal cladding and glass.",
+      "scope": "Where do the materials change?",
+      "detail": "A stone podium, glass tower and metal penthouse each need their own finish standard. Identify the material and staining on each side, especially around vents, signs and previous repairs.",
+      "method": "A building survey can map each change of surface. Ask for a trial patch on each finish and a record of the agreed method before it is applied to a full elevation.",
+      "limits": "White deposits on masonry, damaged sealant and discoloured coatings can persist after a wash. Ask a building specialist about the cause before including restoration in a cleaning budget.",
+      "request": "Materials, elevation sizes, stain locations and any heritage or coating restrictions.",
+      "measure": "Wall area and material changes",
+      "photo": "Drone cleaning the exterior of a building"
+    },
+    "fr": {
+      "name": "Nettoyage de façade",
+      "intro": "Planifiez le lavage de chaque revêtement, du béton préfabriqué à la brique, en passant par le métal et le verre.",
+      "scope": "Où le revêtement change-t-il?",
+      "detail": "Un socle de pierre, une tour vitrée et un local technique en métal ont chacun leurs exigences. Indiquez les matériaux et les taches de chaque côté, surtout près des évents, des enseignes et des anciennes réparations.",
+      "method": "Un relevé de l’immeuble permet de situer les différents revêtements. Demandez un essai sur chaque fini et faites consigner la méthode retenue avant le lavage d’une façade entière.",
+      "limits": "L’efflorescence, les joints détériorés ou un revêtement décoloré peuvent rester visibles après le lavage. Consultez un spécialiste du bâtiment sur la cause avant de prévoir des travaux de restauration.",
+      "request": "Les matériaux, les dimensions des façades, les zones tachées et les restrictions liées au patrimoine ou aux revêtements.",
+      "measure": "Superficie des murs et types de revêtements",
+      "photo": "Drone en train de nettoyer une façade"
+    }
+  },
+  "pressure-washing": {
+    "industry": "warehouses",
+    "article": "drone-vs-traditional-cleaning-costs",
+    "en": {
+      "name": "Pressure washing",
+      "intro": "Assess high exterior walls, parking structures and industrial surfaces for commercial pressure washing by drone.",
+      "scope": "Where is the buildup?",
+      "detail": "Separate accessible work at grade from upper panels, exposed deck edges and loading-bay walls. Identify what has collected on each surface and when the area is free of deliveries.",
+      "method": "Ask the contractor to specify the washing method for each finish, including a trial area and a plan for collecting or directing wash water. Check how the proposed work affects nearby entrances.",
+      "limits": "Fragile finishes, damaged joints or residues of unknown origin need a separate assessment. Floors and enclosed areas may be more practical to wash with ground equipment.",
+      "request": "Surface area, type of buildup, loading schedules and site rules for handling wash water.",
+      "measure": "Surface area and type of residue",
+      "photo": "Drone washing outdoor concrete steps"
+    },
+    "fr": {
+      "name": "Lavage à pression",
+      "intro": "Évaluez la possibilité de laver par drone les murs en hauteur, les stationnements étagés et les surfaces industrielles.",
+      "scope": "Où les dépôts se forment-ils?",
+      "detail": "Distinguez les surfaces au sol des panneaux en hauteur, des rives de dalle et des murs près des quais. Indiquez la nature des dépôts et les périodes sans livraison.",
+      "method": "Demandez à l’entrepreneur de préciser la méthode prévue pour chaque fini, la zone d’essai et la gestion des eaux de lavage. Vérifiez l’impact sur les entrées voisines.",
+      "limits": "Les finis fragiles, les joints abîmés ou les résidus d’origine inconnue demandent une évaluation distincte. Pour certains planchers ou espaces fermés, un lavage au sol peut être plus pratique.",
+      "request": "La superficie, le type de dépôts, les heures de livraison et les règles du site sur les eaux de lavage.",
+      "measure": "Superficie et nature des dépôts",
+      "photo": "Drone en train de laver des gradins en béton"
+    }
+  },
+  "roof-cleaning": {
+    "industry": "commercial-buildings",
+    "article": "future-of-building-maintenance",
+    "en": {
+      "name": "Roof cleaning",
+      "intro": "Explore low-pressure cleaning for moss, algae and staining on commercial or residential roofs.",
+      "scope": "Which roof sections are affected?",
+      "detail": "List the roofing materials and slopes separately. Record where shade, tree cover or runoff coincides with staining. Photos from an existing maintenance report are useful for this step.",
+      "method": "A soft wash can be considered where the roof manufacturer permits it. Ask how the proposed method treats each membrane, shingle, tile or metal section and where the rinse water will go.",
+      "limits": "Loose material, ponding and signs of leaks need a roofing assessment. A wash cannot repair failed flashing or replace a roof inspection.",
+      "request": "Roof material, approximate area, pitch, access constraints and warranty conditions.",
+      "measure": "Roof area and condition",
+      "photo": "Drone above a sloped roof"
+    },
+    "fr": {
+      "name": "Nettoyage de toiture",
+      "intro": "Évaluez le lavage à basse pression pour la mousse, les algues et les taches sur une toiture commerciale ou résidentielle.",
+      "scope": "Quelles parties du toit sont touchées?",
+      "detail": "Indiquez les matériaux et les pentes séparément. Repérez les taches dans les zones ombragées, sous les arbres ou près des écoulements. Les photos d’un rapport d’entretien peuvent vous aider.",
+      "method": "Un lavage doux peut convenir si le fabricant du revêtement le permet. Demandez quelle méthode est prévue pour les membranes, les bardeaux, les tuiles et le métal, et où ira l’eau de rinçage.",
+      "limits": "Des matériaux détachés, de l’eau stagnante ou des signes d’infiltration exigent l’avis d’un couvreur. Un lavage ne répare pas un solin et ne remplace pas une inspection.",
+      "request": "Le type de toiture, la superficie, la pente, les contraintes d’accès et les conditions de garantie.",
+      "measure": "Superficie et état du toit",
+      "photo": "Drone au-dessus d’une toiture en pente"
+    }
+  },
+  "gutter-cleaning": {
+    "industry": "residential-high-rise",
+    "article": "future-of-building-maintenance",
+    "en": {
+      "name": "Gutter cleaning",
+      "intro": "Locate overflow and debris along eavestroughs, scuppers and downspout inlets before arranging a cleanout.",
+      "scope": "Where does water spill over?",
+      "detail": "A view from above can help locate leaves, displaced hangers and visible blockages. Indicate which gutter runs overflow during rain and where each downspout discharges.",
+      "method": "Ask which sections a drone can inspect and which it can clear. A quote should separate the camera survey, removal of loose debris and any follow-up work that needs direct access.",
+      "limits": "A clear-looking inlet does not establish that water flows through a concealed pipe. Ask how the crew will verify drainage and price any additional work on compacted material or internal blockages.",
+      "request": "Approximate length, storeys, known overflow points and number of downspouts.",
+      "measure": "Length of runs and blockage severity",
+      "photo": "Roof edge and rain gutter viewed from above"
+    },
+    "fr": {
+      "name": "Nettoyage de gouttières",
+      "intro": "Repérez les débordements et les débris le long des gouttières, des gargouilles et des entrées de descentes pluviales.",
+      "scope": "Où l’eau déborde-t-elle?",
+      "detail": "Une vue en hauteur aide à repérer les feuilles, les fixations déplacées et les obstructions visibles. Indiquez les sections qui débordent sous la pluie et le point de rejet de chaque descente.",
+      "method": "Demandez quelles sections le drone peut inspecter et lesquelles il peut dégager. Faites distinguer le relevé par caméra, l’enlèvement des débris et les travaux qui demandent un accès direct.",
+      "limits": "Une entrée dégagée ne garantit pas la circulation de l’eau dans une conduite cachée. Demandez comment l’équipe vérifiera l’écoulement et chiffrera le travail supplémentaire en cas de bouchon.",
+      "request": "La longueur approximative, le nombre d’étages, les points de débordement et le nombre de descentes.",
+      "measure": "Longueur et importance des obstructions",
+      "photo": "Bordure de toit et gouttière vues en hauteur"
+    }
+  }
+}

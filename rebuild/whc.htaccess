@@ -1,0 +1,47 @@
+# Apply only in the dedicated DroneCleaning.ca addon domain root.
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+AddType image/webp .webp
+AddType font/woff2 .woff2
+AddType image/svg+xml .svg
+AddType image/x-icon .ico
+RewriteEngine On
+DirectorySlash Off
+RewriteOptions AllowNoSlash
+RewriteBase /
+
+# Allow automated certificate validation before HTTPS is provisioned.
+RewriteRule ^\.well-known/(acme-challenge|pki-validation)/ - [L]
+# Drop accidental direct requests to generated documents. These rules preserve the query.
+RewriteCond %{THE_REQUEST} "\s/+index\.html[?\s]"
+RewriteRule ^index\.html$ https://dronecleaning.ca/ [R=308,L]
+RewriteCond %{THE_REQUEST} "\s/+[a-z0-9/-]+/index\.html[?\s]"
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^([a-z0-9-]+(?:/[a-z0-9-]+)*)/index\.html$ https://dronecleaning.ca/$1 [R=308,L]
+%%ALIASES%%
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^([a-z0-9-]+(?:/[a-z0-9-]+)*)/+$ https://dronecleaning.ca/$1 [R=308,L]
+
+# Both registered hosts share one HTTPS canonical, including forms and assets.
+RewriteCond %{HTTP_HOST} ^www\.dronecleaning\.ca(:[0-9]+)?$ [NC,OR]
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://dronecleaning.ca%{REQUEST_URI} [R=301,L,NE]
+
+# Map clean public paths before mod_dir can append a slash.
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^([a-z0-9-]+(?:/[a-z0-9-]+)*)$ $1/index.html [END]
+
+<IfModule mod_headers.c>
+  Header always set Content-Security-Policy "%%CSP%%"
+  Header always set Referrer-Policy "no-referrer"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  <FilesMatch "\.(html|xml|txt)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\.(woff2|webp|svg|png|ico|js|css)$">
+    Header set Cache-Control "public, max-age=3600, must-revalidate"
+  </FilesMatch>
+</IfModule>

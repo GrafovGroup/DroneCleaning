@@ -1,0 +1,512 @@
+{
+  "toronto": {
+    "intro": {
+      "en": "A Financial District office tower and a CityPlace condominium can share a skyline but need very different wash schedules. Start with pedestrian access at street level and balcony access above.",
+      "fr": "Une tour de bureaux du quartier financier et une copropriété de CityPlace demandent des horaires de lavage différents. Précisez les accès piétonniers au sol et la disposition des balcons aux étages."
+    },
+    "window-cleaning": {
+      "en": "For a CityPlace tower, separate exposed curtain wall from balcony glass behind railings. Identify the units where entry could be needed.",
+      "fr": "À CityPlace, distinguez le mur-rideau exposé des fenêtres derrière les garde-corps. Indiquez les logements auxquels l’équipe pourrait devoir accéder."
+    },
+    "solar-panel-cleaning": {
+      "en": "For a Scarborough warehouse array, note how far each group of panels sits from the nearest roof edge and loading area.",
+      "fr": "Sur un entrepôt de Scarborough, mesurez la distance entre les panneaux, le bord du toit et les quais."
+    },
+    "building-facade": {
+      "en": "Along the Gardiner corridor, compare the road-facing podium with the upper cladding before specifying a wash.",
+      "fr": "Le long de l’autoroute Gardiner, comparez le socle côté route au revêtement des étages avant le lavage."
+    },
+    "pressure-washing": {
+      "en": "In a downtown parkade, indicate which deck edges face sidewalks and when each ramp can close without blocking residents.",
+      "fr": "Dans un stationnement du centre-ville, situez les dalles côté trottoir et les heures de fermeture des rampes."
+    },
+    "roof-cleaning": {
+      "en": "At Harbourfront, map the rooftop terraces and mechanical screens that break up the roof area. Check the dates already reserved by residents.",
+      "fr": "À Harbourfront, repérez les terrasses et les écrans mécaniques qui divisent le toit. Vérifiez les dates déjà réservées par les résidents."
+    },
+    "gutter-cleaning": {
+      "en": "In the Distillery District, identify original metalwork and separate exposed gutters from internal rainwater lines.",
+      "fr": "Dans le Distillery District, distinguez le métal d’origine, les gouttières et les conduites intérieures."
+    }
+  },
+  "vancouver": {
+    "intro": {
+      "en": "For properties around Coal Harbour and Yaletown, compare the sides facing the water with the sheltered courtyards. Note when the paths and terraces below each face are busiest.",
+      "fr": "À Coal Harbour et à Yaletown, comparez les côtés exposés à l’eau aux cours intérieures abritées. Indiquez les heures de pointe sur les sentiers et les terrasses."
+    },
+    "window-cleaning": {
+      "en": "A Coal Harbour tower may have open waterfront glass on one side and recessed balcony windows on the other. Price those areas separately.",
+      "fr": "Une tour de Coal Harbour peut avoir une façade vitrée côté mer et des fenêtres en retrait côté cour. Demandez des prix distincts."
+    },
+    "solar-panel-cleaning": {
+      "en": "After a smoky period, compare panel readings with a similar clear day before scheduling a full wash.",
+      "fr": "Après un épisode de fumée, comparez la production à celle d’une journée dégagée avant un lavage complet."
+    },
+    "building-facade": {
+      "en": "Around Yaletown, note any transitions from older brick to modern glass. Request separate finish samples where the two materials meet.",
+      "fr": "À Yaletown, repérez les transitions entre la brique ancienne et le verre. Demandez des essais distincts à la jonction des deux matériaux."
+    },
+    "pressure-washing": {
+      "en": "Mark drains and publicly accessible paths near the seawall. Include any limitations on wash-water collection at the property boundary.",
+      "fr": "Repérez les drains et les sentiers publics près de la promenade riveraine. Précisez les limites de récupération de l’eau en bordure du terrain."
+    },
+    "roof-cleaning": {
+      "en": "On the North Shore, distinguish shaded roof sections with visible growth from open areas before comparing cleaning proposals.",
+      "fr": "Sur la rive nord, distinguez les pentes ombragées où pousse la mousse des zones dégagées avant le devis."
+    },
+    "gutter-cleaning": {
+      "en": "Where a tree canopy covers only one side of the roof, ask for separate checks of that run and the outlets above public walkways.",
+      "fr": "Si les arbres couvrent un côté du toit, faites vérifier ce tronçon et les sorties au-dessus des passages."
+    }
+  },
+  "calgary": {
+    "intro": {
+      "en": "Downtown towers and industrial properties on Calgary’s outskirts call for different access plans. Allow for a backup date when a thaw leaves fresh streaks or wind affects the proposed work.",
+      "fr": "Les tours du centre-ville et les bâtiments industriels en périphérie de Calgary exigent des accès différents. Prévoyez une autre date si le dégel laisse de nouvelles traces ou si le vent perturbe les travaux."
+    },
+    "window-cleaning": {
+      "en": "Along Stephen Avenue, note glass above entry canopies and the hours when retail entrances need to remain open.",
+      "fr": "Sur Stephen Avenue, signalez les vitres au-dessus des marquises et les heures d’ouverture des commerces."
+    },
+    "solar-panel-cleaning": {
+      "en": "For arrays on the prairie edge, compare the panels nearest gravel roads with the inner rows before pricing a full wash.",
+      "fr": "Aux abords des Prairies, comparez les rangées près des routes de gravier à celles du centre avant le lavage."
+    },
+    "building-facade": {
+      "en": "After a Chinook, distinguish thaw streaks from persistent white deposits on masonry. Record which spots return between washes.",
+      "fr": "Après un chinook, distinguez les traces de dégel des dépôts blancs persistants sur la maçonnerie. Notez les taches récurrentes."
+    },
+    "pressure-washing": {
+      "en": "At an industrial yard, include the locations of process equipment and the hours when the site manager can release each work area.",
+      "fr": "Dans une cour industrielle, situez les équipements de production et les heures où le responsable peut libérer chaque zone."
+    },
+    "roof-cleaning": {
+      "en": "If a roof has recently had a hail assessment, share its exclusions before agreeing on treatment of coated metal panels.",
+      "fr": "Après la grêle, vérifiez les exclusions du rapport d’inspection avant le lavage des panneaux métalliques."
+    },
+    "gutter-cleaning": {
+      "en": "Identify which outlets overflow after rapid snowmelt and whether the issue recurs in ordinary rainfall.",
+      "fr": "Indiquez les sorties qui débordent à la fonte rapide des neiges et précisez si le problème se répète sous la pluie."
+    }
+  },
+  "ottawa": {
+    "intro": {
+      "en": "A Kanata office campus and a ByWard Market storefront have different security and street access needs. Identify the property contact and any restrictions on cameras or work near public entrances.",
+      "fr": "Un campus de bureaux à Kanata et une boutique du marché By ont des besoins d’accès différents. Identifiez la personne responsable et les restrictions liées aux caméras ou aux entrées publiques."
+    },
+    "window-cleaning": {
+      "en": "For offices near government buildings, ask about restrictions on camera views before requesting photos of the finish.",
+      "fr": "Près des édifices gouvernementaux, faites préciser les vues interdites avant de demander des photos du résultat."
+    },
+    "solar-panel-cleaning": {
+      "en": "On a Kanata campus, list panel counts by building and note whether the manager or each tenant coordinates access.",
+      "fr": "À Kanata, comptez les panneaux par immeuble et précisez qui gère les accès du campus."
+    },
+    "building-facade": {
+      "en": "For stone in the ByWard Market, identify restoration areas and confirm who can approve the appearance of a test patch.",
+      "fr": "Pour les façades en pierre du marché By, identifiez les zones restaurées et la personne qui approuvera la surface d’essai."
+    },
+    "pressure-washing": {
+      "en": "Note any government or embassy property boundaries near parking structures. Ask which entrances can remain in use during the wash.",
+      "fr": "Signalez les terrains gouvernementaux ou diplomatiques qui bordent un stationnement. Demandez quelles entrées resteront accessibles."
+    },
+    "roof-cleaning": {
+      "en": "For institutional roofs, provide the facility manager’s access conditions and any limits on aerial documentation of mechanical areas.",
+      "fr": "Pour un toit institutionnel, précisez les conditions d’accès et les limites de prise de vue des locaux mécaniques."
+    },
+    "gutter-cleaning": {
+      "en": "For an older market building, note shared downspouts and the stalls or awnings immediately below the eaves.",
+      "fr": "Dans un bâtiment ancien du marché, repérez les descentes communes, les étals et les auvents sous la corniche."
+    }
+  },
+  "montreal": {
+    "intro": {
+      "en": "Old Montréal’s stone facades and Griffintown’s glass towers call for different cleaning methods. List each material separately and note the access hours agreed with the syndicate or property manager.",
+      "fr": "La pierre du Vieux-Montréal et le verre des tours de Griffintown demandent des méthodes différentes. Précisez les revêtements et les heures convenues avec le syndicat ou le gestionnaire."
+    },
+    "window-cleaning": {
+      "en": "In Griffintown, include balcony dividers, terrace levels and the sections of glass maintained by the condo syndicate.",
+      "fr": "À Griffintown, situez les cloisons de balcon, les terrasses et les vitres qui relèvent du syndicat de copropriété."
+    },
+    "solar-panel-cleaning": {
+      "en": "On a mixed-use roof, map the arrays by building entrance so that roof access and tenant notices follow the correct address.",
+      "fr": "Sur un toit à usage mixte, associez les panneaux à chaque entrée pour diriger les avis à la bonne adresse."
+    },
+    "building-facade": {
+      "en": "For greystone in Old Montréal, ask who will approve a test on both the face of the stone and the surrounding joints.",
+      "fr": "Pour la pierre grise du Vieux-Montréal, demandez qui approuvera un essai sur la pierre et les joints voisins."
+    },
+    "pressure-washing": {
+      "en": "For a building served by a narrow laneway, include waste collection times and any shared loading access in the request.",
+      "fr": "Dans une ruelle étroite, précisez les heures de collecte et les accès de livraison partagés dans la demande."
+    },
+    "roof-cleaning": {
+      "en": "On a flat-roofed plex, distinguish membrane sections from shared terraces and skylights. Identify the party responsible for each section.",
+      "fr": "Sur un plex à toit plat, distinguez la membrane des terrasses communes et des puits de lumière. Précisez qui est responsable de chaque section."
+    },
+    "gutter-cleaning": {
+      "en": "For a row of attached plexes, distinguish the visible eaves from roof drains shared with neighbouring buildings.",
+      "fr": "Pour une rangée de plex mitoyens, distinguez les gouttières visibles des drains de toit communs aux immeubles voisins."
+    }
+  },
+  "edmonton": {
+    "intro": {
+      "en": "Check glass near the ICE District after winter and compare it with quieter sides of the same property. Include event dates, tenant traffic and the first workable period for an exterior wash.",
+      "fr": "Après l’hiver, comparez les vitres côté rue du quartier ICE aux façades moins exposées. Précisez les dates d’événements, les heures de passage des locataires et la période visée pour le lavage."
+    },
+    "window-cleaning": {
+      "en": "Near Rogers Place, mark event-facing entrances and separate those panes from tower glass when setting the schedule.",
+      "fr": "Près de Rogers Place, repérez les entrées qui accueillent les spectateurs et planifiez leur lavage séparément des étages."
+    },
+    "solar-panel-cleaning": {
+      "en": "On campus, compare modules shaded by nearby buildings with open rows before interpreting a change in production.",
+      "fr": "Sur un campus, comparez les modules à l’ombre des bâtiments aux rangées dégagées si la production varie."
+    },
+    "building-facade": {
+      "en": "In the River Valley, compare sheltered walls with street-facing cladding. Mark any discolouration that survives the spring thaw.",
+      "fr": "Dans la vallée, comparez les murs abrités au revêtement côté rue. Repérez toute décoloration persistante après le dégel."
+    },
+    "pressure-washing": {
+      "en": "On industrial sites north of the river, identify each controlled work area and the contact who can confirm the residue type.",
+      "fr": "Au nord de la rivière, repérez les zones à accès limité et le responsable qui connaît la nature des dépôts."
+    },
+    "roof-cleaning": {
+      "en": "For multi-building properties, record which sections remain shaded after nearby roofs have cleared of snow.",
+      "fr": "Dans un ensemble immobilier, repérez les sections encore ombragées lorsque les toits voisins sont dégagés."
+    },
+    "gutter-cleaning": {
+      "en": "Report which downspouts discharged normally during the thaw and where water backed up over the edge.",
+      "fr": "Précisez les descentes qui fonctionnaient au dégel et les endroits où l’eau a débordé."
+    }
+  },
+  "winnipeg": {
+    "intro": {
+      "en": "An Exchange District warehouse may combine original masonry with new storefront glass. Identify restored areas, exposed corners and the times an operator could assess the street frontage.",
+      "fr": "Un entrepôt du quartier de la Bourse peut marier maçonnerie d’origine et vitrines récentes. Repérez les parties restaurées, les coins exposés et les heures où une visite est possible."
+    },
+    "window-cleaning": {
+      "en": "Near Portage and Main, separate sheltered storefronts from exposed upper floors. Ask about alternate dates for the upper glass.",
+      "fr": "Près de Portage et Main, distinguez les vitrines abritées des étages exposés. Demandez des dates de rechange pour les vitres en hauteur."
+    },
+    "solar-panel-cleaning": {
+      "en": "On a large retail roof near Polo Park, identify arrays above entrances and those facing loading areas separately.",
+      "fr": "Sur un toit commercial près de Polo Park, distinguez les panneaux au-dessus des entrées de ceux côté livraison."
+    },
+    "building-facade": {
+      "en": "For Exchange District brickwork, flag lime mortar and repaired joints for review before agreeing on a cleaning sample.",
+      "fr": "Pour la brique du quartier de la Bourse, signalez les joints de chaux et les réparations avant de convenir d’un essai."
+    },
+    "pressure-washing": {
+      "en": "For a downtown parkade, separate winter grit at ramps from deposits on upper exterior panels when comparing quotes.",
+      "fr": "Dans un stationnement du centre, distinguez le gravier sur les rampes des dépôts sur les panneaux en hauteur."
+    },
+    "roof-cleaning": {
+      "en": "When planning a post-thaw wash, note any prior membrane repairs and areas where snow remained longest.",
+      "fr": "Pour un lavage après le dégel, indiquez les réparations de membrane et les zones où la neige a persisté."
+    },
+    "gutter-cleaning": {
+      "en": "On a campus property, group outlets by courtyard and note any downspouts that discharge near student paths.",
+      "fr": "Sur un campus, regroupez les sorties par cour et signalez les descentes près des sentiers étudiants."
+    }
+  },
+  "hamilton": {
+    "intro": {
+      "en": "Properties near the Bayfront can collect different deposits from those along the escarpment. Describe the colour and location of the buildup and identify any industrial or campus access requirements.",
+      "fr": "Les dépôts près du secteur portuaire peuvent différer de ceux de l’escarpement. Décrivez leur couleur, leur emplacement et les conditions d’accès au site industriel ou universitaire."
+    },
+    "window-cleaning": {
+      "en": "For towers along Main or King, mark panes with persistent specks for a trial rinse before booking an entire elevation.",
+      "fr": "Le long des rues Main ou King, repérez les vitres tachées pour un essai avant de réserver toute la façade."
+    },
+    "solar-panel-cleaning": {
+      "en": "For panels near industrial property, ask the maintenance team to identify the residue before comparing rinse options.",
+      "fr": "Près d’une usine, faites identifier le dépôt sur les panneaux avant de comparer les méthodes de rinçage."
+    },
+    "building-facade": {
+      "en": "For harbour-facing cladding, separate loose surface film from any staining already recorded during a coating inspection.",
+      "fr": "Sur le revêtement côté port, distinguez la pellicule superficielle des taches déjà signalées lors de l’inspection du fini."
+    },
+    "pressure-washing": {
+      "en": "For Bayfront sites, specify which walls are accessible between production shifts and who approves collection of wash water.",
+      "fr": "Au port, précisez les murs accessibles entre les quarts et le responsable de la collecte des eaux de lavage."
+    },
+    "roof-cleaning": {
+      "en": "On the escarpment, note where trees shade the roof and which sides are exposed to prevailing weather.",
+      "fr": "Près de l’escarpement, précisez les zones ombragées par les arbres et les pans les plus exposés aux intempéries."
+    },
+    "gutter-cleaning": {
+      "en": "For a site near McMaster, mark tree-covered sections separately from open runs and flag outlets over pedestrian routes.",
+      "fr": "Près de McMaster, repérez les tronçons sous les arbres et les sorties au-dessus des passages piétonniers."
+    }
+  },
+  "quebec-city": {
+    "intro": {
+      "en": "A stone building in Old Québec and an office tower in Sainte-Foy need different surface tests. Separate heritage finishes from newer additions and note access through shared courtyards.",
+      "fr": "Une façade en pierre du Vieux-Québec et une tour de bureaux de Sainte-Foy demandent des essais différents. Distinguez les finis patrimoniaux des ajouts récents et précisez les accès aux cours communes."
+    },
+    "window-cleaning": {
+      "en": "For a Sainte-Foy office, record which glass faces the boulevard and where projecting signs or canopies interrupt the facade.",
+      "fr": "À Sainte-Foy, indiquez les vitres côté boulevard et les endroits où les enseignes ou les marquises interrompent la façade."
+    },
+    "solar-panel-cleaning": {
+      "en": "On a commercial roof in Lebourgneuf, distinguish panels on the main building from smaller arrays over parking areas.",
+      "fr": "À Lebourgneuf, distinguez les panneaux du bâtiment principal de ceux qui couvrent le stationnement."
+    },
+    "building-facade": {
+      "en": "In Old Québec, check who can approve a trial on historic stone and which parts of the facade have recent repairs.",
+      "fr": "Dans le Vieux-Québec, vérifiez qui approuvera un essai sur la pierre ancienne et repérez les sections récemment restaurées."
+    },
+    "pressure-washing": {
+      "en": "For a Saint-Roch property, describe pedestrian routes around the building and whether loading is shared with other tenants.",
+      "fr": "À Saint-Roch, précisez les trajets piétonniers et les accès de livraison partagés avec d’autres locataires."
+    },
+    "roof-cleaning": {
+      "en": "For older sloped roofs, distinguish copper, painted metal and replacement sections in the request.",
+      "fr": "Pour les toitures anciennes en pente, distinguez le cuivre, la tôle peinte et les sections remplacées."
+    },
+    "gutter-cleaning": {
+      "en": "Note outlets over narrow streets and any downspouts hidden behind the cornice in the historic district.",
+      "fr": "Dans le Vieux-Québec, repérez les sorties sur rue étroite et les descentes cachées derrière la corniche."
+    }
+  },
+  "halifax": {
+    "intro": {
+      "en": "A harbourfront property can show different wear on the water side and the land side. Compare salt film and sheltered staining, and note when the boardwalk or building entrances are busiest.",
+      "fr": "Les côtés port et rue d’un même bâtiment peuvent présenter des dépôts différents. Comparez la pellicule saline aux taches à l’abri et précisez les heures de pointe sur la promenade."
+    },
+    "window-cleaning": {
+      "en": "Around the harbour, compare a water-facing bay with one facing inland to establish the glass finish you expect.",
+      "fr": "Près du port, comparez une travée côté mer à une autre côté rue pour convenir du fini attendu."
+    },
+    "solar-panel-cleaning": {
+      "en": "For waterfront panels, identify salt exposure and request a method compatible with the module frames and coatings.",
+      "fr": "Sur le littoral, précisez l’exposition au sel et demandez un rinçage adapté aux cadres et aux revêtements."
+    },
+    "building-facade": {
+      "en": "For the Historic Properties area, separate original masonry from metal additions and inspect a sample on each finish.",
+      "fr": "Près des Historic Properties, distinguez la maçonnerie du métal ajouté et demandez un essai sur chaque fini."
+    },
+    "pressure-washing": {
+      "en": "At a waterfront loading bay, note the distance to public paths and the property’s wash-water collection arrangements.",
+      "fr": "À un quai de chargement près du port, précisez la distance des sentiers publics et les moyens de récupération des eaux."
+    },
+    "roof-cleaning": {
+      "en": "On a Bedford Basin roof, identify any areas already being assessed for storm damage before requesting cleaning.",
+      "fr": "Près du bassin de Bedford, indiquez les parties du toit déjà à l’étude pour des dommages de tempête avant le lavage."
+    },
+    "gutter-cleaning": {
+      "en": "For a Dartmouth building, note overflow during heavy rain and flag the outlets closest to shared entrances.",
+      "fr": "À Dartmouth, notez les débordements pendant les fortes pluies et les sorties les plus proches des entrées communes."
+    }
+  },
+  "saskatoon": {
+    "intro": {
+      "en": "At River Landing and on campus, compare sheltered surfaces with those facing open stretches of the South Saskatchewan River. Note dust patterns after dry periods and pedestrian access below.",
+      "fr": "À River Landing et sur le campus, comparez les surfaces abritées à celles qui donnent sur la rivière Saskatchewan Sud. Notez la poussière après les périodes sèches et les passages piétonniers."
+    },
+    "window-cleaning": {
+      "en": "At River Landing, distinguish balcony glazing from the restaurant or retail windows on the ground floor.",
+      "fr": "À River Landing, distinguez les garde-corps vitrés des fenêtres des restaurants et commerces au rez-de-chaussée."
+    },
+    "solar-panel-cleaning": {
+      "en": "For an array near cultivated fields, compare soiling after seeding or harvest with production data from the same period.",
+      "fr": "Près des champs, comparez les dépôts après les semis ou les récoltes à la production de la même période."
+    },
+    "building-facade": {
+      "en": "For campus stonework, indicate any treatments applied during previous conservation work before requesting a sample.",
+      "fr": "Pour la pierre d’un édifice universitaire, indiquez les traitements de conservation antérieurs avant de demander un essai."
+    },
+    "pressure-washing": {
+      "en": "Near a riverfront development, mark recently completed areas and separate construction residue from ordinary dust.",
+      "fr": "Sur un chantier riverain, repérez les zones finies et distinguez les résidus de construction de la poussière."
+    },
+    "roof-cleaning": {
+      "en": "For a riverside property, note which slopes face the trees and where organic growth is concentrated.",
+      "fr": "Sur une propriété riveraine, indiquez les versants orientés vers les arbres et les zones de végétation."
+    },
+    "gutter-cleaning": {
+      "en": "Along the riverbank, identify runs below overhanging branches and check whether outlets serve a shared courtyard.",
+      "fr": "Le long de la rivière, repérez les gouttières sous les branches et les sorties qui donnent dans une cour commune."
+    }
+  },
+  "mississauga": {
+    "intro": {
+      "en": "The curved towers near Square One and the distribution sites around Heartland present very different access questions. Flag balconies, truck routes and any site restrictions linked to nearby airports.",
+      "fr": "Les tours courbes près de Square One et les centres de distribution de Heartland présentent des défis d’accès différents. Signalez les balcons, les voies de camionnage et les restrictions liées aux aéroports voisins."
+    },
+    "window-cleaning": {
+      "en": "Around Square One, group curved balcony sections by floor so the quote distinguishes exposed panes from recessed glass.",
+      "fr": "Près de Square One, regroupez les balcons courbes par étage pour distinguer les vitres exposées de celles en retrait."
+    },
+    "solar-panel-cleaning": {
+      "en": "For a site near the airport, provide the address early so the operator can check airspace and access.",
+      "fr": "Près de l’aéroport, donnez tôt l’adresse du site pour permettre la vérification de l’espace aérien."
+    },
+    "building-facade": {
+      "en": "At Port Credit, compare waterfront walls with the street elevation before choosing a test area.",
+      "fr": "À Port Credit, comparez le fini côté lac à celui côté rue avant de choisir les endroits à tester."
+    },
+    "pressure-washing": {
+      "en": "At a Heartland warehouse, note the busiest dock doors and identify panels that can be reached outside shipping hours.",
+      "fr": "À Heartland, signalez les quais les plus occupés et les panneaux accessibles hors des heures d’expédition."
+    },
+    "roof-cleaning": {
+      "en": "For a corporate campus along the 401, group roof areas by membrane type and identify separate equipment enclosures.",
+      "fr": "Sur un campus de bureaux près de la 401, regroupez les surfaces par membrane et repérez les enceintes mécaniques."
+    },
+    "gutter-cleaning": {
+      "en": "On waterfront properties, distinguish roof drains from balcony outlets before requesting a cleanout.",
+      "fr": "Au bord du lac, distinguez les drains du toit des sorties des balcons avant de demander un nettoyage."
+    }
+  },
+  "victoria": {
+    "intro": {
+      "en": "In the Inner Harbour, a heritage frontage can face a busy visitor route while the rear wall stays shaded. Describe the finish on each side and how public access changes during the day.",
+      "fr": "Dans le port intérieur, une façade patrimoniale peut donner sur une promenade fréquentée et l’arrière rester à l’ombre. Décrivez le fini de chaque côté et les périodes d’affluence."
+    },
+    "window-cleaning": {
+      "en": "On harbour-facing glass, compare the exposed panes with those under deep awnings when planning a test rinse.",
+      "fr": "Côté port, comparez les vitres exposées à celles sous les grands auvents pour planifier un essai de rinçage."
+    },
+    "solar-panel-cleaning": {
+      "en": "For an Oak Bay rooftop array, note tree cover and the rows where pollen or bird deposits are visible.",
+      "fr": "À Oak Bay, précisez les zones sous les arbres et les rangées couvertes de pollen ou de déjections."
+    },
+    "building-facade": {
+      "en": "For an Old Town shopfront, identify the original finish, repainted sections and the entrance used during trading hours.",
+      "fr": "Dans la vieille ville, repérez le fini d’origine, les sections repeintes et l’entrée à garder ouverte."
+    },
+    "pressure-washing": {
+      "en": "Close to the marina, mark drainage paths and any restrictions on collecting or moving wash water off site.",
+      "fr": "Près de la marina, précisez les voies de drainage et les restrictions sur la récupération ou le transport des eaux."
+    },
+    "roof-cleaning": {
+      "en": "Under tree cover, compare moss on the shaded slopes with staining near vents before choosing the treatment area.",
+      "fr": "Sous les arbres, comparez la mousse sur les versants ombragés aux taches près des évents pour délimiter la zone à traiter."
+    },
+    "gutter-cleaning": {
+      "en": "For a tree-lined street in Oak Bay, ask which runs are affected by needles and which outlets need separate clearing.",
+      "fr": "Dans une rue boisée d’Oak Bay, repérez les gouttières remplies d’aiguilles et les sorties à dégager séparément."
+    }
+  },
+  "regina": {
+    "intro": {
+      "en": "Compare sheltered entrances downtown with the more exposed sides of offices around Wascana Centre. Identify where winter grit persists and when the building can accommodate a site review.",
+      "fr": "Comparez les entrées abritées du centre-ville aux murs plus exposés près du centre Wascana. Indiquez où le gravier hivernal persiste et quand une visite est possible."
+    },
+    "window-cleaning": {
+      "en": "For offices near Wascana Centre, note which panes face open ground and which face sheltered courtyards.",
+      "fr": "Près du centre Wascana, indiquez les vitres orientées vers les espaces ouverts et celles qui donnent sur des cours abritées."
+    },
+    "solar-panel-cleaning": {
+      "en": "For prairie arrays, compare rows along field boundaries with those protected by an adjacent building.",
+      "fr": "Dans les Prairies, comparez les rangées en bordure des champs à celles protégées par un bâtiment voisin."
+    },
+    "building-facade": {
+      "en": "In the legislative precinct, identify site access rules and any stonework that requires a sample review.",
+      "fr": "Dans le secteur de l’Assemblée législative, précisez les règles d’accès et les surfaces en pierre à tester."
+    },
+    "pressure-washing": {
+      "en": "On industrial properties near open land, separate windblown dust from residues linked to the facility’s operations.",
+      "fr": "Sur un site industriel exposé, distinguez la poussière portée par le vent des résidus liés aux activités du bâtiment."
+    },
+    "roof-cleaning": {
+      "en": "For a university building, mark rooftop equipment and any adjacent research areas with access restrictions.",
+      "fr": "Sur un édifice universitaire, indiquez les équipements en toiture et les zones de recherche voisines à accès restreint."
+    },
+    "gutter-cleaning": {
+      "en": "Record outlets where spring runoff carries fine grit and indicate which lines drain to shared walkways.",
+      "fr": "Repérez les sorties où l’eau transporte du sable au printemps et les conduites près des passages communs."
+    }
+  },
+  "st-johns": {
+    "intro": {
+      "en": "A harbour-facing property and a sheltered section of Water Street can collect very different deposits. Describe the salt film, access restrictions and alternative dates in case of fog or wind.",
+      "fr": "Les dépôts diffèrent entre la façade côté port et une rue abritée comme Water Street. Décrivez les traces de sel, les contraintes d’accès et les dates possibles en cas de brouillard ou de vent."
+    },
+    "window-cleaning": {
+      "en": "At the harbour, separate glass facing open water from sheltered shop windows when comparing how often each side needs washing.",
+      "fr": "Près du port, distinguez les vitres exposées à la mer des vitrines abritées pour comparer les fréquences de lavage."
+    },
+    "solar-panel-cleaning": {
+      "en": "For a coastal rooftop, note any visible film along module edges and ask about weather-related rescheduling.",
+      "fr": "Sur un toit côtier, signalez les dépôts au bord des modules et vérifiez les reports en cas de pluie."
+    },
+    "building-facade": {
+      "en": "For Water Street buildings, indicate painted siding and original trim separately from later additions.",
+      "fr": "Sur Water Street, distinguez le parement peint et les moulures d’origine des ajouts plus récents."
+    },
+    "pressure-washing": {
+      "en": "At a waterfront facility, identify dock access periods and the contact responsible for wash-water handling.",
+      "fr": "Sur un site portuaire, précisez les heures d’accès au quai et la personne responsable des eaux de lavage."
+    },
+    "roof-cleaning": {
+      "en": "For wind-exposed roof sections, check existing maintenance reports for loose material before requesting a wash.",
+      "fr": "Pour les versants exposés au vent, vérifiez si un rapport d’entretien signale des matériaux détachés."
+    },
+    "gutter-cleaning": {
+      "en": "On a sloping downtown street, note the height of each gutter run from the ground directly below it.",
+      "fr": "Dans les rues en pente du centre, précisez la hauteur de chaque tronçon par rapport au sol sous la gouttière."
+    }
+  },
+  "moncton": {
+    "intro": {
+      "en": "Distribution centres along the Trans-Canada and storefronts near the Avenir Centre have different quiet periods. Specify receiving hours, event dates and which entrances must stay open.",
+      "fr": "Les centres de distribution près de la Transcanadienne et les commerces du Centre Avenir ont des périodes calmes différentes. Indiquez les heures de réception, les événements et les entrées à garder ouvertes."
+    },
+    "window-cleaning": {
+      "en": "Near the Avenir Centre, separate storefront glass on event routes from the upper office windows in the schedule.",
+      "fr": "Près du Centre Avenir, planifiez séparément le lavage des vitrines côté rue et celui des fenêtres des étages."
+    },
+    "solar-panel-cleaning": {
+      "en": "For arrays above loading bays, mark panels closest to truck routes and compare deposits with rows farther from the highway.",
+      "fr": "Près des quais, comparez les dépôts sur les panneaux côté camionnage aux rangées loin de l’autoroute."
+    },
+    "building-facade": {
+      "en": "For a riverfront property, distinguish staining on shaded walls from road film near entrances.",
+      "fr": "Sur une propriété riveraine, distinguez les taches des murs ombragés de la saleté routière près des entrées."
+    },
+    "pressure-washing": {
+      "en": "Along the Trans-Canada, specify loading shifts and which wall sections can be isolated from moving trucks.",
+      "fr": "Le long de la Transcanadienne, indiquez les quarts de chargement et les murs qu’on peut isoler des voies de circulation."
+    },
+    "roof-cleaning": {
+      "en": "On a large distribution roof, mark the boundary between original membrane and later warehouse expansions.",
+      "fr": "Sur un centre de distribution, délimitez la membrane d’origine et les parties ajoutées lors des agrandissements."
+    },
+    "gutter-cleaning": {
+      "en": "For joined retail units, check which downspouts serve more than one tenant and who arranges access.",
+      "fr": "Pour des commerces voisins, identifiez les descentes communes et la personne qui organise l’accès."
+    }
+  },
+  "charlottetown": {
+    "intro": {
+      "en": "Around Victoria Row and the waterfront, visitor traffic can determine the best time for a site review. List original materials and any changes made during recent restoration work.",
+      "fr": "Près de Victoria Row et du front de mer, l’achalandage peut dicter le moment d’une visite. Énumérez les matériaux d’origine et les modifications apportées lors des restaurations."
+    },
+    "window-cleaning": {
+      "en": "On Victoria Row, describe the glass above awnings separately from display windows facing pedestrian seating.",
+      "fr": "Sur Victoria Row, distinguez les vitres au-dessus des auvents des vitrines devant les terrasses."
+    },
+    "solar-panel-cleaning": {
+      "en": "If red dust is visible on an Island array, identify the most affected rows before planning a full wash.",
+      "fr": "En cas de poussière rouge sur les panneaux, repérez les rangées touchées avant un lavage complet."
+    },
+    "building-facade": {
+      "en": "For downtown sandstone, check the conservation brief and identify sections where a trial must be approved first.",
+      "fr": "Pour le grès du centre-ville, vérifiez le dossier de conservation et les sections qui nécessitent un essai approuvé."
+    },
+    "pressure-washing": {
+      "en": "Around the marina, identify nearby passenger routes and any existing arrangements for collecting wash water.",
+      "fr": "Près de la marina, indiquez les trajets des passagers et les moyens de récupération des eaux de lavage."
+    },
+    "roof-cleaning": {
+      "en": "For a historic hotel, mark different roof pitches and identify rooms or terraces below each proposed section.",
+      "fr": "Pour un hôtel historique, précisez les pentes et repérez les chambres ou terrasses sous chaque section."
+    },
+    "gutter-cleaning": {
+      "en": "At a heritage property, note concealed gutters above decorative cornices and any visible overflow marks on the stone.",
+      "fr": "Sur un bâtiment ancien, repérez les gouttières sous corniche et les traces de débordement sur la pierre."
+    }
+  }
+}

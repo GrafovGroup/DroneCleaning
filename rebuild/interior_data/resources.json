@@ -1,0 +1,124 @@
+{
+  "/technology": {
+    "image": "/media/hero.webp",
+    "en": [
+      "The technology behind drone cleaning",
+      "A pilot positions the spray nozzle while a ground crew manages water and access. The surface determines how the team cleans and checks the work.",
+      ["Survey the building", "The first useful drawing shows changes in material, set-back windows, balconies and points where the hose could snag. Depending on the building, the team can work from plans, a site walk or a three-dimensional survey."],
+      ["Choose a wash system", "A ground-fed hose allows a continuous water supply. An onboard tank needs refilling. Ask which option fits the site, how water quality will be checked and how the team will collect or direct runoff."],
+      ["Match the spray to the surface", "Glass, coated metal and porous stone need different care. The proposal should identify a test area, a method compatible with the finish and a way to inspect the dry surface."],
+      ["Monitor the flight", "Cameras and distance sensors, including LiDAR on some aircraft, can help a pilot judge clearance. Ask how the crew handles projecting edges, poor visibility and interruptions for battery changes."],
+      ["Check the result", "Compare the same window bay or wall panel before and after cleaning. If image analysis is used to flag missed areas, the person inspecting the work should confirm the result and record any limits on access."]
+    ],
+    "fr": [
+      "La technologie du nettoyage par drone",
+      "Le pilote dirige la buse pendant que l’équipe au sol gère l’eau et les accès. La surface détermine la méthode de lavage et de vérification.",
+      ["Examiner l’immeuble", "Le plan de travail indique les changements de matériau, les fenêtres en retrait, les balcons et les obstacles qui pourraient accrocher le tuyau. Selon l’immeuble, l’équipe peut utiliser les plans existants, visiter le site ou faire un relevé en trois dimensions."],
+      ["Choisir un système de lavage", "Un tuyau relié au sol permet une alimentation continue. Un réservoir à bord exige des remplissages. Demandez quelle option convient au site, comment contrôler la qualité de l’eau et où diriger les eaux de lavage."],
+      ["Adapter le jet", "Le verre, le métal enduit et la pierre poreuse demandent des soins différents. La soumission devrait indiquer une zone d’essai, une méthode compatible avec le fini et un moyen de vérifier la surface sèche."],
+      ["Surveiller le vol", "Les caméras et les capteurs de distance, dont le lidar sur certains appareils, aident le pilote à évaluer les dégagements. Demandez comment l’équipe gère les saillies, les baisses de visibilité et les arrêts pour changer les batteries."],
+      ["Vérifier le résultat", "Comparez les mêmes fenêtres ou panneaux avant et après le lavage. Si un logiciel d’analyse d’images signale des oublis, la personne responsable de l’inspection devrait confirmer le résultat et noter les limites d’accès."]
+    ]
+  },
+  "/compliance": {
+    "image": "/media/pilot.webp",
+    "en": [
+      "Drone safety and compliance",
+      "Before approving a wash, ask who will fly, what permissions the site requires and how the crew will manage the area below.",
+      ["Pilot and aircraft", "Ask the operator to identify the proposed aircraft, the pilot in charge and the category of operation. Request registration details, relevant pilot credentials and any aircraft declarations that apply to this flight."],
+      ["Airspace and the work site", "Check who will obtain any required airspace authorizations or special flight operations certificate. A site plan should address neighbouring properties, pedestrian routes, entrances, loading docks and arrangements with the building manager."],
+      ["Weather and interruptions", "Ask who makes the decision to pause the job, how occupants will be informed and what happens if weather interrupts a wash. Agree on an alternative date and any costs before work begins."],
+      ["Insurance and records", "Request evidence of current coverage for both drone operations and the proposed cleaning work. Agree on the documents to receive at completion and how images of the building and its occupants will be handled."],
+      ["Water and cleaning products", "Have the contractor list the water source, proposed products, collection methods and discharge location. Confirm who will check local requirements for wash water before the visit."]
+    ],
+    "fr": [
+      "Sécurité et conformité des drones",
+      "Avant d’approuver le lavage, demandez qui pilotera le drone, quelles autorisations sont nécessaires et comment l’équipe gérera la zone au sol.",
+      ["Pilote et appareil", "Demandez à l’exploitant de préciser l’appareil prévu, le pilote responsable et la catégorie d’opération. Demandez les renseignements sur l’immatriculation, les certificats du pilote et les déclarations applicables à ce vol."],
+      ["Espace aérien et site", "Vérifiez qui obtiendra les autorisations requises pour l’espace aérien ou le certificat d’opérations aériennes spécialisées. Le plan du site devrait tenir compte du voisinage, des piétons, des entrées, des quais et des ententes avec le gestionnaire."],
+      ["Météo et interruptions", "Demandez qui décide d’interrompre les travaux, comment les occupants seront avertis et ce qui se passe en cas d’intempéries. Convenez d’une autre date et des frais éventuels avant les travaux."],
+      ["Assurances et documents", "Demandez une preuve d’assurance à jour pour le vol et les travaux de nettoyage proposés. Convenez des documents à remettre à la fin des travaux et du traitement des images de l’immeuble et des occupants."],
+      ["Eau et produits de lavage", "Faites préciser la source d’eau, les produits, le mode de récupération et le lieu de rejet. Confirmez qui vérifiera les exigences locales relatives aux eaux de lavage avant la visite."]
+    ]
+  },
+  "/operators": {
+    "image": "/media/pilot.webp",
+    "en": [
+      "Find a drone cleaning operator",
+      "Choose the city closest to your project to start a quote request. Your location, building type and surfaces help us check whether a crew can take the work.",
+      ["Confirm local availability", "A location in the directory is a starting point for an enquiry. Ask which company would carry out the work and when a site visit could take place."],
+      ["Review credentials", "Ask for the pilot’s name, relevant qualifications, insurance for the proposed work and a plan for managing the area below the flight."],
+      ["Agree on the work", "Compare a written scope with your list of surfaces. Confirm what needs separate access, who handles resident notices and how to report an issue after the wash."]
+    ],
+    "fr": [
+      "Trouver un pilote de drone de nettoyage",
+      "Choisissez la ville la plus proche. L’emplacement, le type d’immeuble et les surfaces nous aideront à vérifier la disponibilité d’une équipe.",
+      ["Confirmer la disponibilité", "Le répertoire indique les villes où vous pouvez déposer une demande. Demandez quelle entreprise réaliserait les travaux et quand une visite serait possible."],
+      ["Vérifier les compétences", "Demandez le nom du pilote, les qualifications pertinentes, la preuve d’assurance pour les travaux proposés et le plan de gestion de la zone au sol."],
+      ["Convenir des travaux", "Comparez l’offre écrite à votre liste de surfaces. Confirmez les accès particuliers, la personne qui préviendra les résidents et la marche à suivre pour signaler un problème après le lavage."]
+    ]
+  },
+  "/for-operators": {
+    "image": "/media/pilot.webp",
+    "en": [
+      "Become a drone cleaning operator",
+      "Tell us where you work, what you clean and how your crew handles an occupied site. Start with a short introduction to your team.",
+      ["Your service area", "List your base city, travel radius and working languages. Indicate any seasonal limits, minimum job size or lead time for a site assessment."],
+      ["Your equipment and experience", "Describe the aircraft, wash systems and access methods you use. Give an example of a surface you have cleaned and how you checked the result. Leave client names, addresses and private documents out of the form."],
+      ["Credentials and site planning", "Summarize your pilot qualifications, insurance and process for checking airspace, pedestrian access and water disposal. Keep certificate numbers and proof of coverage for a separate review."],
+      ["Working together", "Use the first conversation to discuss your territory, equipment or training needs, referrals, fees and responsibility for follow-up. An application creates no commitment to supply jobs or accept work."]
+    ],
+    "fr": [
+      "Devenir pilote de drone de nettoyage",
+      "Précisez votre territoire, les surfaces que vous nettoyez et la façon dont vous travaillez sur un site occupé. Présentez brièvement votre équipe.",
+      ["Votre territoire", "Indiquez votre ville de départ, votre rayon de déplacement et vos langues de travail. Précisez les limites saisonnières, la taille minimale des contrats et le délai pour une visite."],
+      ["Votre matériel et votre expérience", "Décrivez les appareils, les systèmes de lavage et les moyens d’accès utilisés. Donnez un exemple de surface nettoyée et de vérification du résultat. Évitez les noms et adresses de clients ainsi que les documents privés."],
+      ["Qualifications et préparation", "Résumez vos qualifications de pilote, vos assurances et votre méthode de vérification de l’espace aérien, des accès piétonniers et de l’évacuation de l’eau. Réservez les numéros de certificat et attestations pour un examen distinct."],
+      ["Modalités de collaboration", "Profitez du premier échange pour discuter du territoire, du matériel, de la formation, des recommandations, des frais et du suivi. Une candidature ne crée aucune obligation d’offrir ou d’accepter des contrats."]
+    ]
+  },
+  "/privacy": {
+    "image": "/media/pilot.webp",
+    "en": [
+      "Privacy policy",
+      "How this site saves your choices and drafts, and how Formspree delivers quote requests and operator applications to our team.",
+      ["Information you provide", "The form asks for contact details and a city. A quote request also describes your property, surfaces and project. An operator application describes your work and team. Include only the information needed to answer your enquiry. Leave out access codes, resident details and confidential documents."],
+      ["Choices and drafts in your browser", "When browser storage is available, this tab remembers your service, city and cost calculator settings for the session. It also saves a form draft so you can change pages or languages. The draft expires two hours after your last edit. A confirmed submission clears it. On a shared device, select Clear draft before leaving an unfinished form."],
+      ["Review and delivery", "You can review and edit your details before sending. Your browser sends them directly to Formspree only when you select the final send button. Formspree processes your quote request or operator application and emails it to our team at info@dronerentals.ca. We use the information to assess your enquiry and reply. Clearing a draft does not delete a request you have already sent."],
+      ["Technical data", "Our hosting provider, Formspree and our email provider process technical information needed to serve the website and deliver messages. This site has no added analytics or advertising trackers."],
+      ["Images at a property", "The form does not collect photos or video. Before commissioning work that involves filming, agree with the contractor on what will be recorded, how occupants will be notified, who can view the images and how long the contractor will keep them."],
+      ["Questions and changes", "For privacy questions or to request access, correction or deletion of your information, email info@dronerentals.ca. Identify your enquiry by date and city. Avoid sending identity documents by ordinary email."]
+    ],
+    "fr": [
+      "Politique de confidentialité",
+      "Comment le site conserve vos choix et vos brouillons et comment Formspree transmet vos demandes de soumission et vos candidatures à notre équipe.",
+      ["Renseignements fournis", "Le formulaire demande vos coordonnées et une ville. Une demande de soumission décrit aussi le bâtiment, les surfaces et le projet. Une candidature décrit votre activité et votre équipe. Limitez les renseignements à ce qui est utile pour répondre. Évitez les codes d’accès, les renseignements sur les résidents et les documents confidentiels."],
+      ["Choix et brouillons dans le navigateur", "Si le navigateur le permet, cet onglet conserve vos choix de service et de ville ainsi que les réglages du calculateur pour la durée de la session. Il enregistre aussi un brouillon pour faciliter les changements de page ou de langue. Le brouillon expire deux heures après votre dernière modification. La confirmation d’envoi l’efface. Sur un appareil partagé, utilisez la commande Effacer le brouillon avant de quitter un formulaire inachevé."],
+      ["Vérification et envoi", "Après la vérification, votre navigateur transmet vos renseignements directement à Formspree uniquement lorsque vous appuyez sur le bouton d’envoi final. Ce service traite votre demande de soumission ou votre candidature de pilote et la transmet par courriel à notre équipe à info@dronerentals.ca. Nous utilisons ces renseignements pour évaluer votre demande et vous répondre. Effacer un brouillon ne supprime pas une demande déjà envoyée."],
+      ["Données techniques", "Notre hébergeur, Formspree et notre fournisseur de messagerie traitent les données techniques nécessaires au fonctionnement du site et à la livraison des messages. Le site ne comporte aucun outil de suivi ajouté à des fins d’analyse ou de publicité."],
+      ["Images sur place", "Le formulaire ne recueille ni photos ni vidéos. Avant un mandat comportant une prise d’images, convenez avec l’entrepreneur des images à capter, des avis aux occupants, des personnes autorisées à les voir et de la durée de conservation."],
+      ["Questions et modifications", "Pour toute question sur la confidentialité ou pour demander l’accès, la correction ou la suppression de vos renseignements, écrivez à info@dronerentals.ca. Indiquez la date et la ville de la demande. Évitez d’envoyer des pièces d’identité par courriel ordinaire."]
+    ]
+  },
+  "/terms": {
+    "image": "/media/facade.webp",
+    "en": [
+      "Terms of service",
+      "What a request means and what to confirm in writing with the contractor before authorizing work.",
+      ["Quotes and estimates", "A form submission requests a review of your project. Price ranges, calculator results and worked examples are for planning only. A booking requires a separate agreement on the scope, price, taxes, payment schedule and date."],
+      ["Scheduling and weather", "Weather, access and flight restrictions may affect the proposed schedule. Agree on responsibility for updates, cancellation terms, rescheduling and any additional charges before the appointment."],
+      ["Site access", "Confirm who will arrange access, water, notices to occupants and temporary use of parking or loading areas. Identify balconies, projections, fragile finishes and known damage during the site review."],
+      ["Flight planning and insurance", "Ask the contractor to identify the operator, required permissions, proposed work area and applicable insurance. Confirm who is responsible for site preparation, any photography, incident reporting and damage claims."],
+      ["Completion and follow-up", "Record the accepted finish, excluded areas, inspection method and contact for reporting concerns. Any return visit, warranty, remedy or deadline should be set out in the project agreement."]
+    ],
+    "fr": [
+      "Conditions de service",
+      "Le sens d’une demande et les points à confirmer par écrit avec l’entrepreneur avant d’autoriser les travaux.",
+      ["Soumissions et estimations", "L’envoi du formulaire demande un examen de votre projet. Les fourchettes de prix, les résultats du calculateur et les exemples servent à la planification. La réservation demande une entente distincte sur les travaux, le prix, les taxes, l’échéancier de paiement et la date."],
+      ["Calendrier et météo", "La météo, les accès et les restrictions de vol peuvent modifier le calendrier proposé. Avant le rendez-vous, convenez des avis, des modalités d’annulation ou de report et des frais éventuels."],
+      ["Accès au site", "Précisez qui organise les accès, l’alimentation en eau, les avis aux occupants et l’utilisation temporaire des places de stationnement ou des quais. Signalez les balcons, les saillies, les finis fragiles et les dommages connus pendant l’examen du site."],
+      ["Préparation du vol et assurances", "Demandez à l’entrepreneur de préciser l’exploitant, les autorisations requises, la zone de travail et les assurances applicables. Confirmez les responsabilités liées à la préparation du site, aux images, aux incidents et aux réclamations."],
+      ["Réception des travaux et suivi", "Consignez le fini accepté, les zones exclues, la méthode d’inspection et la personne à joindre en cas de problème. Précisez dans l’entente les retours sur place, les garanties, les correctifs et les délais applicables."]
+    ]
+  }
+}

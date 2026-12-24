@@ -1,0 +1,35 @@
+.est{background:linear-gradient(#eff7ff 50%,white 95%);padding:clamp(40px,5vw,90px) 0}
+.est h1{font-size:clamp(2.4rem,4.5vw,4.8rem);letter-spacing:-.058em}
+.est p{color:var(--muted);margin-top:16px;max-width:74ch}
+.est h2{font-size:clamp(1.4rem,2.1vw,1.96rem)}
+.est>.wrap>p{font-size:1.14rem}
+.calculator{display:grid;grid-template-columns:.85fr 1fr;margin-block:38px;gap:18px}
+.calculator>div{padding:clamp(23px,3.3vw,50px);border-radius:20px;min-width:0}
+.controls-box{background:white;border:1px solid var(--line)}
+.controls-box .text-link{margin-top:12px;text-decoration:underline;text-underline-offset:4px}
+.adjust{margin:35px 0 24px}
+.adjust label,.adjust div,.comparison li div,.estimate-end,.calc-end{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.adjust label{font-weight:620}
+.adjust label>span{font-weight:720;font-size:1.26rem;color:#0950ce}
+.adjust input{display:block;accent-color:var(--blue);width:100%;height:40px;margin:0;cursor:pointer}
+.adjust div{color:var(--muted);font-size:.87rem}
+.comparison{background:#082545;color:white}
+.comparison ul{list-style:none;margin:22px 0;padding:0}
+.comparison li{margin-bottom:15px}
+.comparison li small{color:#d7e7f7}
+.comparison li b{font-weight:540}
+.comparison li div{font-size:1.1rem}
+.comparison li:first-child,.estimate-end strong{color:var(--accent)}
+.comparison meter{width:100%;height:16px;appearance:none;background:none;border:none;display:block}
+.comparison meter::-webkit-meter-bar{background:#244363;border:0;height:7px}
+.comparison meter::-webkit-meter-optimum-value{background:currentColor;border-radius:5px}
+.comparison meter::-moz-meter-bar{background:#99caff}
+.comparison li meter{color:#91b9de}
+.comparison li:first-child meter{color:var(--accent)}
+.estimate-end{padding-top:22px;border-top:1px solid #ffffff45}
+.estimate-end strong{font-size:1.24rem}
+.calc-end{margin:40px 0;gap:24px}
+.calc-end>div{max-width:63%}
+.est details{border-block:1px solid var(--line);padding:20px 0}
+.est summary{font-weight:620;list-style:revert}
+@media(max-width:840px){.calculator{grid-template-columns:1fr}.calc-end>div{max-width:none}.est h1{overflow-wrap:anywhere}}

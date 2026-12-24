@@ -1,0 +1,40 @@
+{
+  "service": {
+    "window-cleaning": ["Windows", "Vitres"],
+    "solar-panel-cleaning": ["Solar panels", "Panneaux solaires"],
+    "building-facade": ["Building façade", "Façade"],
+    "pressure-washing": ["Pressure washing", "Lavage à pression"],
+    "roof-cleaning": ["Roof", "Toiture"],
+    "gutter-cleaning": ["Gutters", "Gouttières"],
+    "multiple-services": ["Help me choose", "J’ai besoin de conseils"]
+  },
+  "city": {
+    "calgary": ["Calgary, AB", "Calgary, AB"],
+    "charlottetown": ["Charlottetown, PE", "Charlottetown, Î.-P.-É."],
+    "edmonton": ["Edmonton, AB", "Edmonton, AB"],
+    "halifax": ["Halifax, NS", "Halifax, N.-É."],
+    "hamilton": ["Hamilton, ON", "Hamilton, ON"],
+    "mississauga": ["Mississauga, ON", "Mississauga, ON"],
+    "moncton": ["Moncton, NB", "Moncton, N.-B."],
+    "montreal": ["Montréal, QC", "Montréal, QC"],
+    "ottawa": ["Ottawa, ON", "Ottawa, ON"],
+    "quebec-city": ["Québec, QC", "Québec, QC"],
+    "regina": ["Regina, SK", "Regina, SK"],
+    "saskatoon": ["Saskatoon, SK", "Saskatoon, SK"],
+    "st-johns": ["St. John’s, NL", "St. John’s, T.-N.-L."],
+    "toronto": ["Toronto, ON", "Toronto, ON"],
+    "vancouver": ["Vancouver, BC", "Vancouver, C.-B."],
+    "victoria": ["Victoria, BC", "Victoria, C.-B."],
+    "winnipeg": ["Winnipeg, MB", "Winnipeg, MB"],
+    "other": ["Another location in Canada", "Autre endroit au Canada"]
+  },
+  "buildingType": {
+    "office": ["Commercial office", "Immeuble de bureaux"],
+    "residential": ["Condo or apartment building", "Copropriété ou immeuble locatif"],
+    "industrial": ["Industrial or warehouse", "Entrepôt ou bâtiment industriel"],
+    "solar": ["Solar farm", "Parc solaire"],
+    "heritage": ["Heritage building", "Bâtiment patrimonial"],
+    "retail": ["Retail or mixed use", "Commerce ou usage mixte"],
+    "other": ["Other", "Autre"]
+  }
+}
